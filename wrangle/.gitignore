@@ -1,0 +1,12 @@
+# wrangle — never commit environments, caches, or databases
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.db
+*.sqlite3
+wrangle.egg-info/
+build/
+dist/
+*.egg-info/
+quarantine.jsonl
