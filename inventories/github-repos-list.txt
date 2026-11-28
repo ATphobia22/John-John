@@ -1,0 +1,28 @@
+total 27
+ATphobia22/Tri-State-Systems-Manager | private=False | lang=Jupyter Notebook | updated=2026-11-25T09:46:11Z | created=2026-08-19T15:31:36Z | Tri-State Systems Manager, Beverly Ann Tucker Memorial - God, Family, Friends and Technology is a stewardship of knowled
+ATphobia22/MiniDeniMakeup | private=True | lang=TypeScript | updated=2026-05-26T15:07:49Z | created=2026-05-23T15:10:02Z | For my Daughter 
+ATphobia22/TMRDS | private=False | lang=Python | updated=2026-11-25T09:48:57Z | created=2026-09-06T23:42:13Z | Make the world's available medical research easier to find, inspect, connect, and carry—without pretending that software
+ATphobia22/AJT | private=True | lang=None | updated=2020-05-08T03:23:13Z | created=2019-08-14T11:19:48Z | 
+ATphobia22/Tri-State-Grant-Matrix | private=False | lang=JavaScript | updated=2026-11-23T16:03:59Z | created=2026-11-22T21:02:58Z | Nine-county, public-access grant research and application-preparation portal for local governments, municipalities, town
+ATphobia22/HomeSweetHome | private=False | lang=JavaScript | updated=2026-11-27T17:37:44Z | created=2026-01-24T11:10:38Z | Tri-State River Valley Game App
+ATphobia22/godfirst-llm-ml-protocol | private=False | lang=Python | updated=2026-07-11T08:03:29Z | created=2026-02-27T17:27:19Z | The GodFirst LLM/ML Protocol (G1P) is a public, open, Christ‑anchored standard for governing AI systems. Created by Anth
+ATphobia22/tucker_console | private=True | lang=Python | updated=2026-03-06T12:22:34Z | created=2026-01-24T05:53:53Z | starting
+ATphobia22/Mini-Deni-Studio---Android- | private=True | lang=Kotlin | updated=2026-05-24T19:46:38Z | created=2026-05-24T19:34:59Z | Android Framework 
+ATphobia22/Quantum-Studio-1.0 | private=True | lang=TypeScript | updated=2026-01-24T10:49:23Z | created=2026-01-15T04:56:45Z | All in one Build your dreams machine
+ATphobia22/Tucker-PCM | private=False | lang=Python | updated=2026-11-05T23:55:18Z | created=2026-06-06T05:30:09Z | Mount Vernon Phase Change Material research and development.
+ATphobia22/python-b2b-lead-scrapers | private=False | lang=None | updated=2026-07-15T11:27:15Z | created=2026-07-15T11:27:15Z | 🚀 Production-grade Python web scraping suite. Features cryptographic WAF bypass (Cloudflare/Akamai TLS Fingerprinting), 
+ATphobia22/I-CARE | private=False | lang=HTML | updated=2026-11-28T12:39:12Z | created=2026-11-28T12:29:06Z | Get Your iCare Level Up! 
+ATphobia22/Tri-State-River-Valley-Video-Game | private=False | lang=HTML | updated=2026-11-27T04:13:45Z | created=2026-08-09T03:05:33Z | Digital Twin Tri-State River Valley Game, Where the Rivers meet IN, IL, KY , Point Township. Home sweet Home
+ATphobia22/ResoThreeDTilesLink | private=False | lang=None | updated=2026-09-29T22:46:48Z | created=2026-09-29T22:46:48Z | A .NET CLI tool that fetches Google Photorealistic 3D Tiles only around a specified location and visualizes them non-per
+ATphobia22/https-github.com-ATphobia22-godfirst-llm-ml-protocol | private=False | lang=TypeScript | updated=2026-07-11T08:07:48Z | created=2026-07-11T07:56:27Z | God is Love at the Chip Level. Guardrails locked 
+ATphobia22/PTDT-TriState-Unified-v33 | private=False | lang=Python | updated=2026-09-18T02:00:45Z | created=2026-08-06T12:56:43Z | Unified Point Township Digital Twin + Tri-State River Valley Engineering System — optimized GeoTIFF, MapLibre shaders, P
+ATphobia22/Cortona-Live-Visual-Storytelling-Agent | private=False | lang=None | updated=2026-05-05T15:02:56Z | created=2026-05-05T15:02:56Z | C.O.R.T.A.N.A. breaks the traditional "text-in, text-out" paradigm by delivering an immersive, real-time multimodal expe
+ATphobia22/satsearch | private=False | lang=None | updated=2026-08-17T12:35:48Z | created=2026-08-17T12:35:47Z | Local, GPU-accelerated semantic search over satellite tiles — Electron + Python (SigLIP2/CUDA) sidecar
+ATphobia22/curelab-supabase-realtime.html | private=True | lang=Python | updated=2026-04-26T12:19:07Z | created=2026-04-14T20:49:27Z | 
+ATphobia22/Oak-Grove-Slim | private=False | lang=HTML | updated=2026-11-28T12:05:48Z | created=2026-11-28T05:51:55Z | Complete Music Album - Oak Grove Slim Days and Moondog Nights 
+ATphobia22/TuckerIncEcosystem | private=True | lang=Python | updated=2026-09-18T09:21:22Z | created=2026-04-14T20:42:30Z | 
+ATphobia22/vibe-coding-platform | private=True | lang=TypeScript | updated=2026-04-14T20:53:37Z | created=2026-04-14T20:52:13Z | 
+ATphobia22/Tucker-Power-and-Utilities- | private=False | lang=TypeScript | updated=2026-11-25T09:43:09Z | created=2026-07-28T14:16:48Z | Public-interest utility planning and engineering software for Indiana, Illinois, and Kentucky: hydropower feasibility, d
+ATphobia22/PolySculpt | private=False | lang=None | updated=2026-07-18T19:29:02Z | created=2026-07-18T19:29:02Z | A procedural geometry engine for generative, fractal, and rep-tile 3D forms. Built with React Three Fiber, real-time par
+ATphobia22/b2b-order-system | private=False | lang=None | updated=2026-07-15T11:18:48Z | created=2026-07-15T11:18:48Z | B2B Order & Management System — Turborepo monorepo (Next.js API + Web Portal, Expo mobile, Prisma, Auth.js RBAC)
+ATphobia22/John-John | private=False | lang=None | updated=2026-11-28T13:19:59Z | created=2026-11-28T13:19:56Z | Everything that ive been doing. 

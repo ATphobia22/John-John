@@ -1,2 +1,19 @@
 # John-John
-Everything that ive been doing. 
+Everything that ive been doing.
+
+This repo is Anthony John Tucker's master collection — every idea, every piece of code, every artifact, note, song, doc and project, gathered in one place, with nothing left out on purpose.
+
+Start with **MASTER-COLLECTION.md**. It is the checked index for everything:
+
+- **27 GitHub repos** under ATphobia22, including Tri-State Systems Manager, TMRDS, Tucker-PCM, Tucker Power, I-CARE, Oak-Grove-Slim, HomeSweetHome, and the Tri-State Grant Matrix
+- **Google Drive: 2,670 items, 26.8 GB** — full item-by-item list in `inventories/drive-inventory.md`
+- **Local uploads: 669 files, 2.5 GB** — full list in `inventories/local-uploads-list.txt`
+- **22 tracked goals / projects** — list in `inventories/goals-list.txt`
+
+Large files (terrain parts up to 895 MB, UnrealEngine-release.zip 734 MB, and other files over GitHub's 100 MB per-file limit) are listed with their Drive links in the inventory, not embedded in git. That keeps the repo pushable and honest about where the big files live.
+
+**iCloud Drive is the one piece still missing.** Muse has no iCloud Drive connector and Apple publishes no public API for it. See `inventories/icloud-access-report.md` for the check, and `MASTER-COLLECTION.md` §5 for the one-step fix: copy the iCloud Drive folders into Google Drive from the Files app on iPhone, then the inventory can be re-run and folded in.
+
+No credentials are included in this collection.
+
+God First.
