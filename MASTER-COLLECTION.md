@@ -46,7 +46,7 @@ John-John itself is the collection point, not a duplicate of the other 26 repos.
 
 ## 2. Google Drive — 2,670 items, 26.8 GB
 
-Full item-by-item list with Drive link, type, size and modified date: `inventories/drive-inventory.md` (3,083 lines, 2,670 records)
+Full item-by-item list with Drive link, type, size and modified date: `inventories/drive-inventory.md` (index) + `inventories/drive-parts/drive-inventory-part-01.md` through `part-07.md` — 3,083 lines, 2,670 records in total, split into 7 parts because a single 498 KB file exceeds the GitHub file-API push limit
 
 - Date range: created 2016-12-13 to 2026-11-28; modified 2017-04-04 to 2026-11-28
 - By type: 751 PDFs, 580 Google Docs, 11 Google Sheets, 90 Markdown notes, 61 plain-text notes, 63 Python files + 115 other code files, 156 JSON/GeoJSON, 180 ZIP archives, 96 songs (MP3/M4A), 191 images, 55 HTML artifacts, 29 Gemini prompts, 630 files with no extension
