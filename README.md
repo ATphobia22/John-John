@@ -3,6 +3,8 @@ Everything that ive been doing.
 
 This repo is Anthony John Tucker's master collection — every idea, every piece of code, every artifact, note, song, doc and project, gathered in one place, with nothing left out on purpose.
 
+**Interactive GitHub Pages:** [https://atphobia22.github.io/John-John/](https://atphobia22.github.io/John-John/) — searchable repos, goals, inventories, and wrangle overview (built from the inventories; does not duplicate private contents).
+
 Start with **MASTER-COLLECTION.md**. It is the checked index for everything:
 
 - **27 GitHub repos** under ATphobia22, including Tri-State Systems Manager, TMRDS, Tucker-PCM, Tucker Power, I-CARE, Oak-Grove-Slim, HomeSweetHome, and the Tri-State Grant Matrix

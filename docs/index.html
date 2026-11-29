@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>John-John — Everything Anthony Tucker Has Been Doing</title>
+  <meta name="description" content="Interactive master collection of Anthony John Tucker's work: 27 GitHub repos, goals, Drive inventory, Tri-State Systems Manager, TMRDS, music, and more. God First." />
+  <meta name="theme-color" content="#0b1220" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">JJ</span>
+        <div>
+          <h1>John-John</h1>
+          <p class="tagline">Everything I've been doing — leave nothing out</p>
+        </div>
+      </div>
+      <nav class="nav" aria-label="Primary">
+        <a href="#overview">Overview</a>
+        <a href="#repos">Repos</a>
+        <a href="#goals">Goals</a>
+        <a href="#inventories">Inventories</a>
+        <a href="#wrangle">Wrangle</a>
+        <a href="#gaps">Gaps</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap" id="overview">
+      <p class="eyebrow">Anthony John Tucker · ATphobia22 · God First</p>
+      <h2>Master collection, searchable and honest</h2>
+      <p class="lede">
+        This GitHub Pages site is the interactive face of
+        <a href="https://github.com/ATphobia22/John-John">ATphobia22/John-John</a>.
+        It indexes every public and private repo by name, every tracked goal, and the
+        Drive / local inventories — without embedding credentials or files over GitHub's limits.
+      </p>
+      <div class="stats" id="stats" role="list"></div>
+      <div class="search-bar">
+        <label class="sr-only" for="q">Search collection</label>
+        <input id="q" type="search" placeholder="Search repos, goals, tags…" autocomplete="off" />
+        <p class="hint">Filter by name, description, language, or tag. Private repos show name only.</p>
+      </div>
+    </section>
+
+    <section class="wrap section" id="repos">
+      <div class="section-head">
+        <h2>GitHub repositories</h2>
+        <div class="filters" id="filters" role="group" aria-label="Filter by category"></div>
+      </div>
+      <div class="repo-grid" id="repo-grid"></div>
+    </section>
+
+    <section class="wrap section" id="goals">
+      <div class="section-head">
+        <h2>Tracked goals &amp; projects</h2>
+        <p class="muted">22 active tracks from the Muse goals list. Names only — status lives in your working notes.</p>
+      </div>
+      <ul class="goal-list" id="goal-list"></ul>
+    </section>
+
+    <section class="wrap section" id="inventories">
+      <div class="section-head">
+        <h2>Inventories (source of truth)</h2>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <h3>Google Drive</h3>
+          <p>2,670 items · 26.8 GB · non-trashed</p>
+          <a href="https://github.com/ATphobia22/John-John/blob/main/inventories/drive-inventory.md">drive-inventory.md</a>
+          <p class="muted">Large terrain / Unreal zips linked, not embedded.</p>
+        </article>
+        <article class="card">
+          <h3>Local uploads</h3>
+          <p>669 files · 2.5 GB</p>
+          <a href="https://github.com/ATphobia22/John-John/blob/main/inventories/local-uploads-list.txt">local-uploads-list.txt</a>
+        </article>
+        <article class="card">
+          <h3>GitHub list</h3>
+          <p>27 repos (public + private names)</p>
+          <a href="https://github.com/ATphobia22/John-John/blob/main/inventories/github-repos-list.txt">github-repos-list.txt</a>
+        </article>
+        <article class="card">
+          <h3>Master index</h3>
+          <p>Checked counts &amp; provenance</p>
+          <a href="https://github.com/ATphobia22/John-John/blob/main/MASTER-COLLECTION.md">MASTER-COLLECTION.md</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section" id="wrangle">
+      <div class="section-head">
+        <h2>Wrangle system</h2>
+        <p class="muted">Local-first ingest → SQLite → TF-IDF embeddings → hybrid search. No API keys. GitHub writes dry-run by default.</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <h3>CLI</h3>
+          <pre><code>wrangle ingest --root …
+wrangle cluster --threshold 0.5
+wrangle search --query "flood plain"
+wrangle github-sync --repos-file …</code></pre>
+        </article>
+        <article class="card">
+          <h3>API</h3>
+          <p><code>GET /health</code> · <code>POST /search</code></p>
+          <p>Uvicorn + FastAPI. 503 if DB missing — honest errors.</p>
+          <a href="https://github.com/ATphobia22/John-John/tree/main/wrangle">Browse wrangle/</a>
+        </article>
+        <article class="card">
+          <h3>Safety</h3>
+          <ul>
+            <li>No credentials in repo</li>
+            <li>GitHub write requires <code>WRANGLE_ALLOW_GITHUB_WRITE=1</code></li>
+            <li>Private repos listed by name only</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section" id="gaps">
+      <div class="section-head">
+        <h2>Still missing (on purpose)</h2>
+      </div>
+      <div class="gap-box">
+        <ul>
+          <li><strong>iCloud Drive</strong> — no public API; copy folders into Google Drive from the iPhone Files app, then re-run inventory. See <a href="https://github.com/ATphobia22/John-John/blob/main/inventories/icloud-access-report.md">icloud-access-report.md</a>.</li>
+          <li><strong>1 more iCloud + 3 Google + 2 Microsoft accounts</strong> — not yet inventoried.</li>
+          <li><strong>Drive Trash</strong> — 5 items counted, not listed.</li>
+          <li><strong>Credentials</strong> — never stored here. Rotate any keys that appeared in older PDFs.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>God First. Built to leave nothing out — and to say plainly what is still missing.</p>
+      <p class="muted">Source: <a href="https://github.com/ATphobia22/John-John">github.com/ATphobia22/John-John</a> · Pages built 2026-11-29 · GPL-3.0</p>
+    </div>
+  </footer>
+
+  <script src="assets/app.js" defer></script>
+</body>
+</html>
