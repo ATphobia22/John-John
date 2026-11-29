@@ -12,7 +12,7 @@ Start with **MASTER-COLLECTION.md**. It is the checked index for everything:
 
 Large files (terrain parts up to 895 MB, UnrealEngine-release.zip 734 MB, and other files over GitHub's 100 MB per-file limit) are listed with their Drive links in the inventory, not embedded in git. That keeps the repo pushable and honest about where the big files live.
 
-**iCloud Drive is the one piece still missing.** Muse has no iCloud Drive connector and Apple publishes no public API for it. See `inventories/icloud-access-report.md` for the check, and `MASTER-COLLECTION.md` §5 for the one-step fix: copy the iCloud Drive folders into Google Drive from the Files app on iPhone, then the inventory can be re-run and folded in.
+**1 more iCloud Drive, 3 Google , 2 Microsoft accounts are the pieces still missing.** Muse has no iCloud Drive connector and Apple publishes no public API for it. See `inventories/icloud-access-report.md` for the check, and `MASTER-COLLECTION.md` §5 for the one-step fix: copy the iCloud Drive folders into Google Drive from the Files app on iPhone, then the inventory can be re-run and folded in.
 
 No credentials are included in this collection.
 
