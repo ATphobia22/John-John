@@ -1,0 +1,41 @@
+name: Refresh collection.json
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "inventories/github-repos-list.txt"
+      - "inventories/goals-list.txt"
+      - "scripts/build_collection.py"
+      - ".github/workflows/refresh-collection.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build collection.json
+        run: python scripts/build_collection.py
+
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/data/collection.json
+          if git diff --staged --quiet; then
+            echo "No changes to collection.json"
+          else
+            git commit -m "chore: refresh docs/data/collection.json from inventories"
+            git push
+          fi
