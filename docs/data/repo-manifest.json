@@ -1,0 +1,739 @@
+{
+  "total_files": 103,
+  "total_bytes": 1815430,
+  "total_lines": 25793,
+  "folders": {
+    ".devcontainer": 1,
+    ".github": 3,
+    "ATphobia22.github.io-redirect": 1,
+    "docs": 7,
+    "extracted-archives": 18,
+    "inventories": 21,
+    "root": 7,
+    "scripts": 2,
+    "wrangle": 43
+  },
+  "files": [
+    {
+      "path": ".devcontainer/devcontainer.json",
+      "folder": ".devcontainer",
+      "ext": ".json",
+      "size_bytes": 426,
+      "lines": 18
+    },
+    {
+      "path": ".github/workflows/copilot-setup-steps.yml",
+      "folder": ".github",
+      "ext": ".yml",
+      "size_bytes": 933,
+      "lines": 34
+    },
+    {
+      "path": ".github/workflows/pages.yml",
+      "folder": ".github",
+      "ext": ".yml",
+      "size_bytes": 824,
+      "lines": 43
+    },
+    {
+      "path": ".github/workflows/refresh-collection.yml",
+      "folder": ".github",
+      "ext": ".yml",
+      "size_bytes": 1179,
+      "lines": 44
+    },
+    {
+      "path": "ATphobia22.github.io-redirect/index.html",
+      "folder": "ATphobia22.github.io-redirect",
+      "ext": ".html",
+      "size_bytes": 537,
+      "lines": 13
+    },
+    {
+      "path": "BIOGRAPHY-IN-CODE.md",
+      "folder": "root",
+      "ext": ".md",
+      "size_bytes": 14015,
+      "lines": 92
+    },
+    {
+      "path": "CODESACES.md",
+      "folder": "root",
+      "ext": ".md",
+      "size_bytes": 1204,
+      "lines": 38
+    },
+    {
+      "path": "GITHUB_APP_DESIGN.md",
+      "folder": "root",
+      "ext": ".md",
+      "size_bytes": 3833,
+      "lines": 101
+    },
+    {
+      "path": "LICENSE",
+      "folder": "root",
+      "ext": "file",
+      "size_bytes": 35149,
+      "lines": 674
+    },
+    {
+      "path": "MASTER-COLLECTION.md",
+      "folder": "root",
+      "ext": ".md",
+      "size_bytes": 3978,
+      "lines": 52
+    },
+    {
+      "path": "PAGES_SETUP.md",
+      "folder": "root",
+      "ext": ".md",
+      "size_bytes": 1211,
+      "lines": 37
+    },
+    {
+      "path": "README.md",
+      "folder": "root",
+      "ext": ".md",
+      "size_bytes": 3279,
+      "lines": 41
+    },
+    {
+      "path": "docs/.nojekyll",
+      "folder": "docs",
+      "ext": "file",
+      "size_bytes": 0,
+      "lines": 0
+    },
+    {
+      "path": "docs/_config.yml",
+      "folder": "docs",
+      "ext": ".yml",
+      "size_bytes": 135,
+      "lines": 5
+    },
+    {
+      "path": "docs/data/collection.json",
+      "folder": "docs",
+      "ext": ".json",
+      "size_bytes": 14032,
+      "lines": 419
+    },
+    {
+      "path": "docs/data/drive-systems.json",
+      "folder": "docs",
+      "ext": ".json",
+      "size_bytes": 315833,
+      "lines": 7867
+    },
+    {
+      "path": "docs/data/repo-manifest.json",
+      "folder": "docs",
+      "ext": ".json",
+      "size_bytes": 18965,
+      "lines": 795
+    },
+    {
+      "path": "docs/index.html",
+      "folder": "docs",
+      "ext": ".html",
+      "size_bytes": 142746,
+      "lines": 1738
+    },
+    {
+      "path": "docs/ops/MCP_SECURITY.md",
+      "folder": "docs",
+      "ext": ".md",
+      "size_bytes": 2404,
+      "lines": 47
+    },
+    {
+      "path": "extracted-archives/tri-state-engineering-source/.github/workflows/verify.yml",
+      "folder": "extracted-archives",
+      "ext": ".yml",
+      "size_bytes": 1908,
+      "lines": 59
+    },
+    {
+      "path": "extracted-archives/tri-state-engineering-source/README.md",
+      "folder": "extracted-archives",
+      "ext": ".md",
+      "size_bytes": 199,
+      "lines": 2
+    },
+    {
+      "path": "extracted-archives/tri-state-engineering-source/docs/architecture/AUTHORITATIVE_EVIDENCE_GRAPH.md",
+      "folder": "extracted-archives",
+      "ext": ".md",
+      "size_bytes": 2655,
+      "lines": 54
+    },
+    {
+      "path": "extracted-archives/tri-state-engineering-source/docs/architecture/ENGINEERING_SEMANTIC_BOUNDARIES.md",
+      "folder": "extracted-archives",
+      "ext": ".md",
+      "size_bytes": 2397,
+      "lines": 43
+    },
+    {
+      "path": "extracted-archives/tri-state-engineering-source/docs/architecture/RUNTIME_SPATIAL_CONTEXT.md",
+      "folder": "extracted-archives",
+      "ext": ".md",
+      "size_bytes": 832,
+      "lines": 13
+    },
+    {
+      "path": "extracted-archives/tri-state-engineering-source/docs/metadata/NOAA_US_MAPPING_COORDINATION_ISO19139.md",
+      "folder": "extracted-archives",
+      "ext": ".md",
+      "size_bytes": 2153,
+      "lines": 36
+    },
+    {
+      "path": "extracted-archives/tri-state-engineering-source/src/api/evidence_api.py",
+      "folder": "extracted-archives",
+      "ext": ".py",
+      "size_bytes": 663,
+      "lines": 24
+    },
+    {
+      "path": "extracted-archives/tri-state-engineering-source/src/data/noaaMappingCoordination.ts",
+      "folder": "extracted-archives",
+      "ext": ".ts",
+      "size_bytes": 2915,
+      "lines": 76
+    },
+    {
+      "path": "extracted-archives/tri-state-engineering-source/src/evidence/__init__.py",
+      "folder": "extracted-archives",
+      "ext": ".py",
+      "size_bytes": 287,
+      "lines": 10
+    },
+    {
+      "path": "extracted-archives/tri-state-engineering-source/src/evidence/archimedes_authority.py",
+      "folder": "extracted-archives",
+      "ext": ".py",
+      "size_bytes": 3043,
+      "lines": 87
+    },
+    {
+      "path": "extracted-archives/tri-state-engineering-source/src/evidence/evidence_graph.py",
+      "folder": "extracted-archives",
+      "ext": ".py",
+      "size_bytes": 5159,
+      "lines": 147
+    },
+    {
+      "path": "extracted-archives/tri-state-engineering-source/src/evidence/source_adapters.py",
+      "folder": "extracted-archives",
+      "ext": ".py",
+      "size_bytes": 1751,
+      "lines": 75
+    },
+    {
+      "path": "extracted-archives/tri-state-engineering-source/src/evidence/usgs_semantics.py",
+      "folder": "extracted-archives",
+      "ext": ".py",
+      "size_bytes": 2111,
+      "lines": 78
+    },
+    {
+      "path": "extracted-archives/tri-state-engineering-source/src/hud/EvidenceInspector.ts",
+      "folder": "extracted-archives",
+      "ext": ".ts",
+      "size_bytes": 1242,
+      "lines": 48
+    },
+    {
+      "path": "extracted-archives/tri-state-engineering-source/src/integration/NoaaContextAdapter.ts",
+      "folder": "extracted-archives",
+      "ext": ".ts",
+      "size_bytes": 1313,
+      "lines": 33
+    },
+    {
+      "path": "extracted-archives/tri-state-engineering-source/src/integration/RuntimeTwinContext.ts",
+      "folder": "extracted-archives",
+      "ext": ".ts",
+      "size_bytes": 785,
+      "lines": 23
+    },
+    {
+      "path": "extracted-archives/tri-state-engineering-source/src/map/NoaaMappingCoordinationLayer.ts",
+      "folder": "extracted-archives",
+      "ext": ".ts",
+      "size_bytes": 1531,
+      "lines": 49
+    },
+    {
+      "path": "extracted-archives/tri-state-engineering-source/src/runtime/arcgisFootprintQuery.ts",
+      "folder": "extracted-archives",
+      "ext": ".ts",
+      "size_bytes": 1379,
+      "lines": 37
+    },
+    {
+      "path": "inventories/drive-delta-2026-12-12.md",
+      "folder": "inventories",
+      "ext": ".md",
+      "size_bytes": 2965,
+      "lines": 26
+    },
+    {
+      "path": "inventories/drive-inventory.md",
+      "folder": "inventories",
+      "ext": ".md",
+      "size_bytes": 1439,
+      "lines": 18
+    },
+    {
+      "path": "inventories/drive-parts/drive-inventory-part-01.md",
+      "folder": "inventories",
+      "ext": ".md",
+      "size_bytes": 52712,
+      "lines": 445
+    },
+    {
+      "path": "inventories/drive-parts/drive-inventory-part-02.md",
+      "folder": "inventories",
+      "ext": ".md",
+      "size_bytes": 85710,
+      "lines": 445
+    },
+    {
+      "path": "inventories/drive-parts/drive-inventory-part-03.md",
+      "folder": "inventories",
+      "ext": ".md",
+      "size_bytes": 80437,
+      "lines": 445
+    },
+    {
+      "path": "inventories/drive-parts/drive-inventory-part-04.md",
+      "folder": "inventories",
+      "ext": ".md",
+      "size_bytes": 77949,
+      "lines": 445
+    },
+    {
+      "path": "inventories/drive-parts/drive-inventory-part-05.md",
+      "folder": "inventories",
+      "ext": ".md",
+      "size_bytes": 65396,
+      "lines": 445
+    },
+    {
+      "path": "inventories/drive-parts/drive-inventory-part-06.md",
+      "folder": "inventories",
+      "ext": ".md",
+      "size_bytes": 79278,
+      "lines": 445
+    },
+    {
+      "path": "inventories/drive-parts/drive-inventory-part-07.md",
+      "folder": "inventories",
+      "ext": ".md",
+      "size_bytes": 69496,
+      "lines": 441
+    },
+    {
+      "path": "inventories/drive-systems-timeline.md",
+      "folder": "inventories",
+      "ext": ".md",
+      "size_bytes": 235590,
+      "lines": 1316
+    },
+    {
+      "path": "inventories/github-all-public-repos.md",
+      "folder": "inventories",
+      "ext": ".md",
+      "size_bytes": 174205,
+      "lines": 1304
+    },
+    {
+      "path": "inventories/github-loc-breakdown.md",
+      "folder": "inventories",
+      "ext": ".md",
+      "size_bytes": 3575,
+      "lines": 35
+    },
+    {
+      "path": "inventories/github-repos-list.txt",
+      "folder": "inventories",
+      "ext": ".txt",
+      "size_bytes": 6487,
+      "lines": 28
+    },
+    {
+      "path": "inventories/gmail-correspondence-index.md",
+      "folder": "inventories",
+      "ext": ".md",
+      "size_bytes": 2231,
+      "lines": 17
+    },
+    {
+      "path": "inventories/goals-list.txt",
+      "folder": "inventories",
+      "ext": ".txt",
+      "size_bytes": 719,
+      "lines": 22
+    },
+    {
+      "path": "inventories/icloud-access-report.md",
+      "folder": "inventories",
+      "ext": ".md",
+      "size_bytes": 9862,
+      "lines": 95
+    },
+    {
+      "path": "inventories/keep-architecture-notes.md",
+      "folder": "inventories",
+      "ext": ".md",
+      "size_bytes": 2321,
+      "lines": 28
+    },
+    {
+      "path": "inventories/local-uploads-list.txt",
+      "folder": "inventories",
+      "ext": ".txt",
+      "size_bytes": 31832,
+      "lines": 669
+    },
+    {
+      "path": "inventories/notebooklm-notebooks.md",
+      "folder": "inventories",
+      "ext": ".md",
+      "size_bytes": 9513,
+      "lines": 65
+    },
+    {
+      "path": "inventories/researched-sources-index.md",
+      "folder": "inventories",
+      "ext": ".md",
+      "size_bytes": 3591,
+      "lines": 42
+    },
+    {
+      "path": "inventories/tuckerinc82-eco-valley-faq.md",
+      "folder": "inventories",
+      "ext": ".md",
+      "size_bytes": 2830,
+      "lines": 26
+    },
+    {
+      "path": "scripts/build_collection.py",
+      "folder": "scripts",
+      "ext": ".py",
+      "size_bytes": 3788,
+      "lines": 103
+    },
+    {
+      "path": "scripts/build_repo_manifest.py",
+      "folder": "scripts",
+      "ext": ".py",
+      "size_bytes": 2096,
+      "lines": 64
+    },
+    {
+      "path": "wrangle/.gitignore",
+      "folder": "wrangle",
+      "ext": "file",
+      "size_bytes": 178,
+      "lines": 12
+    },
+    {
+      "path": "wrangle/BUILD_REPORT.md",
+      "folder": "wrangle",
+      "ext": ".md",
+      "size_bytes": 8878,
+      "lines": 110
+    },
+    {
+      "path": "wrangle/README.md",
+      "folder": "wrangle",
+      "ext": ".md",
+      "size_bytes": 5262,
+      "lines": 133
+    },
+    {
+      "path": "wrangle/cli_api/__init__.py",
+      "folder": "wrangle",
+      "ext": ".py",
+      "size_bytes": 164,
+      "lines": 6
+    },
+    {
+      "path": "wrangle/cli_api/api.py",
+      "folder": "wrangle",
+      "ext": ".py",
+      "size_bytes": 2413,
+      "lines": 87
+    },
+    {
+      "path": "wrangle/cli_api/cli.py",
+      "folder": "wrangle",
+      "ext": ".py",
+      "size_bytes": 7675,
+      "lines": 202
+    },
+    {
+      "path": "wrangle/cli_api/helpers.py",
+      "folder": "wrangle",
+      "ext": ".py",
+      "size_bytes": 21970,
+      "lines": 610
+    },
+    {
+      "path": "wrangle/cli_api/models.py",
+      "folder": "wrangle",
+      "ext": ".py",
+      "size_bytes": 1255,
+      "lines": 47
+    },
+    {
+      "path": "wrangle/clustering_taxonomy/__init__.py",
+      "folder": "wrangle",
+      "ext": ".py",
+      "size_bytes": 252,
+      "lines": 6
+    },
+    {
+      "path": "wrangle/clustering_taxonomy/clustering.py",
+      "folder": "wrangle",
+      "ext": ".py",
+      "size_bytes": 10292,
+      "lines": 275
+    },
+    {
+      "path": "wrangle/clustering_taxonomy/labels.py",
+      "folder": "wrangle",
+      "ext": ".py",
+      "size_bytes": 1073,
+      "lines": 38
+    },
+    {
+      "path": "wrangle/data_wrangling/__init__.py",
+      "folder": "wrangle",
+      "ext": ".py",
+      "size_bytes": 822,
+      "lines": 37
+    },
+    {
+      "path": "wrangle/data_wrangling/cleaning.py",
+      "folder": "wrangle",
+      "ext": ".py",
+      "size_bytes": 9045,
+      "lines": 277
+    },
+    {
+      "path": "wrangle/data_wrangling/entities.py",
+      "folder": "wrangle",
+      "ext": ".py",
+      "size_bytes": 6553,
+      "lines": 186
+    },
+    {
+      "path": "wrangle/data_wrangling/quarantine.py",
+      "folder": "wrangle",
+      "ext": ".py",
+      "size_bytes": 2178,
+      "lines": 68
+    },
+    {
+      "path": "wrangle/database_layer/__init__.py",
+      "folder": "wrangle",
+      "ext": ".py",
+      "size_bytes": 141,
+      "lines": 5
+    },
+    {
+      "path": "wrangle/database_layer/postgres_migration.sql",
+      "folder": "wrangle",
+      "ext": ".sql",
+      "size_bytes": 5352,
+      "lines": 108
+    },
+    {
+      "path": "wrangle/database_layer/sqlite_store.py",
+      "folder": "wrangle",
+      "ext": ".py",
+      "size_bytes": 10108,
+      "lines": 279
+    },
+    {
+      "path": "wrangle/deploy/github-actions.yml",
+      "folder": "wrangle",
+      "ext": ".yml",
+      "size_bytes": 593,
+      "lines": 24
+    },
+    {
+      "path": "wrangle/docker-compose.yml",
+      "folder": "wrangle",
+      "ext": ".yml",
+      "size_bytes": 979,
+      "lines": 36
+    },
+    {
+      "path": "wrangle/github_expert/__init__.py",
+      "folder": "wrangle",
+      "ext": ".py",
+      "size_bytes": 711,
+      "lines": 21
+    },
+    {
+      "path": "wrangle/github_expert/discovery.py",
+      "folder": "wrangle",
+      "ext": ".py",
+      "size_bytes": 4595,
+      "lines": 128
+    },
+    {
+      "path": "wrangle/github_expert/manifests.py",
+      "folder": "wrangle",
+      "ext": ".py",
+      "size_bytes": 6939,
+      "lines": 192
+    },
+    {
+      "path": "wrangle/github_expert/sync.py",
+      "folder": "wrangle",
+      "ext": ".py",
+      "size_bytes": 7630,
+      "lines": 188
+    },
+    {
+      "path": "wrangle/hybrid_search/__init__.py",
+      "folder": "wrangle",
+      "ext": ".py",
+      "size_bytes": 236,
+      "lines": 5
+    },
+    {
+      "path": "wrangle/hybrid_search/search.py",
+      "folder": "wrangle",
+      "ext": ".py",
+      "size_bytes": 5501,
+      "lines": 155
+    },
+    {
+      "path": "wrangle/ingestion_parsers/__init__.py",
+      "folder": "wrangle",
+      "ext": ".py",
+      "size_bytes": 852,
+      "lines": 35
+    },
+    {
+      "path": "wrangle/ingestion_parsers/code_parser.py",
+      "folder": "wrangle",
+      "ext": ".py",
+      "size_bytes": 7871,
+      "lines": 214
+    },
+    {
+      "path": "wrangle/ingestion_parsers/crawler.py",
+      "folder": "wrangle",
+      "ext": ".py",
+      "size_bytes": 11455,
+      "lines": 320
+    },
+    {
+      "path": "wrangle/ingestion_parsers/pdf_parser.py",
+      "folder": "wrangle",
+      "ext": ".py",
+      "size_bytes": 8951,
+      "lines": 268
+    },
+    {
+      "path": "wrangle/ingestion_parsers/tabular.py",
+      "folder": "wrangle",
+      "ext": ".py",
+      "size_bytes": 4461,
+      "lines": 130
+    },
+    {
+      "path": "wrangle/ingestion_parsers/text_parser.py",
+      "folder": "wrangle",
+      "ext": ".py",
+      "size_bytes": 3702,
+      "lines": 100
+    },
+    {
+      "path": "wrangle/pyproject.toml",
+      "folder": "wrangle",
+      "ext": ".toml",
+      "size_bytes": 906,
+      "lines": 40
+    },
+    {
+      "path": "wrangle/semantic_engine/__init__.py",
+      "folder": "wrangle",
+      "ext": ".py",
+      "size_bytes": 332,
+      "lines": 11
+    },
+    {
+      "path": "wrangle/semantic_engine/chunker.py",
+      "folder": "wrangle",
+      "ext": ".py",
+      "size_bytes": 12541,
+      "lines": 315
+    },
+    {
+      "path": "wrangle/semantic_engine/embeddings.py",
+      "folder": "wrangle",
+      "ext": ".py",
+      "size_bytes": 3908,
+      "lines": 119
+    },
+    {
+      "path": "wrangle/tests/conftest.py",
+      "folder": "wrangle",
+      "ext": ".py",
+      "size_bytes": 175,
+      "lines": 6
+    },
+    {
+      "path": "wrangle/tests/test_api.py",
+      "folder": "wrangle",
+      "ext": ".py",
+      "size_bytes": 4251,
+      "lines": 128
+    },
+    {
+      "path": "wrangle/tests/test_github_sync_mocked.py",
+      "folder": "wrangle",
+      "ext": ".py",
+      "size_bytes": 7151,
+      "lines": 170
+    },
+    {
+      "path": "wrangle/tests/test_hybrid_search_rrf.py",
+      "folder": "wrangle",
+      "ext": ".py",
+      "size_bytes": 4740,
+      "lines": 122
+    },
+    {
+      "path": "wrangle/tests/test_idempotent_upsert.py",
+      "folder": "wrangle",
+      "ext": ".py",
+      "size_bytes": 4352,
+      "lines": 109
+    },
+    {
+      "path": "wrangle/tests/test_pdf_and_wrangling.py",
+      "folder": "wrangle",
+      "ext": ".py",
+      "size_bytes": 13472,
+      "lines": 344
+    },
+    {
+      "path": "wrangle/tests/test_semantic_clustering.py",
+      "folder": "wrangle",
+      "ext": ".py",
+      "size_bytes": 8487,
+      "lines": 206
+    }
+  ]
+}
