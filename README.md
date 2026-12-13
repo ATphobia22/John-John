@@ -18,6 +18,10 @@ Large files (terrain parts up to 895 MB, UnrealEngine-release.zip 734 MB, and ot
 
 **1 more iCloud Drive, 3 Google , 2 Microsoft accounts are the pieces still missing.** Muse has no iCloud Drive connector and Apple publishes no public API for it. See `inventories/icloud-access-report.md` for the check, and `MASTER-COLLECTION.md` §5 for the one-step fix: copy the iCloud Drive folders into Google Drive from the Files app on iPhone, then the inventory can be re-run and folded in.
 
+## Biography in Code (2019–2026)
+
+Read **[BIOGRAPHY-IN-CODE.md](BIOGRAPHY-IN-CODE.md)** — *Building 1.16 Million Lines Against the Odds (2019–2026)* — documenting how **1,164,239 lines of original code** across **7,648 files**, **27 repositories**, **59 NotebookLM corpora (2,414 sources / 91.09M tokens)**, and **1,310+ Google Drive systems** were built on an **iPhone 11** with free software and no Wi-Fi, serving **3 states and 9 counties** along the **Ohio–Wabash Confluence**.
+
 ## Ops (site, automation, agents)
 
 | Doc / path | Purpose |
