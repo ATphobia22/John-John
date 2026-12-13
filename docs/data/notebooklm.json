@@ -1,1 +1,421 @@
-PLACEHOLDER
+{
+  "verified": "2026-12-12",
+  "total_notebooks": 59,
+  "total_sources": 2414,
+  "total_tokens": 91085970,
+  "notebooks": [
+    {
+      "name": "Systems Manager Dashboard",
+      "sources": 54,
+      "tokens": 16883708,
+      "last_viewed": "2026-12-11",
+      "url": "https://gemini.google.com/notebook/9989f62b-eae2-4a7d-b755-baf4297ec054"
+    },
+    {
+      "name": "Architecture and Protocols of the Native Parallel Reasoner Engine",
+      "sources": 50,
+      "tokens": 4616556,
+      "last_viewed": "2026-10-24",
+      "url": "https://gemini.google.com/notebook/0f5b9148-084e-4c28-ba2a-0baeb058b813"
+    },
+    {
+      "name": "Architectural Foundations of the QBert Quantum Framework",
+      "sources": 47,
+      "tokens": 3813307,
+      "last_viewed": "2026-11-12",
+      "url": "https://notebooklm.google.com/notebook/e0bc5b5b-2914-459c-9544-7ebd535c7646"
+    },
+    {
+      "name": "The Geometry of the Infinite Cryptos",
+      "sources": 50,
+      "tokens": 3601284,
+      "last_viewed": "2026-11-16",
+      "url": "https://gemini.google.com/notebook/bda4cd1d-e8b8-4ab4-8a74-d560ddf1e3cc"
+    },
+    {
+      "name": "Tucker Os",
+      "sources": 50,
+      "tokens": 3530178,
+      "last_viewed": "2026-10-07",
+      "url": "https://gemini.google.com/notebook/3ddf9520-2e8d-495e-a73a-97efc6bb1c9b"
+    },
+    {
+      "name": "Tucker Inc. 82 Ecosystem",
+      "sources": 66,
+      "tokens": 3438702,
+      "last_viewed": "2026-11-27",
+      "url": "https://gemini.google.com/notebook/ae9eb887-efaf-4111-951b-297c35ccd43d"
+    },
+    {
+      "name": "System Identification and HP ProBook Hardware Specifications",
+      "sources": 50,
+      "tokens": 3250776,
+      "last_viewed": "2026-11-27",
+      "url": "https://gemini.google.com/notebook/11ee5cdc-0d8c-426c-96c9-3414ab2e867c"
+    },
+    {
+      "name": "AJT",
+      "sources": 51,
+      "tokens": 3105952,
+      "last_viewed": "2026-11-25",
+      "url": "https://gemini.google.com/notebook/8bba5c29-4057-4d7d-a8e7-fa540f4db627"
+    },
+    {
+      "name": "The TuckerBloch GOD1 Sovereign Protocol Implementation",
+      "sources": 49,
+      "tokens": 2682035,
+      "last_viewed": "2026-10-24",
+      "url": "https://gemini.google.com/notebook/903a4f8d-0904-4988-a3a0-ebe29c18d64a"
+    },
+    {
+      "name": "The Tucker Medical Total Convergence Deployment Architecture",
+      "sources": 50,
+      "tokens": 2639626,
+      "last_viewed": "2026-11-24",
+      "url": "https://gemini.google.com/notebook/b6dd8afc-e1e6-4805-aaac-6a46de75783e"
+    },
+    {
+      "name": "Tucker Medical Research and Development System Architecture",
+      "sources": 51,
+      "tokens": 2504596,
+      "last_viewed": "2026-11-24",
+      "url": "https://gemini.google.com/notebook/5ad4b5c0-3dec-42ee-8b9b-ff724a1bbe7d"
+    },
+    {
+      "name": "The Quantum Innovation Search Pattern",
+      "sources": 50,
+      "tokens": 2477889,
+      "last_viewed": "2026-11-27",
+      "url": "https://gemini.google.com/notebook/69902a4b-045d-4bdb-ac6a-f8ee3c5a653d"
+    },
+    {
+      "name": "The Cipher of the Infinite Presence",
+      "sources": 47,
+      "tokens": 2341365,
+      "last_viewed": "2026-09-19",
+      "url": "https://gemini.google.com/notebook/1c1e8a64-6848-4b1c-be25-03f39165b9f1"
+    },
+    {
+      "name": "V34",
+      "sources": 51,
+      "tokens": 2200497,
+      "last_viewed": "2026-11-21",
+      "url": "https://gemini.google.com/notebook/ca0cb9a7-3283-45fa-a8a8-6ad07174d864"
+    },
+    {
+      "name": "The GodFirst LCOD 66-Layer Meta-Structure and Agentic Engine",
+      "sources": 50,
+      "tokens": 2091499,
+      "last_viewed": "2026-12-12",
+      "url": "https://gemini.google.com/notebook/64452f5f-f219-44c5-8cc3-683dd0a3b0bf"
+    },
+    {
+      "name": "The RubiksML Cure Engine: Faith-Driven Quantum Oncology",
+      "sources": 50,
+      "tokens": 2061327,
+      "last_viewed": "2026-10-08",
+      "url": "https://notebooklm.google.com/notebook/adac93c2-74d9-4c3b-b07a-baea1752c2b3"
+    },
+    {
+      "name": "iPhone 11 Technical Specifications and Network Metadata",
+      "sources": 50,
+      "tokens": 1997793,
+      "last_viewed": "2026-11-27",
+      "url": "https://gemini.google.com/notebook/98be4d8a-5b51-4025-af9e-1e21e2dcde18"
+    },
+    {
+      "name": "Native Parallel Reasoner Integration Guide",
+      "sources": 46,
+      "tokens": 1960180,
+      "last_viewed": "2026-10-08",
+      "url": "https://gemini.google.com/notebook/3ea53008-12fc-400c-8703-639b12d88737"
+    },
+    {
+      "name": "Anthony Tucker: A Biographical Portrait",
+      "sources": 48,
+      "tokens": 1846835,
+      "last_viewed": "2026-12-12",
+      "url": "https://notebooklm.google.com/notebook/a2e89132-b175-415a-9be6-9d48df32cfbf"
+    },
+    {
+      "name": "Tri-State Flood Mapping and Insurance Audit",
+      "sources": 50,
+      "tokens": 1846047,
+      "last_viewed": "2026-11-24",
+      "url": "https://notebooklm.google.com/notebook/735d0009-b47f-48d8-a788-a3a4039dc89c"
+    },
+    {
+      "name": "Tucker Cognitive OS Quantum AutoFix Implementation",
+      "sources": 50,
+      "tokens": 1801193,
+      "last_viewed": "2026-10-08",
+      "url": "https://gemini.google.com/notebook/f7253876-534f-4406-819f-e51c8f4f0b28"
+    },
+    {
+      "name": "The OakGroveSlim Quantum Sovereign Deployment Stack",
+      "sources": 51,
+      "tokens": 1247394,
+      "last_viewed": "2026-11-27",
+      "url": "https://gemini.google.com/notebook/52e65c10-c270-47ec-921e-a0dc3557d16a"
+    },
+    {
+      "name": "Tri-State Healthcare Ecosystem and Integration Blueprint",
+      "sources": 32,
+      "tokens": 1236620,
+      "last_viewed": "2026-11-24",
+      "url": "https://gemini.google.com/notebook/ba5dd60d-df23-472a-9f01-d98a406b6db8"
+    },
+    {
+      "name": "Government Mapping Source",
+      "sources": 53,
+      "tokens": 1230511,
+      "last_viewed": "2026-11-30",
+      "url": "https://gemini.google.com/notebook/ad750c7a-33e1-4312-b988-af4c88a607d1"
+    },
+    {
+      "name": "Henry H. Gray: Architect of Indiana's Geological Foundation",
+      "sources": 48,
+      "tokens": 1179801,
+      "last_viewed": "2026-11-24",
+      "url": "https://gemini.google.com/notebook/a660e372-3db0-4e0f-9e13-cb21e904450a"
+    },
+    {
+      "name": "Tucker Thermo PCM Thermal Battery Engineering Blueprint",
+      "sources": 49,
+      "tokens": 1147514,
+      "last_viewed": "2026-11-20",
+      "url": "https://gemini.google.com/notebook/63b85f55-0eff-4e01-9a89-3fc048bedd4d"
+    },
+    {
+      "name": "The Quantum Re-Activation of Legacy Innovation",
+      "sources": 50,
+      "tokens": 1041146,
+      "last_viewed": "2026-09-20",
+      "url": "https://gemini.google.com/notebook/2c8e4bff-9fa9-4221-9abd-348067b0a4a7"
+    },
+    {
+      "name": "Tri-State Systems Directory Architecture",
+      "sources": 51,
+      "tokens": 998237,
+      "last_viewed": "2026-12-11",
+      "url": "https://notebooklm.google.com/notebook/06faac4a-fb4f-4b35-b439-d5e61a44a78b"
+    },
+    {
+      "name": "Tri-State Desktop Release",
+      "sources": 73,
+      "tokens": 993266,
+      "last_viewed": "2026-12-11",
+      "url": "https://gemini.google.com/notebook/a8719652-4a65-4118-88a2-12b15ca8d199"
+    },
+    {
+      "name": "Tri-State River Valley 3D Adventure Game",
+      "sources": 17,
+      "tokens": 864893,
+      "last_viewed": "2026-12-12",
+      "url": "https://gemini.google.com/notebook/55514339-d8a4-4192-ad26-6257a34a5f8a"
+    },
+    {
+      "name": "V35",
+      "sources": 51,
+      "tokens": 857064,
+      "last_viewed": "2026-11-24",
+      "url": "https://gemini.google.com/notebook/317088c4-8486-4cf1-bc43-3d16bbc47d14"
+    },
+    {
+      "name": "Mini Deni AI: Sovereign Architecture for the Intelligent Edge",
+      "sources": 50,
+      "tokens": 843386,
+      "last_viewed": "2026-11-27",
+      "url": "https://gemini.google.com/notebook/9cc8c2a5-a32d-4884-90f5-bc485628bc29"
+    },
+    {
+      "name": "TuckerMoney Os",
+      "sources": 47,
+      "tokens": 837915,
+      "last_viewed": "2026-11-27",
+      "url": "https://gemini.google.com/notebook/5ab22ae3-2e12-4fdb-a9e9-d9ec47904667"
+    },
+    {
+      "name": "The Quantum GIT gRPC Implementation Guide",
+      "sources": 50,
+      "tokens": 823401,
+      "last_viewed": "2026-11-10",
+      "url": "https://gemini.google.com/notebook/716e2e16-4320-48a1-80f2-fefeb80d53b9"
+    },
+    {
+      "name": "Cinematic Project Engine",
+      "sources": 69,
+      "tokens": 820719,
+      "last_viewed": "2026-11-30",
+      "url": "https://gemini.google.com/notebook/6b06d530-0c56-4c62-89b4-cbb7d967122d"
+    },
+    {
+      "name": "Tri-State Systems Manager",
+      "sources": 45,
+      "tokens": 644477,
+      "last_viewed": "2026-11-30",
+      "url": "https://notebooklm.google.com/notebook/6112f6b6-84d9-4d8d-add4-24be7d9f41ab"
+    },
+    {
+      "name": "Quantum Rubik's Cure: Engineering the Sovereign Reality Protocol",
+      "sources": 51,
+      "tokens": 643218,
+      "last_viewed": "2026-11-24",
+      "url": "https://gemini.google.com/notebook/af912710-7943-49e7-a6f2-b900bebfe0d1"
+    },
+    {
+      "name": "The QGit gRPC Python Implementation Guide",
+      "sources": 46,
+      "tokens": 580683,
+      "last_viewed": "2026-10-08",
+      "url": "https://gemini.google.com/notebook/b5f16b39-d619-4dc8-ba8d-93b3d2f00515"
+    },
+    {
+      "name": "Tucker Power",
+      "sources": 29,
+      "tokens": 549927,
+      "last_viewed": "2026-11-13",
+      "url": "https://gemini.google.com/notebook/31652cf6-4e6b-4170-b656-38b4f6b8196c"
+    },
+    {
+      "name": "Tucker Power: Implementation and Utility Software Standards",
+      "sources": 50,
+      "tokens": 529643,
+      "last_viewed": "2026-11-24",
+      "url": "https://gemini.google.com/notebook/d4bef713-fbde-4e8b-a429-c7be6d7875d5"
+    },
+    {
+      "name": "Sovereign Deduplication Engine and the GOD1 Meta-Architecture Layers",
+      "sources": 50,
+      "tokens": 464874,
+      "last_viewed": "2026-09-22",
+      "url": "https://gemini.google.com/notebook/b54d65ef-651c-4de9-82c2-e3b25bd8e6bb"
+    },
+    {
+      "name": "OpenAPI and Web Development Repositories",
+      "sources": 49,
+      "tokens": 441865,
+      "last_viewed": "2026-10-26",
+      "url": "https://gemini.google.com/notebook/b93d5d0e-a070-4c4b-8ac9-1b92fa989424"
+    },
+    {
+      "name": "The PCM Mount Vernon Industrial Ecosystem for Tucker Thermal Batteries",
+      "sources": 49,
+      "tokens": 392611,
+      "last_viewed": "2026-10-24",
+      "url": "https://gemini.google.com/notebook/f9125162-a24f-4c26-8aff-2f38670dc9e5"
+    },
+    {
+      "name": "The Sovereign Discovery Engine: Innovation Spark Protocol",
+      "sources": 25,
+      "tokens": 380512,
+      "last_viewed": "2026-10-08",
+      "url": "https://gemini.google.com/notebook/9200254a-9dd2-4eef-9918-bae24fd7eb59"
+    },
+    {
+      "name": "Posey County",
+      "sources": 57,
+      "tokens": 372752,
+      "last_viewed": "2026-11-30",
+      "url": "https://gemini.google.com/notebook/82bf91ad-d0af-4c97-b779-45c38ba18dbd"
+    },
+    {
+      "name": "GLPG1P: Engineering the Sub-2nm Heterogeneous Microprocessor",
+      "sources": 48,
+      "tokens": 294289,
+      "last_viewed": "2026-11-19",
+      "url": "https://gemini.google.com/notebook/c52845e9-737d-4841-957d-f73a44a75a68"
+    },
+    {
+      "name": "The Identity of Anthony John Tucker",
+      "sources": 50,
+      "tokens": 293858,
+      "last_viewed": "2026-11-19",
+      "url": "https://notebooklm.google.com/notebook/749ac7dc-b6b9-4740-83bc-b27b4166aac4"
+    },
+    {
+      "name": "I-CARE Community Assistance Repository",
+      "sources": 15,
+      "tokens": 239300,
+      "last_viewed": "2026-12-12",
+      "url": "https://notebooklm.google.com/notebook/bb3b3b20-9fe5-45ad-a4a8-7f1d2b98da0b"
+    },
+    {
+      "name": "PTDT V35 USB edition",
+      "sources": 51,
+      "tokens": 131536,
+      "last_viewed": "2026-11-24",
+      "url": "https://gemini.google.com/notebook/ff71ff9a-1126-448c-b940-d1f41cf9f262"
+    },
+    {
+      "name": "Tri-State Systems Manager 4D Digital Twin Platform",
+      "sources": 3,
+      "tokens": 67006,
+      "last_viewed": "2026-12-12",
+      "url": "https://gemini.google.com/notebook/cdc82a62-417e-49d2-8ce0-d1ff158bf148"
+    },
+    {
+      "name": "Tucker Medical Research and Development System Architecture",
+      "sources": 7,
+      "tokens": 63926,
+      "last_viewed": "2026-11-30",
+      "url": "https://gemini.google.com/notebook/3d536558-b90b-486d-be46-c6ccbe9a6713"
+    },
+    {
+      "name": "Tri-State River Valley Grant Matrix",
+      "sources": 2,
+      "tokens": 50492,
+      "last_viewed": "2026-12-12",
+      "url": "https://gemini.google.com/notebook/4a67d02c-d73c-434f-8e36-45943e06be3c"
+    },
+    {
+      "name": "Tucker Medical Research and Development System",
+      "sources": 6,
+      "tokens": 40229,
+      "last_viewed": "2026-12-12",
+      "url": "https://gemini.google.com/notebook/8810e23e-4079-4cf5-b4cd-7f703d2c0de7"
+    },
+    {
+      "name": "Quantum CNC Hybrid Engineering and Operational Specifications",
+      "sources": 2,
+      "tokens": 37472,
+      "last_viewed": "2026-10-19",
+      "url": "https://gemini.google.com/notebook/85015106-889e-4a7d-ba0d-1a01dc4cbaaf"
+    },
+    {
+      "name": "Complete Song Album",
+      "sources": 21,
+      "tokens": 29216,
+      "last_viewed": "2026-10-19",
+      "url": "https://gemini.google.com/notebook/b04d1e3f-9a99-47ca-91c6-992983827be8"
+    },
+    {
+      "name": "Tucker Power and Utilities Planning Software",
+      "sources": 1,
+      "tokens": 11832,
+      "last_viewed": "2026-12-12",
+      "url": "https://gemini.google.com/notebook/f26de428-a601-4aff-ae82-605eb70a03c7"
+    },
+    {
+      "name": "Quantum Hybrid Renderer Architecture",
+      "sources": 3,
+      "tokens": 7061,
+      "last_viewed": "2026-11-24",
+      "url": "https://gemini.google.com/notebook/828c6234-9939-4c24-9b2a-b5f4d6ec5708"
+    },
+    {
+      "name": "Oak Grove Slim Music Album Repository",
+      "sources": 2,
+      "tokens": 5955,
+      "last_viewed": "2026-12-12",
+      "url": "https://notebooklm.google.com/notebook/a6f6371c-43c0-4bdc-a1b2-1a18b457d0cd"
+    },
+    {
+      "name": "Project John-John",
+      "sources": 1,
+      "tokens": 24,
+      "last_viewed": "2026-12-12",
+      "url": "https://gemini.google.com/notebook/12405f57-2ff9-4489-a3fa-59ee660e8784"
+    }
+  ]
+}

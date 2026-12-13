@@ -1,1 +1,219 @@
-PLACEHOLDER2
+{
+  "extracted": "2026-12-12",
+  "source": "NotebookLM",
+  "sections": [
+    {
+      "section": "Geospatial, Elevation & Digital Twin Infrastructure",
+      "sources": [
+        {
+          "title": "Indiana Statewide Elevation Catalog (AWS)",
+          "urls": [
+            "https://aws.amazon.com/marketplace/pp/prodview-fqzdn3akrwax6"
+          ]
+        },
+        {
+          "title": "Tri-State Systems Manager Live Memorial",
+          "urls": [
+            "https://atphobia22.github.io/Tri-State-Systems-Manager/"
+          ]
+        },
+        {
+          "title": "Tri-State Systems Manager Repository",
+          "urls": [
+            "https://github.com/ATphobia22/Tri-State-Systems-Manager"
+          ]
+        },
+        {
+          "title": "Tri-State River Valley Video Game",
+          "urls": [
+            "https://github.com/ATphobia22/Tri-State-River-Valley-Video-Game"
+          ]
+        }
+      ]
+    },
+    {
+      "section": "AI Agents, Symbolic Computation & Vector Databases",
+      "sources": [
+        {
+          "title": "Google Coral Architecture",
+          "urls": [
+            "https://developers.google.com/coral/guides/architecture"
+          ]
+        },
+        {
+          "title": "Vercel AI SDK",
+          "urls": [
+            "https://ai-sdk.dev/docs/introduction"
+          ]
+        },
+        {
+          "title": "IBM ReAct Agent Guide",
+          "urls": [
+            "https://www.ibm.com/think/topics/react-agent"
+          ]
+        },
+        {
+          "title": "ReAct to Ralph Loop (Alibaba Cloud)",
+          "urls": [
+            "https://www.alibabacloud.com/blog/from-react-to-ralph-loop-a-continuous-iteration-paradigm-for-ai-agents_602799"
+          ]
+        },
+        {
+          "title": "ReAct REPL Agent (Peter Roelants)",
+          "urls": [
+            "https://peterroelants.github.io/posts/react-repl-agent/"
+          ]
+        },
+        {
+          "title": "Imandra Neurosymbolic AI",
+          "urls": [
+            "https://www.imandra.ai/articles/imandra-universe-launch"
+          ]
+        },
+        {
+          "title": "HybridQuestion (arXiv:2602.03849)",
+          "urls": [
+            "https://arxiv.org/pdf/2602.03849"
+          ]
+        },
+        {
+          "title": "Common Lisp: A Gentle Introduction to Symbolic Computation (CMU)",
+          "urls": [
+            "https://www.cs.cmu.edu/~dst/LispBook/book.pdf"
+          ]
+        },
+        {
+          "title": "CrateDB Open Source Vector Database",
+          "urls": [
+            "https://cratedb.com/blog/open-source-vector-database"
+          ]
+        },
+        {
+          "title": "TurboVec (PyPI)",
+          "urls": [
+            "https://pypi.org/project/turbovec/"
+          ]
+        },
+        {
+          "title": "DeepChem (Drug Discovery & Quantum Chemistry)",
+          "urls": [
+            "https://github.com/deepchem/deepchem"
+          ]
+        },
+        {
+          "title": "MatterGen (Inorganic Materials Design)",
+          "urls": [
+            "https://github.com/ATphobia22/mattergen.git"
+          ]
+        }
+      ]
+    },
+    {
+      "section": "Quantum Computing, Silicon Design & Systems Performance",
+      "sources": [
+        {
+          "title": "Rigetti Computing & QCS Docs",
+          "urls": [
+            "https://www.rigetti.com/about-rigetti-computing",
+            "https://docs.rigetti.com/qcs"
+          ]
+        },
+        {
+          "title": "ITensor Tensor Network Library",
+          "urls": [
+            "https://itensor.org/"
+          ]
+        },
+        {
+          "title": "NVIDIA Matrix Multiplication Performance Guide",
+          "urls": [
+            "https://docs.nvidia.com/deeplearning/performance/dl-performance-matrix-multiplication/index.html"
+          ]
+        },
+        {
+          "title": "Digital IC Flow & Tools",
+          "urls": [
+            "https://www.allpcb.com/allelectrohub/is-ic-design-the-same-as-chip-design-digital-ic-flow-and-tools"
+          ]
+        },
+        {
+          "title": "RTL to GDSII VLSI Design Flow",
+          "urls": [
+            "https://www.takshila-vlsi.com/blog/rtl-to-gdsii-flow-vlsi-design/"
+          ]
+        },
+        {
+          "title": "Register-Transfer Level (RTL) Design Guide",
+          "urls": [
+            "https://www.wevolver.com/article/rtl-design-a-comprehensive-guide-to-unlocking-the-power-of-register-transfer-level-design"
+          ]
+        },
+        {
+          "title": "CloudNets Tail Latency in AI Networks",
+          "urls": [
+            "https://drivenets.com/resources/cloud-nets/season-4-ep-5-tail-latency/"
+          ]
+        },
+        {
+          "title": "Systems Saturday: Why Latency Lies to You",
+          "urls": [
+            "https://systemssaturday.substack.com/p/systems-saturday-1-why-latency-lies"
+          ]
+        }
+      ]
+    },
+    {
+      "section": "Patents, Semiotics & Scientific Foundations",
+      "sources": [
+        {
+          "title": "USPTO Basics of Prior Art Searching",
+          "urls": [
+            "https://www.uspto.gov/sites/default/files/documents/Basics-of-Prior-Art-Searching.pdf"
+          ]
+        },
+        {
+          "title": "USPTO 35 U.S.C. 101 Subject Matter Eligibility Memo",
+          "urls": [
+            "https://www.uspto.gov/sites/default/files/documents/memo-101-20250804.pdf"
+          ]
+        },
+        {
+          "title": "WIPO Standard Essential Patents",
+          "urls": [
+            "https://www.wipo.int/en/web/patents/topics/sep"
+          ]
+        },
+        {
+          "title": "PragmataPro Semiotics",
+          "urls": [
+            "https://fabrizioschiavi.github.io/pragmatapro-semiotics/"
+          ]
+        },
+        {
+          "title": "ACS Periodic Table of Elements",
+          "urls": [
+            "https://www.acs.org/education/whatischemistry/periodictable.html"
+          ]
+        },
+        {
+          "title": "Space Telescope Science Institute (STScI)",
+          "urls": [
+            "https://www.stsci.edu/site-map"
+          ]
+        },
+        {
+          "title": "JPMorganChase 2026 Tech Trends",
+          "urls": [
+            "https://www.jpmorganchase.com/content/dam/jpmorganchase/documents/technology/tech-trends-2026-report.pdf"
+          ]
+        },
+        {
+          "title": "UP Partners \u2014 The Kinetic Age 2026",
+          "urls": [
+            "https://up.partners/wp-content/uploads/2026/04/The-Kinetic-Age-2026.pdf"
+          ]
+        }
+      ]
+    }
+  ]
+}
