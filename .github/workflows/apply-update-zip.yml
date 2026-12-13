@@ -14,15 +14,17 @@ jobs:
         uses: actions/checkout@v4
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
+          fetch-depth: 0
 
       - name: Download and extract update zip
         run: |
           set -euo pipefail
           curl -sL -o /tmp/John-John-Update-2026-12-12.zip \
             "https://raw.githubusercontent.com/ATphobia22/John-John/main/John-John-Update-2026-12-12.zip"
-          unzip -o /tmp/John-John-Update-2026-12-12.zip -d .
-          # Keep the zip itself; do not leave nested junk
-          rm -f /tmp/John-John-Update-2026-12-12.zip
+          # Extract everything except .github/workflows (GITHUB_TOKEN cannot update workflow files)
+          unzip -o /tmp/John-John-Update-2026-12-12.zip -d /tmp/jj-update
+          rsync -a --exclude '.github/workflows' /tmp/jj-update/ ./
+          rm -rf /tmp/John-John-Update-2026-12-12.zip /tmp/jj-update
 
       - name: Commit and push
         run: |
@@ -35,4 +37,5 @@ jobs:
             exit 0
           fi
           git commit -m "Weave Biography in Code, Eco-Valley Hub, and repo manifest into main"
-          git push origin main
+          git pull --rebase origin main || true
+          git push origin HEAD:main
