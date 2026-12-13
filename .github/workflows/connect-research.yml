@@ -11,24 +11,21 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
 
-      - name: Build research hub from inventories
-        run: python3 scripts/connect_research.py
+      - name: Build JSON mirrors and research hub
+        run: |
+          set -euo pipefail
+          python3 scripts/build_research_hub.py
 
-      - name: Commit and push
+      - name: Commit
         run: |
           set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           rm -rf scripts/payload || true
-          git add docs/data/notebooklm.json docs/data/research-sources.json docs/data/inventory-index.json docs/research docs/index.html
+          git add docs/data docs/research docs/index.html
           git add -u scripts/payload 2>/dev/null || true
-          if git diff --cached --quiet; then
-            echo "No changes"
-            exit 0
-          fi
+          if git diff --cached --quiet; then echo No changes; exit 0; fi
           git commit -m "Connect research inventories into Pages: NotebookLM, sources, Research Hub"
           git pull --rebase origin main || true
           git push origin HEAD:main
