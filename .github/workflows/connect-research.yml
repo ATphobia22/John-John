@@ -12,17 +12,82 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Build JSON mirrors and research hub
+      - name: Build research data and hub
         run: |
           set -euo pipefail
-          python3 scripts/build_research_hub.py
+          python3 <<'PY'
+          import json, re, shutil
+          from pathlib import Path
+          from datetime import datetime, timezone
+          root = Path('.')
+          (root/'docs/data').mkdir(parents=True, exist_ok=True)
+          (root/'docs/research').mkdir(parents=True, exist_ok=True)
+          nb_md = (root/'inventories/notebooklm-notebooks.md').read_text(encoding='utf-8', errors='replace')
+          notebooks=[]
+          for line in nb_md.splitlines():
+              if not line.startswith('|') or 'Notebook' in line or re.search(r'\|\s*---', line):
+                  continue
+              parts=[p.strip() for p in line.strip('|').split('|')]
+              if len(parts)<5: continue
+              name,sources,tokens,last,link=parts[:5]
+              m=re.search(r'\((https?://[^)]+)\)', link)
+              try:
+                  notebooks.append({'name':name,'sources':int(sources.replace(',','')),'tokens':int(tokens.replace(',','')),'last_viewed':last,'url':m.group(1) if m else ''})
+              except ValueError:
+                  pass
+          (root/'docs/data/notebooklm.json').write_text(json.dumps({'verified':'2026-12-12','total_notebooks':59,'total_sources':2414,'total_tokens':91085970,'notebooks':notebooks}, indent=2))
+          print('nb', len(notebooks))
+          src_md=(root/'inventories/researched-sources-index.md').read_text(encoding='utf-8', errors='replace')
+          sections,current=[],None
+          for line in src_md.splitlines():
+              if line.startswith('## '):
+                  current={'section':line[3:].strip(),'sources':[]}; sections.append(current)
+              elif line.startswith('- ') and current is not None:
+                  text=line[2:].strip(); urls=re.findall(r'https?://\S+', text)
+                  title=text
+                  if urls:
+                      m=re.search(r'https?://', text)
+                      title=text[:m.start()].strip(' :-|') if m else urls[0]
+                  current['sources'].append({'title':title or (urls[0] if urls else text),'urls':urls})
+          (root/'docs/data/research-sources.json').write_text(json.dumps({'extracted':'2026-12-12','source':'NotebookLM','sections':sections}, indent=2))
+          print('sec', len(sections))
+          inv=[]
+          for p in sorted((root/'inventories').rglob('*')):
+              if p.is_file():
+                  rel=p.as_posix()
+                  inv.append({'path':rel,'name':p.name,'size':p.stat().st_size,'pages_url':f'../research/{p.name}' if p.parent.name=='inventories' else None,'github_url':f'https://github.com/ATphobia22/John-John/blob/main/{rel}'})
+          for name in ['BIOGRAPHY-IN-CODE.md','MASTER-COLLECTION.md','README.md']:
+              p=root/name
+              if p.exists():
+                  inv.append({'path':name,'name':name,'size':p.stat().st_size,'pages_url':f'../research/{name}','github_url':f'https://github.com/ATphobia22/John-John/blob/main/{name}'})
+          (root/'docs/data/inventory-index.json').write_text(json.dumps({'built':datetime.now(timezone.utc).strftime('%Y-%m-%d'),'count':len(inv),'files':inv}, indent=2))
+          print('inv', len(inv))
+          for rel in ['inventories/notebooklm-notebooks.md','inventories/researched-sources-index.md','inventories/tuckerinc82-eco-valley-faq.md','inventories/github-loc-breakdown.md','inventories/drive-delta-2026-12-12.md','inventories/drive-inventory.md','inventories/keep-architecture-notes.md','inventories/gmail-correspondence-index.md','inventories/icloud-access-report.md','inventories/goals-list.txt','BIOGRAPHY-IN-CODE.md','MASTER-COLLECTION.md','README.md']:
+              s=root/rel
+              if s.exists():
+                  shutil.copy2(s, root/'docs/research'/s.name)
+          hub = '''<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>Research Hub</title><script src="https://cdn.tailwindcss.com/3.4.17"></script></head><body class="bg-[#faf9f5] text-[#17181a] min-h-screen p-4"><a class="text-[#1f4e5f] font-bold" href="../index.html">&larr; Portal</a><h1 class="text-xl font-bold mt-2">Research & Documentation Hub</h1><p class="text-xs text-[#4a4e54] mb-4">NotebookLM · inventories · researched sources · family-safe</p><div class="grid gap-3 sm:grid-cols-4 mb-4"><div class="border rounded-xl p-3 bg-white"><div class="text-xs">NotebookLM</div><div class="text-2xl font-bold text-[#1f4e5f]" id="s-nb">-</div></div><div class="border rounded-xl p-3 bg-white"><div class="text-xs">Tokens</div><div class="text-2xl font-bold" id="s-tok">-</div></div><div class="border rounded-xl p-3 bg-white"><div class="text-xs">Sources</div><div class="text-2xl font-bold text-[#2b6e52]" id="s-src">-</div></div><div class="border rounded-xl p-3 bg-white"><div class="text-xs">Inventory</div><div class="text-2xl font-bold" id="s-inv">-</div></div></div><section class="border rounded-2xl p-4 bg-white mb-4"><h2 class="font-bold mb-2">Docs on site</h2><div id="docs" class="grid gap-2 sm:grid-cols-3"></div></section><section class="border rounded-2xl p-4 bg-white mb-4"><h2 class="font-bold mb-2">NotebookLM</h2><input id="f" class="border rounded px-2 py-1 text-sm mb-2 w-64" placeholder="Filter"/><table class="w-full text-sm"><thead><tr class="text-left text-xs"><th>Name</th><th>Src</th><th>Tokens</th><th>Open</th></tr></thead><tbody id="nb"></tbody></table></section><section class="border rounded-2xl p-4 bg-white mb-4"><h2 class="font-bold mb-2">Researched sources</h2><div id="src"></div></section><section class="border rounded-2xl p-4 bg-white"><h2 class="font-bold mb-2">Inventory index</h2><table class="w-full text-sm"><thead><tr class="text-left text-xs"><th>Path</th><th>Size</th><th>Link</th></tr></thead><tbody id="inv"></tbody></table></section><script>const fmt=n=>(n||0).toLocaleString();const docs=[['Biography','BIOGRAPHY-IN-CODE.md'],['Master Collection','MASTER-COLLECTION.md'],['NotebookLM','notebooklm-notebooks.md'],['Sources','researched-sources-index.md'],['Eco-Valley FAQ','tuckerinc82-eco-valley-faq.md'],['LOC','github-loc-breakdown.md'],['Drive Delta','drive-delta-2026-12-12.md'],['Drive Inventory','drive-inventory.md'],['Keep','keep-architecture-notes.md'],['Gmail','gmail-correspondence-index.md'],['iCloud','icloud-access-report.md'],['Goals','goals-list.txt'],['README','README.md']];document.getElementById('docs').innerHTML=docs.map(([l,f])=>`<a class="border rounded px-2 py-1 text-sm" href="./${f}">${l}</a>`).join('');let all=[];function paint(q=''){q=q.toLowerCase();document.getElementById('nb').innerHTML=all.filter(n=>!q||n.name.toLowerCase().includes(q)).map(n=>`<tr class="border-t"><td class="py-1 pr-2">${n.name}</td><td class="font-mono text-xs">${fmt(n.sources)}</td><td class="font-mono text-xs">${fmt(n.tokens)}</td><td>${n.url?`<a class="text-[#1f4e5f] underline text-xs" href="${n.url}" target="_blank" rel="noopener">Open</a>`:'-'}</td></tr>`).join('');}Promise.all([fetch('../data/notebooklm.json').then(r=>r.json()),fetch('../data/research-sources.json').then(r=>r.json()),fetch('../data/inventory-index.json').then(r=>r.json())]).then(([nb,src,inv])=>{document.getElementById('s-nb').textContent=fmt(nb.total_notebooks||nb.notebooks.length);document.getElementById('s-tok').textContent=fmt(nb.total_tokens);document.getElementById('s-src').textContent=fmt((src.sections||[]).reduce((a,s)=>a+(s.sources||[]).length,0));document.getElementById('s-inv').textContent=fmt(inv.count);all=nb.notebooks||[];paint();document.getElementById('f').oninput=e=>paint(e.target.value);document.getElementById('src').innerHTML=(src.sections||[]).map(s=>`<div class="mb-2"><h3 class="font-semibold text-[#1f4e5f]">${s.section}</h3><ul class="list-disc pl-5 text-sm">${(s.sources||[]).map(x=>`<li>${x.title||''} ${(x.urls||[]).map(u=>`<a class="text-[#1f4e5f] underline" href="${u}" target="_blank" rel="noopener">link</a>`).join(' ')}</li>`).join('')}</ul></div>`).join('');document.getElementById('inv').innerHTML=(inv.files||[]).map(f=>`<tr class="border-t"><td class="font-mono text-xs py-1">${f.path}</td><td class="font-mono text-xs">${fmt(f.size)}</td><td><a class="text-xs underline text-[#1f4e5f]" href="${f.github_url}" target="_blank" rel="noopener">GitHub</a></td></tr>`).join('');}).catch(e=>{document.getElementById('nb').innerHTML=`<tr><td colspan="4" class="text-red-700">${e.message}</td></tr>`;});</script></body></html>'''
+          (root/'docs/research/index.html').write_text(hub, encoding='utf-8')
+          print('hub written')
+          idx=root/'docs/index.html'
+          if idx.exists():
+              t=idx.read_text(encoding='utf-8')
+              if './research/' not in t:
+                  m=re.search(r'data-tab="ecovalley"[^>]*>Eco-Valley[^<]*</button>', t)
+                  if m:
+                      t=t.replace(m.group(0), m.group(0)+'\n        <a href="./research/" class="rounded-lg border border-pine/40 bg-pine/10 px-2.5 py-1.5 text-xs font-semibold text-pine transition hover:bg-pine/20 sm:px-3 sm:text-sm">Research Hub</a>', 1)
+                      idx.write_text(t, encoding='utf-8')
+                      print('nav linked')
+          # cleanup placeholders
+          import shutil as sh
+          sh.rmtree(root/'scripts/payload', ignore_errors=True)
+          PY
 
-      - name: Commit
+      - name: Commit and push
         run: |
           set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          rm -rf scripts/payload || true
           git add docs/data docs/research docs/index.html
           git add -u scripts/payload 2>/dev/null || true
           if git diff --cached --quiet; then echo No changes; exit 0; fi
