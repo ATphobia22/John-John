@@ -1,0 +1,5 @@
+GitHub Pages deployment revision: 2026-12-18
+
+The homepage now includes the Uploaded Source Review panel and direct links to the review and machine-readable inventory.
+Source commit: 316474d0566c191429dacf74183e31c81ff1d029
+This file records the deployment-trigger commit; it is not a deployment-success claim.
