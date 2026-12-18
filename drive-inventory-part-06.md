@@ -1,0 +1,445 @@
+# Google Drive Inventory — Part 6 of 7
+
+Full inventory split into 7 parts because GitHub's file API rejects a single 498 KB push in one call. Part 6 covers lines 2206–2646 of the full 3,083-line inventory. See `inventories/drive-inventory.md` for the index.
+
+- [Dockerfile.console](https://drive.google.com/file/d/1hMcDPdjD-DumVAQ_366fXHnAQWsZY3dv/view?usp=drivesdk) — binary — 1.3 KB — modified 2026-09-26
+- [docs/aces_pipeline_verification.md](https://docs.google.com/document/d/1Ez0jUIe3xPtRncUVGHcxGib40m6s_mWKvPM194CP1Io/edit?usp=drivesdk) — Google Doc — 1.7 KB — modified 2026-08-16
+- [docs/ptdt-v34/FEMA_BRIC_GRANT_AND_DATA_DOSSIER_VER...](https://docs.google.com/document/d/1H4h9J2_gsV0lZcDMg28N4rKz788Qiimd_I6adslOKWw/edit?usp=drivesdk) — Google Doc — 3.8 KB — modified 2026-08-15
+- [docs/ptdt-v34/MASTER_COMPLETE_CODE_COMPENDIUM.md](https://docs.google.com/document/d/1CiSUtD5uJQV4frjHnE3wWnMmEwhrs7XhpVgnWpN3O0k/edit?usp=drivesdk) — Google Doc — 365.4 KB — modified 2026-08-16
+- [docs/ptdt-v34/MASTER_FINAL_WIRED_REPOSITORY.md](https://docs.google.com/document/d/1mfv8oJKTZCUuJUzC1hU2ABI_UXdkf2YwKlGVwXlOXM4/edit?usp=drivesdk) — Google Doc — 32.2 KB — modified 2026-08-16
+- [docs/ptdt-v34/MASTER_GOVERNMENT_SUBMISSION_AND_SYS...](https://docs.google.com/document/d/15VhOEuxuwWRfmORWjZgMRtA6SU7Zu2-u62zxsRQ-1yo/edit?usp=drivesdk) — Google Doc — 17.0 KB — modified 2026-08-15
+- [docs/ptdt-v34/MASTER_REPOSITORY_AND_COMPONENT_COMP...](https://docs.google.com/document/d/1IhcQ_zxUNReoRl4cMQUY1tkR98MpBEte2A0_QyJ8bGw/edit?usp=drivesdk) — Google Doc — 5.1 KB — modified 2026-08-15
+- [docs/ptdt-v34/MASTER_SOVEREIGN_GOVERNMENT_COMPENDI...](https://docs.google.com/document/d/18aR52iOAOCSvMoAuexQvBLLvga12FYNDjYHF25Bam2I/edit?usp=drivesdk) — Google Doc — 16.0 KB — modified 2026-08-15
+- [docs/ptdt-v34/MASTER_SYSTEM_SPECIFICATION_V34.md](https://docs.google.com/document/d/1hpbi5akuotfVrU_LNmIj3E__NHjroMsxIFwYGKi3mdk/edit?usp=drivesdk) — Google Doc — 5.9 KB — modified 2026-08-15
+- [docs/ptdt-v34/MASTER_UNIFIED_COMPENDIUM_ALL_VERSIO...](https://docs.google.com/document/d/1Wm5gzOy9dZhsPy5oBOGRhFFKAvBDXUuRVxcNPWHvfU4/edit?usp=drivesdk) — Google Doc — 6.0 KB — modified 2026-08-15
+- [docs/ptdt-v34/MASTER_USACE_FEDERATION_PIPELINE.md](https://docs.google.com/document/d/1gq8HLZjhd5jQ6go9rF1vU2ys-CjLSIry76Azp5wynAw/edit?usp=drivesdk) — Google Doc — 6.4 KB — modified 2026-08-16
+- [docs/ptdt-v34/MASTER_WEB_SOURCES_AND_VERSIONS_SPEC...](https://docs.google.com/document/d/1fiqMoM4y_Ivgn-cibBRh-qShtAvC8HIakA_2gJneskw/edit?usp=drivesdk) — Google Doc — 40.4 KB — modified 2026-08-15
+- [docs/ptdt-v34/QG04_AND_VRAM_BUDGETS.md](https://docs.google.com/document/d/1diqU_lPOaTK48lzWi50LGpdCN7DkRJiKGtcvnXGaB5Y/edit?usp=drivesdk) — Google Doc — 16.7 KB — modified 2026-08-15
+- [docs/Repository_Integration_and_Deployment_Master_...](https://docs.google.com/document/d/1uKFYtwxyNH8ngrrmYfQexNAXq3XfXlCY2KiODsR-mXA/edit?usp=drivesdk) — Google Doc — 4.5 KB — modified 2026-07-27
+- [docs/Verification_and_Compliance_Summary.md](https://docs.google.com/document/d/1DIcr7-Viw4N2lEr4T9kpBCSc1sG-V6NULMA-AjDtLYg/edit?usp=drivesdk) — Google Doc — 2.6 KB — modified 2026-07-27
+- [download-offline-authoritative-data.ps1](https://drive.google.com/file/d/1uzhKLxc6F47GZQjD64acTCmWyto9Qfnu/view?usp=drivesdk) — binary — 31.2 KB — modified 2026-11-07
+- [DRAFT-Form-49367-TriState-Wabash-Ohio.md](https://docs.google.com/document/d/186YnbfX53N5Rd44zdwXowvIDz1eGdve4/edit?usp=drivesdk&ouid=109378048563094855542&rtpof=true&sd=true) — Markdown — 4.9 KB — modified 2026-09-26
+- [ELEVATION-FLOOD-AUTHORITIES.md](https://docs.google.com/document/d/1V6yKLWfY3VLsfQsdrC8H8pI7Km0J4pea/edit?usp=drivesdk&ouid=109378048563094855542&rtpof=true&sd=true) — Markdown — 4.5 KB — modified 2026-09-26
+- [Engineering_State_Binary_Serialization__Conceptual_Struct_.cpp](https://drive.google.com/file/d/155aPoJxK4f3UFVgVeNc0lWS2PqBDX_Yj/view?usp=drivesdk) — binary — 1.6 KB — modified 2026-09-26
+- [Engines Pys.pdf](https://drive.google.com/file/d/1KMRjAr9La07dSU3K4O3jotoMKefSoUC9/view?usp=drivesdk) — PDF — 102.3 KB — modified 2026-07-18
+- [environmental_risk_report.geojson](https://drive.google.com/file/d/1EQsUnAKg-jgsrzwkn6-F1P1ai2Nyr_hw/view?usp=drivesdk) — GeoJSON — 4.5 KB — modified 2026-10-07
+- [Evidence seal](https://docs.google.com/document/d/1YvD-X7ijUESwzbpE2l3Us_xLJoROHSJNfwp-1zex0-I/edit?usp=drivesdk) — Google Doc — 1.7 KB — modified 2026-07-28
+- [evidence_artifact.proto](https://drive.google.com/file/d/1JY5bFbyjpx_WueJfGnGwaOIIOLo1_HuH/view?usp=drivesdk) — binary — 1.9 KB — modified 2026-09-26
+- [Execution and api core](https://docs.google.com/document/d/16sHR_QH05ot0UiC8FBa9YXabZWLNJa2wMuBkR2cOI4U/edit?usp=drivesdk) — Google Doc — 8.8 KB — modified 2026-07-28
+- [Executive Summary.pdf](https://drive.google.com/file/d/18LroGWI86SSu5fioHiiNvkRPPqQIhGPH/view?usp=drivesdk) — PDF — 136.0 KB — modified 2026-11-07
+- [explore the Unreal Engine 5.8 deployment setup, dive into the deterministic engineering pipeline configuration, examine how the geospatial data layers are mapped inside this digital twin project, also 3d rendering of digital twin](https://docs.google.com/document/d/1Mj91lTSAw0fWj1lTdzjPNQjmGA1NO4CJ4c4QEACsrhA/edit?usp=drivesdk) — Google Doc — 5.2 KB — modified 2026-09-29
+- [export_gocad_4d.py](https://drive.google.com/file/d/17sHmySjMujAHJ659hVo2SETqCsIxxd67/view?usp=drivesdk) — Python — 11.3 KB — modified 2026-10-08
+- [Family Code](https://docs.google.com/document/d/17PsqlMfvmi-2YMDUcSW9cWzTTU1tWOmg8DpR6cmFqDE/edit?usp=drivesdk) — Google Doc — 13.5 KB — modified 2026-06-13
+- [Family Engineering System Master Audit and Valuati...](https://docs.google.com/document/d/1sKjTOxr2gc1PgZ2Hx8wtVIL_pmyWGMLs4Q6oC7UKgxs/edit?usp=drivesdk) — Google Doc — 9.4 KB — modified 2026-07-28
+- [FEMA BCA](https://docs.google.com/document/d/1SWQlmAxlaGSrScMxJqz6MrYDZmtSYufekACpJe0ZZ7M/edit?usp=drivesdk) — Google Doc — 3.7 KB — modified 2026-07-27
+- [FEMA Benefit-Cost Analysis (BCA) Data Package: 13101 Bonebank Road](https://docs.google.com/document/d/1HaNHAdUnKpsqXsVZaBgDgzlBW--8z6Rlgshi3asPXyE/edit?usp=drivesdk) — Google Doc — 3.3 KB — modified 2026-08-17
+- [FEMA BRIC 2026 SHA-256 Sealing Protocol](https://docs.google.com/document/d/1WNRNh3Yw6Yyk3ZMKKzNjwQLmP6j4337zZ1Qg9wdjjGU/edit?usp=drivesdk) — Google Doc — 17.2 KB — modified 2026-08-15
+- [FEMA BRIC 2026 SHA-256 Sealing Protocol.pdf](https://drive.google.com/file/d/1RHGipvkhlkhECj2lK5fNyIvY0tftmjNv/view?usp=drivesdk) — PDF — 234.2 KB — modified 2026-08-16
+- [FEMA Evidence](https://docs.google.com/document/d/1Poo44kNiBqMLeKVR6-IudbeCJyDNcMIyJizS9vmdcU0/edit?usp=drivesdk) — Google Doc — 3.0 KB — modified 2026-09-24
+- [FEMA Insurance? Investagate.pdf](https://drive.google.com/file/d/1FRRf9ABLg_E3Jno_REjpWvcTxnc4T9I1/view?usp=drivesdk) — PDF — 728.7 KB — modified 2026-10-08
+- [FEMA overcharged](https://docs.google.com/document/d/11fgRJ9u1Bn20gQN3NEFu8nYB3mNahWgWBVE7A6q_NAo/edit?usp=drivesdk) — Google Doc — 55.1 KB — modified 2026-10-07
+- [FEMA pipeline](https://docs.google.com/document/d/1-pPwM5JXB0xoAn0cCThj4CsgB6givgXFZEg5dsPrjc0/edit?usp=drivesdk) — Google Doc — 9.2 KB — modified 2026-07-28
+- [FEMA psd Gen](https://docs.google.com/document/d/1PHZhV1b4DeeDj5utvuqEpxmDaroLQEpmGg3bGPNEeJ0/edit?usp=drivesdk) — Google Doc — 3.6 KB — modified 2026-07-27
+- [fema-480_floodplain-management-study-guide_local-officials.pdf](https://drive.google.com/file/d/19cIU4pYitZ7scm-lLPTOcbfTLvmf0EXx/view?usp=drivesdk) — PDF — 10.0 MB — modified 2026-11-07
+- [fema-mtez-loma-filled.docx](https://docs.google.com/document/d/1dUpeoSQ7raIsvJafXSep9QTcrc1GnVrP/edit?usp=drivesdk&ouid=109378048563094855542&rtpof=true&sd=true) — DOCX — 29.0 KB — modified 2026-09-26
+- [FEMA-NFHL-LAYER-TYPES.md](https://docs.google.com/document/d/1XgJoJ09a4D1Bm-VeH1jl8ZspgBzGyhX2/edit?usp=drivesdk&ouid=109378048563094855542&rtpof=true&sd=true) — Markdown — 1.6 KB — modified 2026-11-07
+- [FEMA-NFHL-LAYER-TYPES.pdf](https://drive.google.com/file/d/1boF2STONCcJY82osThQMCEsIfMDdr_3R/view?usp=drivesdk) — PDF — 14.5 KB — modified 2026-11-07
+- [fema_accepting-numerical-models-guidance.pdf](https://drive.google.com/file/d/1rLy_3lmFsgQQmuG9Y5OF-qB2SIqxjjDu/view?usp=drivesdk) — PDF — 392.4 KB — modified 2026-11-07
+- [FEMA_BRIC_GRANT_AND_DATA_DOSSIER_VER....pdf](https://drive.google.com/file/d/16nsn_e5xbeN7LCB1K_qz_Y-cTbLOk0-1/view?usp=drivesdk) — PDF — 78.5 KB — modified 2026-08-16
+- [fema_clarification-of-nfip-criteria-for-certification-of-coastal-hydrologic-hydraulic-models_10-10-2001.pdf](https://drive.google.com/file/d/1GspVOHqp2RgfyIDp6mu9rodXlD6gmbCH/view?usp=drivesdk) — PDF — 77.2 KB — modified 2026-11-07
+- [FEMA_NFHL_v3.2.kmz](https://drive.google.com/file/d/1iF988jVTj2e8oTWaplYKfnNOeS6UXuLT/view?usp=drivesdk) — application/vnd.google-earth.kmz — 93.1 KB — modified 2026-07-18
+- [fema_rm-flood-risk-analysis-mapping-policy-rev14.pdf](https://drive.google.com/file/d/1sWDmDIkkt519fLGh5Bf1TmejonTKCpN8/view?usp=drivesdk) — PDF — 1.7 MB — modified 2026-11-07
+- [Field Operations Manual: PTDT v35 Sovereign USB Deployment & Validation](https://docs.google.com/document/d/1sxzjZAtlOCzl1BhzrAoGcAseXI9R2_HE50InPLSeTDw/edit?usp=drivesdk) — Google Doc — 8.0 KB — modified 2026-08-26
+- [Field Operations Manual: PTDT v35 Sovereign USB Deployment & Validation](https://docs.google.com/document/d/1O9vSdjv44LohevBZTLqmvNmFtipUlQ61Uh3uzC1EWqc/edit?usp=drivesdk) — Google Doc — 8.0 KB — modified 2026-08-27
+- [File_000](https://drive.google.com/file/d/1BR3XtuANL6TQgnccbs6x-UmX2sGWrur6/view?usp=drivesdk) — ZIP — 329.7 MB — modified 2026-09-26
+- [File_001](https://drive.google.com/file/d/1_WrWr6R07U7LN0vHoQa6hLAVKEmNi1vS/view?usp=drivesdk) — ZIP — 1.1 MB — modified 2026-09-26
+- [File_002.gdb](https://drive.google.com/file/d/1_WtSy4diOujB0fxIqN0cx5RWm42OqEP9/view?usp=drivesdk) — ZIP — 15.5 MB — modified 2026-09-26
+- [Final BO.pdf](https://drive.google.com/file/d/19Wt8_s2PrdjWDguqlKeQ9zsHGPsKAg9O/view?usp=drivesdk) — PDF — 557.0 KB — modified 2026-11-07
+- [flash-usb-duplicator.ps1](https://drive.google.com/file/d/1zmSjz7FAXR6AUPr6PXqb2vducXBQkXt8/view?usp=drivesdk) — binary — 8.6 KB — modified 2026-09-26
+- [flash-wear-mitigation-report.md](https://docs.google.com/document/d/1Q9_K0MgthZFYv7c55LmaKvaw0VjAS-D0/edit?usp=drivesdk&ouid=109378048563094855542&rtpof=true&sd=true) — Markdown — 10.3 KB — modified 2026-09-26
+- [FloodSimulator.tsx.fixed](https://drive.google.com/file/d/1xjgwN8fBL4SiQdyXGauwoxoT3Y4CNh-P/view?usp=drivesdk) — binary — 39.9 KB — modified 2026-11-07
+- [FLOODWAY-FIS-FARA-ROLE.md](https://docs.google.com/document/d/1KMaGrFiczbjgd3pFPtgNLtNwliM40a20/edit?usp=drivesdk&ouid=109378048563094855542&rtpof=true&sd=true) — Markdown — 4.0 KB — modified 2026-09-26
+- [Fortified_USB_Deployment_Script.ps1](https://drive.google.com/file/d/1jKxVSGUajHu3bMjoXvEqBq0qiszmAcq5/view?usp=drivesdk) — binary — 2.2 KB — modified 2026-09-26
+- [From Maps to Moviesv2](https://docs.google.com/document/d/1SZIODpAtoFNfAQBbaa0o3VFjltYLjAHvACYnuwx1RME/edit?usp=drivesdk) — Google Doc — 176.2 KB — modified 2026-08-05
+- [Front/back Microsoft](https://docs.google.com/document/d/1HXgjKRMVz4JpmVmL2b8XIPIswXnhnYNxEvnuUgtjuBk/edit?usp=drivesdk) — Google Doc — 21.5 KB — modified 2026-07-28
+- [Full 3D roadmap](https://docs.google.com/document/d/1I03aNK8r8Rlw7RjfHh31YVTmBSUrhffaBW0j1-kQBp8/edit?usp=drivesdk) — Google Doc — 103.4 KB — modified 2026-08-01
+- [Full tree architecture jump off](https://docs.google.com/document/d/1Zvk6JUp2RD_4_PwWUplkp18c9TDvENgiBbSHZErFMpw/edit?usp=drivesdk) — Google Doc — 7.3 KB — modified 2026-07-28
+- [generate the official FEMA Form 81-92 (MT-1) structural data field mapping text block to streamline the application process for him](https://docs.google.com/document/d/1dYn0JCligEPh-d-9jZaTwG4fE6j3A_8KArNw02mMFEo/edit?usp=drivesdk) — Google Doc — 3.5 KB — modified 2026-09-21
+- [generate-certs.ps1](https://drive.google.com/file/d/1lNPiCz8ozQ-Kbrt62vYdoo7FUGRotSXX/view?usp=drivesdk) — binary — 6.5 KB — modified 2026-09-26
+- [GEODETIC-HTDP-ITRF-NADCON5.md](https://docs.google.com/document/d/1oP49gbzoKjqZT2c0KhfuWNi-g5gewgPs/edit?usp=drivesdk&ouid=109378048563094855542&rtpof=true&sd=true) — Markdown — 4.1 KB — modified 2026-09-26
+- [GIS data](https://docs.google.com/document/d/1L0qH6mibKGA_6yMQCTss_dHpuSBiCF26aiGp_QZvjI8/edit?usp=drivesdk) — Google Doc — 2.4 KB — modified 2026-07-27
+- [gis_posey.py](https://drive.google.com/file/d/1UIIYD8M6ocHJuKaZy_82BgZSNpn_6mpc/view?usp=drivesdk) — Python — 13.9 KB — modified 2026-05-15
+- [GisOperationsHUD.tsx](https://drive.google.com/file/d/1hA8d1Ctx-PAQEOUy8BoYOtobDdOtoIQG/view?usp=drivesdk) — binary — 19.8 KB — modified 2026-09-26
+- [GitHub workflow](https://docs.google.com/document/d/11-gHFoIB6LDTkYXODt0ToYl5e4Xey1lOqkhH51FYT-8/edit?usp=drivesdk) — Google Doc — 6.8 KB — modified 2026-07-28
+- [github-actions-artifact-12605423122.zip](https://drive.google.com/file/d/1dNWLoB91oLMb-Z2jTzDZ7PaB5us2CP7w/view?usp=drivesdk) — ZIP — 1.4 KB — modified 2026-11-07
+- [Godot 4.6 seal](https://docs.google.com/document/d/1M308k9th9tRtp-zAleA4XpRDwZCvl2ie_PHaugcLAJM/edit?usp=drivesdk) — Google Doc — 1.6 KB — modified 2026-07-27
+- [Google.pdf](https://drive.google.com/file/d/1AfpkFamCMW-pjX_RJSNPsOF7PEa-cH0n/view?usp=drivesdk) — PDF — 89.1 KB — modified 2026-11-07
+- [Government Agency Technical Dossier](https://docs.google.com/document/d/1kuPlI2meggaK7A_cX3z1ozrBn48m5scc_wm6Ih_BKfo/edit?usp=drivesdk) — Google Doc — 5.7 KB — modified 2026-07-28
+- [Grant and Data Requirements](https://docs.google.com/document/d/1LPdcytWtSElp87onLlf9VmlK3eYjP6QXSi2qmA1Atfg/edit?usp=drivesdk) — Google Doc — 2.4 KB — modified 2026-07-27
+- [Grpc databricks](https://docs.google.com/document/d/1U6YaUAuceXFcogSo0SK00NYYlD91osYya2gERC6kA28/edit?usp=drivesdk) — Google Doc — 4.3 KB — modified 2026-07-27
+- [Hazus-MH flood loss estimation on a web-based system.pdf](https://drive.google.com/file/d/1a4_06Y3-9YMi9nOyLyZFbXVx96DNbEYM/view?usp=drivesdk) — PDF — 3.1 MB — modified 2026-09-26
+- [hec-gate-schema.json](https://drive.google.com/file/d/1k8YziWLkbOqR6X2dwFxc7FZv1v2US9Cv/view?usp=drivesdk) — JSON — 450.0 B — modified 2026-11-07
+- [Hec-Ras 2d](https://docs.google.com/document/d/1KM2FqTpXPjHkaxuIxlVxIb2pBCqbQOUao3cLEtettDo/edit?usp=drivesdk) — Google Doc — 2.9 KB — modified 2026-07-27
+- [Hec-Ras and fema](https://docs.google.com/document/d/19Tb2123TplSJPDJWI-cc01sXBxVkkMk-75clC0W8c2E/edit?usp=drivesdk) — Google Doc — 43.7 KB — modified 2026-08-09
+- [hec-release-gates-spec.md](https://docs.google.com/document/d/1sXtDXdRZPfH9AGStq27BikNjDvhXQRuP/edit?usp=drivesdk&ouid=109378048563094855542&rtpof=true&sd=true) — Markdown — 6.4 KB — modified 2026-11-07
+- [Heres 2d coupler](https://docs.google.com/document/d/1WaQPRBk-un4rfxZza4V-RorWf81jwSCQUl8nxHQohls/edit?usp=drivesdk) — Google Doc — 3.6 KB — modified 2026-07-27
+- [hierarchical-z.ts](https://drive.google.com/file/d/1IroAcYQtmTjipt5kS02cxMbbwOM2kVxw/view?usp=drivesdk) — text/texmacs — 13.0 KB — modified 2026-11-07
+- [HUD](https://docs.google.com/document/d/13fpl6yYtQKGZkQtXxp7Lzl3jRk-lrE4tOux-p0aZBIM/edit?usp=drivesdk) — Google Doc — 82.5 KB — modified 2026-08-01
+- [I want a list of every term in a complete production grade system repo.](https://docs.google.com/document/d/1cqfHiJdaBkuQc6qifgTw_1SEctZMbpQoGiBlMEZIeig/edit?usp=drivesdk) — Google Doc — 6.0 KB — modified 2026-09-21
+- [I_O_Virtualization_Strategy.md](https://docs.google.com/document/d/1jL8sfio6KhvarNe5SeGF1gCXN4vTBtco/edit?usp=drivesdk&ouid=109378048563094855542&rtpof=true&sd=true) — Markdown — 2.0 KB — modified 2026-09-26
+- [IAM Identity Services / IBM Cloud API Docs.pdf](https://drive.google.com/file/d/12oZrJ9TVuICQaOwGLcA_-VIlN8PbZz2E/view?usp=drivesdk) — PDF — 1.0 MB — modified 2026-11-07
+- [iara-apra-records-request-historical-maps.docx](https://docs.google.com/document/d/1Yeho9v-hXntuFk5ARDHGfSPkHV53dtdw/edit?usp=drivesdk&ouid=109378048563094855542&rtpof=true&sd=true) — DOCX — 39.4 KB — modified 2026-09-26
+- [IBLA Engine](https://docs.google.com/document/d/12ZofVhosaJ7mgoyPx0JlB5kiObe573hnl1xazEO0vf8/edit?usp=drivesdk) — Google Doc — 3.9 KB — modified 2026-05-24
+- [IBM quantum accounts .pdf](https://drive.google.com/file/d/1JjPBHMAVE20Dqk2LH6q8-dGXafjCjn2d/view?usp=drivesdk) — PDF — 218.2 KB — modified 2026-11-07
+- [IDEM-319-FFY2027-FACTSHEET.md](https://docs.google.com/document/d/1zPZrO94nFuuwaxFLjx7szSL42uHWACxC/edit?usp=drivesdk&ouid=109378048563094855542&rtpof=true&sd=true) — Markdown — 2.5 KB — modified 2026-09-26
+- [idem-ab-brown-closure-coordination-memo.docx](https://docs.google.com/document/d/13ik1H1j-oCIsZyeuB1AEF02vYGxcSbCJ/edit?usp=drivesdk&ouid=109378048563094855542&rtpof=true&sd=true) — DOCX — 40.9 KB — modified 2026-09-26
+- [IDNR Floodway Permit Checklist](https://docs.google.com/document/d/1hNsSBvNps-JZj1-FVZ5e6BSokeLpP_NYTyrxLRsyLos/edit?usp=drivesdk) — Google Doc — 2.8 KB — modified 2026-07-27
+- [IDNR Floodway Permit Checklist](https://docs.google.com/document/d/1QD9CWPfy6vyzMN9Wzub3mxmr48LQh8GOhj541MHlB5k/edit?usp=drivesdk) — Google Doc — 2.8 KB — modified 2026-07-27
+- [IDNR_Division_of_Water_Transmittal_Letter.pdf](https://drive.google.com/file/d/1MxieOxw5KXqv7sSXNjdKm_AzPlqAnRCX/view?usp=drivesdk) — PDF — 4.7 KB — modified 2026-09-26
+- [ImageryCntyDownload.bat](https://drive.google.com/file/d/1M4dQcqzgI8bhjU4OuxTXBtruoH9ZptUR/view?usp=drivesdk) — application/x-msdos-program — 5.6 KB — modified 2026-09-26
+- [Indiana Floodplain Mapping Standards](https://docs.google.com/document/d/1YbYmwR0e3BRONmZ1D_zhGRRJoLnH0enznEgOBGrLHWQ/edit?usp=drivesdk) — Google Doc — 3.9 KB — modified 2026-07-27
+- [Indiana Floodplain Mapping Standards](https://docs.google.com/document/d/1Eszr9NRUYmwJCEO5QVBo9EOvj0-LAX6qZK7xh25psRw/edit?usp=drivesdk) — Google Doc — 3.9 KB — modified 2026-07-27
+- [Indiana_3DEP_Lidar_Data_Products_Data_Accuracy_and_Data_Access.pdf](https://drive.google.com/file/d/1SCksFm3y_NADM-L302tLkCiNa96Kox1e/view?usp=drivesdk) — PDF — 235.0 KB — modified 2026-09-26
+- [Indiana_Grant_Intelligence_Master_Matrix.html](https://drive.google.com/file/d/1DsXoQdDBgIkb_4hB1UVjpl-MbcCOhhG3/view?usp=drivesdk) — HTML — 78.9 KB — modified 2026-11-07
+- [Indiana_Grant_Master_Matrix_App.html](https://drive.google.com/file/d/17UFLtjFyKrzEinwnT09y1PxDVYORG-Dl/view?usp=drivesdk) — HTML — 223.9 KB — modified 2026-11-07
+- [INFIP-FARA-AND-SCOPE.md](https://docs.google.com/document/d/15uJxYwiF7m7vabrgTUgVVjKtVCnM6eL1/edit?usp=drivesdk&ouid=109378048563094855542&rtpof=true&sd=true) — Markdown — 1.1 KB — modified 2026-09-26
+- [install-hook-v2.ps1](https://drive.google.com/file/d/1DGwEk4qeAVJLXonAx8Ih_ps6nL7x29-f/view?usp=drivesdk) — binary — 1.5 KB — modified 2026-09-26
+- [install-hook-v3.ps1](https://drive.google.com/file/d/1lsQ5m9GSSz0PUkpBdSNdz7bzniHADd4c/view?usp=drivesdk) — binary — 1.6 KB — modified 2026-09-26
+- [install-hook-v4.ps1](https://drive.google.com/file/d/1hPhXXpijDuPUADsITkxCrmim_VT3CrX3/view?usp=drivesdk) — binary — 1.6 KB — modified 2026-09-26
+- [install-hook.ps1](https://drive.google.com/file/d/1QteHf_qgvRD4LTB3Ol6ocIXSDgvZC9Tq/view?usp=drivesdk) — binary — 1.2 KB — modified 2026-09-26
+- [install_x5f_tmrds_x5f_final.sh](https://drive.google.com/file/d/1-z49XAbWI15hRsXwglbItNOHWbBuYyFo/view?usp=drivesdk) — application/x-shellscript — 5.2 KB — modified 2026-11-07
+- [Integrate the Manning-based backwater blending model variables directly into this PostGIS query to return calculated WSE values dynamically per cell ID.Configure a React 19 interface panel script to wire up visual spreadsheet components for downloading these batch results instantly.](https://docs.google.com/document/d/1dESnQfSRaNfdCjnsmbrkuR-iWahItVKo9HYI3fxbsrg/edit?usp=drivesdk) — Google Doc — 12.6 KB — modified 2026-09-27
+- [John T Meyers](https://docs.google.com/document/d/1CmAiaTfxT0N0n0HfndLsXM3hos_s80kMTC-6B-t-_mY/edit?usp=drivesdk) — Google Doc — 3.1 KB — modified 2026-07-28
+- [Kentucky and Illinois](https://docs.google.com/document/d/1qu-8s6uJR9_Si5iGDs67M5kSRMFhlv9esbVhGxJVMSA/edit?usp=drivesdk) — Google Doc — 39.4 KB — modified 2026-09-18
+- [Kentucky and Illinois .pdf](https://drive.google.com/file/d/1I-pruIMKe_j82ckhsE860Utl1rl984tN/view?usp=drivesdk) — PDF — 465.9 KB — modified 2026-09-26
+- [lengyel_cell_data.json](https://drive.google.com/file/d/19rHPj5YDpXsEfMVV3hNXjXAAoLItC6Iq/view?usp=drivesdk) — JSON — 4.0 KB — modified 2026-11-07
+- [levee-clay-core-specifications.pdf](https://drive.google.com/file/d/16mVs234LH_n52nMCUbDvnCGAwRoLN1Nz/view?usp=drivesdk) — PDF — 8.4 KB — modified 2026-09-26
+- [lidar-gapfill-coverage-2026-10-09.md](https://docs.google.com/document/d/1DIRhkHHj2u5EKW9NLI2oOVY_xpIfmXXi/edit?usp=drivesdk&ouid=109378048563094855542&rtpof=true&sd=true) — Markdown — 5.6 KB — modified 2026-11-07
+- [LOMA Package Checklist](https://docs.google.com/document/d/1GMTMqXG_hL2_ylObaWRv1IO4Tn8NFmuNJGulWSgrBJo/edit?usp=drivesdk) — Google Doc — 3.5 KB — modified 2026-07-27
+- [loma-3-documents-tri-state-guide.md](https://docs.google.com/document/d/1uTWyPjIqD5TjgvTys4XsYWEEA7hpRLRi/edit?usp=drivesdk&ouid=109378048563094855542&rtpof=true&sd=true) — Markdown — 11.1 KB — modified 2026-11-07
+- [main screening validator output.txt](https://drive.google.com/file/d/1mhCAEmQCU2VJEtkii0quP1wMdsSHPZqg/view?usp=drivesdk) — Text — 238.0 B — modified 2026-11-07
+- [Major motion Picture](https://docs.google.com/document/d/1TJgS4PFqqa-ncj9hyFpXiUY7OAPEisBCsEUFBwCPG8s/edit?usp=drivesdk) — Google Doc — 30.0 KB — modified 2026-08-12
+- [map.osm](https://drive.google.com/file/d/1RnxH5zIPbHolS0HPV6SObJDGb2wvl42e/view?usp=drivesdk) — text/xml — 10.2 MB — modified 2026-09-26
+- [MapLibre plane wired to live 3d photorealistic building and Terrain-RGB tiles, the 12-layer fabric with real endpoints.pdf](https://drive.google.com/file/d/10h5Hkg4X7YRm28Wxt4ZY7OYOBuDbUNoq/view?usp=drivesdk) — PDF — 1023.4 KB — modified 2026-10-08
+- [Mapping Planes Materials LOD Research](https://docs.google.com/document/d/1RCSmxYeWv2wxVlFhtO0Se6tVoWeQHKX7c8gDH1RYR_s/edit?usp=drivesdk) — Google Doc — 16.9 KB — modified 2026-10-17
+- [Mapping Planes Materials LOD Research.pdf](https://drive.google.com/file/d/1on5Mw3VAIOKEqqC2eD5NLHAmt9Hl3cd_/view?usp=drivesdk) — PDF — 226.2 KB — modified 2026-11-07
+- [Mapping Planes Materials LOD Research.pdf](https://drive.google.com/file/d/1uUEDIOFqXVpej7RZ-dpkqwqynpXPM87R/view?usp=drivesdk) — PDF — 226.2 KB — modified 2026-11-10
+- [Mapping Posey County GIS Parcel Entities to NSUserActivity for Siri Contextual Awareness](https://docs.google.com/document/d/1M4NwIhxhYzSV9YqeGY71Oh4ztTGmLiMNkogdUi07pNw/edit?usp=drivesdk) — Google Doc — 9.0 KB — modified 2026-05-29
+- [MapTwinViewport.test.tsx](https://drive.google.com/file/d/1i_PgTNimfSD4ggGWA6GRBCknC6SZJyDH/view?usp=drivesdk) — binary — 6.6 KB — modified 2026-09-26
+- [MapTwinViewport.tsx](https://drive.google.com/file/d/1srctEwQQItANPtG2xIPGXmoFhN4ak4hO/view?usp=drivesdk) — binary — 13.5 KB — modified 2026-09-26
+- [Master Monorepo Integration & Deployment Makefile](https://docs.google.com/document/d/1Ap9EnsVDGAbjiuVwvdbaQ20sKrv30qI4YktjR-9DYPM/edit?usp=drivesdk) — Google Doc — 1.9 KB — modified 2026-07-28
+- [Master Technical Specification: Tri-State River Valley Digital Twin — USB Mass Production & Deployment Guide](https://docs.google.com/document/d/1jlOiNlY0d75IGDSaJnChdxyIqKRpDreOM-xIwHa_Tk0/edit?usp=drivesdk) — Google Doc — 5.9 KB — modified 2026-08-26
+- [Master Unified Sovereign Codex V35](https://docs.google.com/document/d/1HmRQg15TYm42Iz0iAknOflkVJ_s-IYq_Y9afBKzD0Bk/edit?usp=drivesdk) — Google Doc — 10.4 KB — modified 2026-09-03
+- [MASTER_GOVERNMENT_SUBMISSION_AND_SYS....pdf](https://drive.google.com/file/d/1V9obJ0lO3sVYUmvsdEn90n90pk9pBJG9/view?usp=drivesdk) — PDF — 233.5 KB — modified 2026-08-16
+- [MASTER_REPOSITORY_AND_COMPONENT_COMP....pdf](https://drive.google.com/file/d/1ioKFzAEWy_bjJQF14LJmDlrciCuuapbj/view?usp=drivesdk) — PDF — 92.6 KB — modified 2026-08-16
+- [master_system_analysis 2.pdf](https://drive.google.com/file/d/1CpI3K6U-JzE1vxOvpCLhDLEC39qs55d0/view?usp=drivesdk) — PDF — 11.2 KB — modified 2026-11-07
+- [Master_Unified_Sovereign_Codex_V35.md](https://docs.google.com/document/d/1oYr6gp5-vY8AaQi-w-k_rgH2Birl4Tbq/edit?usp=drivesdk&ouid=109378048563094855542&rtpof=true&sd=true) — Markdown — 15.7 KB — modified 2026-09-26
+- [MASTER_WEB_SOURCES_AND_VERSIONS_SPEC....pdf](https://drive.google.com/file/d/1rB6rizmscaLhcO7_gh739yHlUtvAl8yF/view?usp=drivesdk) — PDF — 401.2 KB — modified 2026-08-16
+- [Material Truth Framework.pdf](https://drive.google.com/file/d/1VwMXDuplGHJs3OOoBEMw5X3oDb7fw6Jv/view?usp=drivesdk) — PDF — 93.4 KB — modified 2026-09-26
+- [Math and pdf code](https://docs.google.com/document/d/1FbtV5FPfESsxImNenRsnnA5bqDituNM-euOdI32T_dg/edit?usp=drivesdk) — Google Doc — 6.9 KB — modified 2026-07-27
+- [Mathematics- Point Township Digital Twin — Compliance Checklist.xlsx](https://docs.google.com/spreadsheets/d/1biKJBceZNmZ-kGqPoxVp90TS_dgw-bxj/edit?usp=drivesdk&ouid=109378048563094855542&rtpof=true&sd=true) — application/vnd.openxmlformats-officedocument.spreadsheetml.sheet — 16.0 KB — modified 2026-09-26
+- [Mathematics.pdf](https://drive.google.com/file/d/1s-mUV6ps7lCbKXQCqjdxirIrZS40LGjh/view?usp=drivesdk) — PDF — 195.4 KB — modified 2026-09-26
+- [Memory tree](https://docs.google.com/document/d/1YzkJCUUbtCLYy3TmsuyipoRT6UJdyaVy7G4uCF3nrQw/edit?usp=drivesdk) — Google Doc — 1.9 KB — modified 2026-07-28
+- [merged validator output.txt](https://drive.google.com/file/d/1GhJJDQboWJnWDu7catDHYunmLUxJQE97/view?usp=drivesdk) — Text — 229.0 B — modified 2026-11-07
+- [message-card.png](https://drive.google.com/file/d/15s-H7NjRDFCYnJzo_fLrwxQtXj1Rhj-d/view?usp=drivesdk) — PNG — 355.8 KB — modified 2026-09-26
+- [migrate-and-boot.ps1](https://drive.google.com/file/d/1UAS280UEq_7xIreZk1in3Tc2aHLDn7kM/view?usp=drivesdk) — binary — 8.2 KB — modified 2026-09-26
+- [MISSING.md](https://docs.google.com/document/d/1n4YZN-Jct3Qu0zoh1v4xq6C6U1Wdv_Yq/edit?usp=drivesdk&ouid=109378048563094855542&rtpof=true&sd=true) — Markdown — 7.8 KB — modified 2026-11-07
+- [monitor-usb-latency.ps1](https://drive.google.com/file/d/1iIv-o5SoySR4Lw59fsFvhEYWgeQVvaJf/view?usp=drivesdk) — binary — 14.5 KB — modified 2026-09-26
+- [Moon Dog Howl Momma.mp3](https://drive.google.com/file/d/1WbW8zjOtilGYUM7cH2waxG258asg4ekW/view?usp=drivesdk) — MP3 — 3.8 MB — modified 2026-11-07
+- [Moon Dog Nights.mp3](https://drive.google.com/file/d/1Xve7QWzh_6tkiV7yd3oVSFSxXqwB7IJI/view?usp=drivesdk) — MP3 — 4.1 MB — modified 2026-11-07
+- [Movie and Games softwares.pdf](https://drive.google.com/file/d/1h8djP1xiooUi-rw-RQAbUb_3WK_u5G8Y/view?usp=drivesdk) — PDF — 788.0 KB — modified 2026-05-15
+- [mt_ez_form_rev_06_2012_.doc](https://docs.google.com/document/d/18qDmrtYB1q3Kc_ghbD2_lmuE_H3xxPp1/edit?usp=drivesdk&ouid=109378048563094855542&rtpof=true&sd=true) — application/msword — 542.0 KB — modified 2026-09-26
+- [Natron adapt](https://docs.google.com/document/d/1_Hw5gHSlMm5TkOKysWqM3HjgM6rqQWalvMi2J66fHqs/edit?usp=drivesdk) — Google Doc — 146.9 KB — modified 2026-08-10
+- [Natron movie.nt](https://docs.google.com/document/d/1_FruF-qQALS_KEBDgM1rI9lOiuGncARX_oe7qkJibgw/edit?usp=drivesdk) — Google Doc — 251.2 KB — modified 2026-08-10
+- [Natron Velocity Band Shuffle Mapping Report](https://docs.google.com/document/d/13y5REgh42etXQ0Nv71uhRhF8shn_nCTZO7EaJJ99xdI/edit?usp=drivesdk) — Google Doc — 6.9 KB — modified 2026-08-18
+- [NAVD 88 Datum Consistency Architecture](https://docs.google.com/document/d/1t7du95NgqFTWJeW13Z4j23dqZ1crnpPRl4wYg-s8CJc/edit?usp=drivesdk) — Google Doc — 3.3 KB — modified 2026-07-27
+- [Next Step_ Digital Twin Graph Schema.pdf](https://drive.google.com/file/d/1RZppp07BhiDvPS6xtD1MThp_XnUq--2P/view?usp=drivesdk) — PDF — 30.4 KB — modified 2026-11-07
+- [nfhl-geometry-types.json](https://drive.google.com/file/d/1PLJPSE6NK0HaKnwcnVtK9Zl9tggNea4P/view?usp=drivesdk) — JSON — 9.8 KB — modified 2026-11-07
+- [nfhl-geometry-types.pdf](https://drive.google.com/file/d/1wjQa1qFo2A028IN_6t_RYqXBo8WVeZpe/view?usp=drivesdk) — PDF — 83.9 KB — modified 2026-11-07
+- [nginx.conf](https://drive.google.com/file/d/1dGNXPRjbu8NfY2zsXv91Wge-_vNFPQn7/view?usp=drivesdk) — Text — 2.6 KB — modified 2026-09-26
+- [No rise Gen](https://docs.google.com/document/d/1QDtrWagLfOi138HYTlUeEq3FlV--cyKYsrKUklw0KE4/edit?usp=drivesdk) — Google Doc — 3.5 KB — modified 2026-07-27
+- [node-mtls-sync.cpp](https://drive.google.com/file/d/1qEHvjZXyf47ZyHe6fj5qplvvxHi76qvh/view?usp=drivesdk) — binary — 14.1 KB — modified 2026-09-26
+- [NOPAGETAB_NFHLWMS_KMZ.pdf](https://drive.google.com/file/d/19SokxK9eX004x3RE8FVkchOUuCiIlO6l/view?usp=drivesdk) — PDF — 1.1 MB — modified 2026-11-07
+- [Now I want to deep search engineering tools, controls, and any other software to implement into system for all the simulations and burm placing, and anything else you recommend.](https://docs.google.com/document/d/1Ebl8vGIZ5dPs3RU627GYWiRH8cJHv0uT4pva68P7mQk/edit?usp=drivesdk) — Google Doc — 49.0 KB — modified 2026-09-18
+- [Oak Grove Slim Days and Moon Dog Nights.m4a](https://drive.google.com/file/d/1WIWAkMZiLgF7YW9RXhL6ASa7q19_7PQo/view?usp=drivesdk) — audio/x-m4a — 2.8 MB — modified 2026-11-07
+- [Oak Grove Slim Days.mp3](https://drive.google.com/file/d/1e5yWcfbfzeSnnQbx07jH6IsshPurjQeu/view?usp=drivesdk) — MP3 — 5.6 MB — modified 2026-11-07
+- [OCDO-Standard-Data-Governance.pdf](https://drive.google.com/file/d/1M3E3K9H2EVthq4R4C34-3ee7SF9GpUOY/view?usp=drivesdk) — PDF — 363.7 KB — modified 2026-07-18
+- [OK-only validator output.txt](https://drive.google.com/file/d/16ysebK-Mop4--Huz_Fzhf-4WydtdliZ-/view?usp=drivesdk) — Text — 322.0 B — modified 2026-11-07
+- [OPEN-SOURCE-STACK-ALIGNMENT.md](https://docs.google.com/document/d/1gR89ZfIWTfJpTzyHfk7yUicBN2CYraAt/edit?usp=drivesdk&ouid=109378048563094855542&rtpof=true&sd=true) — Markdown — 1.5 KB — modified 2026-09-26
+- [open-world-twin-plan.md](https://docs.google.com/document/d/1Lucat6Qx24pFkS6omBFKbwhFHlTsgfxn/edit?usp=drivesdk&ouid=109378048563094855542&rtpof=true&sd=true) — Markdown — 4.0 KB — modified 2026-09-26
+- [OpenWorld3DTilesRenderer.tsx](https://drive.google.com/file/d/1K-KI5UlRn_P76qDpLCI-OMYC7ORremvP/view?usp=drivesdk) — binary — 1.6 KB — modified 2026-11-07
+- [p16021coll10_15771.pdf](https://drive.google.com/file/d/11z_0vtMVDJ8X4QCaEzRY7vD27oWJ9v6B/view?usp=drivesdk) — PDF — 1.4 MB — modified 2026-11-07
+- [parse-check.mjs](https://drive.google.com/file/d/1fEIHHm8alrSjOGkP2Oy3aVJf1ZsgXPF2/view?usp=drivesdk) — text/javascript — 1.9 KB — modified 2026-09-26
+- [patch_x5f_main.py](https://drive.google.com/file/d/1OI7DgHQNDAU0zO8Z4erRxhSrs0X5rVR6/view?usp=drivesdk) — Python — 1.6 KB — modified 2026-11-07
+- [PCM-Claim-Verification-Scorecard-2026-10-14.md](https://docs.google.com/document/d/1I_g1ayY_OH0N1DTzkDt69EfJHAVYP0_k/edit?usp=drivesdk&ouid=109378048563094855542&rtpof=true&sd=true) — Markdown — 4.4 KB — modified 2026-11-07
+- [PCM-Claim-Verification-Scorecard-2026-10-14.pdf](https://drive.google.com/file/d/1ZvPUq079IWv5pTCyVDN_Klc_aVpEzYxA/view?usp=drivesdk) — PDF — 90.1 KB — modified 2026-11-07
+- [Pdal LiDAR](https://docs.google.com/document/d/1Hf-kjAlzGXcNKMlWcTBW0EmWoADgFsQi8swdN_jC2Po/edit?usp=drivesdk) — Google Doc — 75.9 KB — modified 2026-07-28
+- [PE and Lima](https://docs.google.com/document/d/1POC_s2KYqK8KkN-zmk8SixkcnbDT-mhm0Xy3UT_BaZM/edit?usp=drivesdk) — Google Doc — 3.2 KB — modified 2026-07-27
+- [PE Transmittal & LOMA Letter](https://docs.google.com/document/d/1t2nKgqsO85v54Euaoqj_EIfQKnDuUe1FFdx00nrymFM/edit?usp=drivesdk) — Google Doc — 1.8 KB — modified 2026-08-21
+- [photorealTerrain.wgsl](https://drive.google.com/file/d/1po5QrhKFQliaC-wgRYSo-8rxEwL1e4c3/view?usp=drivesdk) — binary — 4.5 KB — modified 2026-09-26
+- [Point Digital Code](https://docs.google.com/document/d/154cL1x1d0sV7fuS0FnSfy2l4BzsUb88NgIONV-aB1uI/edit?usp=drivesdk) — Google Doc — 34.0 KB — modified 2026-06-12
+- [Point Township "Dry Earth" Infrastructure & No-Rise Certification](https://docs.google.com/document/d/1ueyCH1QrwXe6-Vkov29wNHhDC0_6nd5R8RHpHERXzCA/edit?usp=drivesdk) — Google Doc — 46.3 KB — modified 2026-07-10
+- [Point Township Digital Twin (PTDT) v32 Sovereign Operational Control Node](https://docs.google.com/document/d/1lKBu24kR1GO0DOgmRCyM1QGFD90X-mzwj0aemw87rG4/edit?usp=drivesdk) — Google Doc — 37.0 KB — modified 2026-08-05
+- [Point Township Digital Twin (PTDT) v32/33 Sovereign Engineering Workspace](https://docs.google.com/document/d/1ek6_lL6hEJHs3qfn8-RFzj5jnTVhGux4hG-N5DLffbU/edit?usp=drivesdk) — Google Doc — 32.0 KB — modified 2026-08-05
+- [Point Township Digital Twin (PTDT) v32/33: Tri-State Sovereign Engineering System](https://docs.google.com/document/d/16HKlAdhlwa3IKI_nrOarFY3QyeOh7Rcc4jbtexkhiBw/edit?usp=drivesdk) — Google Doc — 8.4 KB — modified 2026-08-02
+- [Point Township Digital Twin (PTDT) v32: Sovereign Operational Node Briefing](https://docs.google.com/document/d/16PRXhri6vPMpUTL1evuj9iKdfw-DgYaxwRxuYGNwclg/edit?usp=drivesdk) — Google Doc — 6.5 KB — modified 2026-08-04
+- [Point Township Digital Twin Automation Orchestrator](https://docs.google.com/document/d/1Q8YmU0PeZNBLDRTKHb4_cJb-06j-xGlPdNvJtKZ68Fk/edit?usp=drivesdk) — Google Doc — 13.9 KB — modified 2026-08-05
+- [Point Township Flood Defense Master Plan](https://docs.google.com/document/d/1v-VDGE3lcNHpLsBx_y4N1X0DyH2mbWiSrVWFdv0Vy4s/edit?usp=drivesdk) — Google Doc — 8.4 KB — modified 2026-07-11
+- [Point Township Sovereign Cinematic 3D Flood Simulation Engine](https://docs.google.com/document/d/1dvCM_7OJHHWQinXJ-P3thrj9huc2spt5OXRGRRYJYIA/edit?usp=drivesdk) — Google Doc — 25.8 KB — modified 2026-08-20
+- [point-township-regulatory-package.pdf](https://drive.google.com/file/d/1CooULmZLjAjuFCMz-aOSkMMHGO2tzqNx/view?usp=drivesdk) — PDF — 11.4 KB — modified 2026-09-26
+- [Portable AAA Engine Scaling & Optimization Analysi...](https://docs.google.com/document/d/18zvpBdtT-VXrQHSkhLmOf_6OHgsgi_Vchsqi7xZ_kV0/edit?usp=drivesdk) — Google Doc — 4.1 KB — modified 2026-08-23
+- [portable-usb-env-setup.ps1](https://drive.google.com/file/d/1TtzYtddhvv9caig_Tsm3Iq6F-SPJynFi/view?usp=drivesdk) — binary — 15.2 KB — modified 2026-09-26
+- [Posey Coordinates](https://docs.google.com/document/d/1AgIn_pQNJRdPtyXoPpn_ZqoMsd-20eGqOIDQ3z1c3jo/edit?usp=drivesdk) — Google Doc — 31.5 KB — modified 2026-08-12
+- [Posey County](https://docs.google.com/document/d/1Api9ooHWq3p60b4xtjwVxlLCk6DML_dcfS31lAG-vuI/edit?usp=drivesdk) — Google Doc — 84.7 KB — modified 2026-08-24
+- [Posey County Engineering Binder Research](https://docs.google.com/document/d/1c5t9scdtFiLtN1-0oGXRDi-1JdLHvWghPEVSDh4xtZk/edit?usp=drivesdk) — Google Doc — 21.9 KB — modified 2026-09-02
+- [Posey County Flood Resilience and Infrastructure Architecture 2.0](https://docs.google.com/document/d/1Q9H14Y5INJVX6Hjc34nUHJHRlEEoIeMfPWZR7xeWYUU/edit?usp=drivesdk) — Google Doc — 4.8 KB — modified 2026-08-27
+- [Posey dem map.pdf](https://drive.google.com/file/d/1OyGfUpRdRSTikUDV2oWVEflWfeopZOxJ/view?usp=drivesdk) — PDF — 43.4 KB — modified 2026-11-07
+- [posey-47620-terrain-evidence.zip](https://drive.google.com/file/d/1F7ma4hjVB4aukOW5mHPPLzs_X9BH_PG8/view?usp=drivesdk) — ZIP — 3.2 MB — modified 2026-11-07
+- [posey-benefit-first-plan.md](https://docs.google.com/document/d/11Tt_dCf9jHZdVCeCbz_8QBaySzY5DsXw/edit?usp=drivesdk&ouid=109378048563094855542&rtpof=true&sd=true) — Markdown — 3.4 KB — modified 2026-09-26
+- [posey-buildings-extract.parquet](https://drive.google.com/file/d/1_eoXiE4LmBBoSyUvkMiYWMvIurybgP9V/view?usp=drivesdk) — binary — 2.8 MB — modified 2026-11-07
+- [posey-buildings-igio-23082.geojson](https://drive.google.com/file/d/1yIqEile2ZThIylDUtoB1IEC-DeyLQr1X/view?usp=drivesdk) — GeoJSON — 13.0 MB — modified 2026-10-08
+- [posey-county-commissioners-resolution.docx](https://docs.google.com/document/d/1zrCaYAh_mURg3JRoMy-YynJHobB9XIhf/edit?usp=drivesdk&ouid=109378048563094855542&rtpof=true&sd=true) — DOCX — 39.6 KB — modified 2026-09-26
+- [posey-county-zip-47620-terrain-evidence.zip](https://drive.google.com/file/d/1ndMvFPYoIgjkhWqsRmQWUjiOCCa8qA32/view?usp=drivesdk) — ZIP — 3.2 MB — modified 2026-11-07
+- [posey-covering-shard-manifest.json](https://drive.google.com/file/d/1geA5InRPAfrzujGo0V2UNO619-vbbrbd/view?usp=drivesdk) — JSON — 674.0 B — modified 2026-11-07
+- [posey-engineering-analysis-CORRECTED-20261002.md](https://docs.google.com/document/d/1fZ8HVs0v28D_pvlFV73c8yBjqkz0cmWu/edit?usp=drivesdk&ouid=109378048563094855542&rtpof=true&sd=true) — Markdown — 4.1 KB — modified 2026-10-08
+- [posey-engineering-analysis-CORRECTED-20261002.pdf](https://drive.google.com/file/d/1mfEpqZCnBBfhCkiGX9j282aLQVOx4HnA/view?usp=drivesdk) — PDF — 93.3 KB — modified 2026-10-08
+- [posey-igio-audit-receipt.json](https://drive.google.com/file/d/1F9aJtZ0hpmnw3Zt1ZsxwgtgxHK1vuNKA/view?usp=drivesdk) — JSON — 2.3 KB — modified 2026-11-07
+- [posey-igio-buildings.geojson](https://drive.google.com/file/d/1s1pTsCJpKP0zDyIgvK4BbgiDwdMAhnaH/view?usp=drivesdk) — GeoJSON — 13.0 MB — modified 2026-11-07
+- [POSEY-OFFLINE-DATA-FIX-2026-10-14.md](https://docs.google.com/document/d/1DDqaGnvKrU8X3iiQCnhbB0eJAOIri0OS/edit?usp=drivesdk&ouid=109378048563094855542&rtpof=true&sd=true) — Markdown — 1.8 KB — modified 2026-11-07
+- [posey-resilience-dashboard.tsx](https://drive.google.com/file/d/1fbZcB8rr_pnEG5dj27Bl3dbidabVKD-2/view?usp=drivesdk) — binary — 8.5 KB — modified 2026-09-26
+- [posey_county_dashboard_hybrid.tsx](https://drive.google.com/file/d/1xagudvqRIY-gUkLyL1CW7CoaL3OVS3mq/view?usp=drivesdk) — binary — 10.1 KB — modified 2026-09-26
+- [Posey_IDEM_319_Watershed_Restoration_Proposal.pdf](https://drive.google.com/file/d/1QYWJvO_kwt9IXWB3yn9H-0a4I6sj_HlS/view?usp=drivesdk) — PDF — 8.5 KB — modified 2026-09-26
+- [Posey_National_Inventory_of_Dams_Integration_Guide.pdf](https://drive.google.com/file/d/1qznbT5GZbgRkelSVzvm75zcs0Ei1OJcc/view?usp=drivesdk) — PDF — 82.1 KB — modified 2026-09-26
+- [Posey_National_Levee_Database_Integration_Guide.pdf](https://drive.google.com/file/d/1uDi0oKQY4gNYVupTL9xFgRbmW8y2T91n/view?usp=drivesdk) — PDF — 6.4 KB — modified 2026-09-26
+- [Posey_Resilience_and_Map_Change_Package.pdf](https://drive.google.com/file/d/1QbUkGRftxFlGrPsQ3TNveNnYLgBJBXPV/view?usp=drivesdk) — PDF — 142.2 KB — modified 2026-09-26
+- [Posey_Roll_Plot_Board_LargePoster-1.pdf](https://drive.google.com/file/d/1zlOsWr6joVo3uxlcMItwemF-Zd1f6LuY/view?usp=drivesdk) — PDF — 9.0 MB — modified 2026-10-08
+- [Posey_TSM_Project_Handover_Manifesto.pdf](https://drive.google.com/file/d/1_WXE_9xd2dfRNy_uBCAXixH4mna6R0Um/view?usp=drivesdk) — PDF — 15.8 KB — modified 2026-09-26
+- [Posey_TSM_Systems_Administration_SOP.pdf](https://drive.google.com/file/d/1KJhr5gvbj3vguVK1TVHE27AmTHvqb5Ug/view?usp=drivesdk) — PDF — 9.2 KB — modified 2026-09-26
+- [postgis-mvt-examples.sql](https://drive.google.com/file/d/1w0mI4qZMY8UkYt8aZTV7PsQY3lxPQpNG/view?usp=drivesdk) — text/x-sql — 4.2 KB — modified 2026-09-26
+- [postgresql-portable-tuned.conf](https://drive.google.com/file/d/1nY3-aTnUS_1VT0bKVqJ5vh2HvXiOQK2b/view?usp=drivesdk) — Text — 3.7 KB — modified 2026-09-26
+- [PR #10 Notes & Research.pdf](https://drive.google.com/file/d/1KR0GoF6X9op5HdXa0qq13f2WCvrZZIVh/view?usp=drivesdk) — PDF — 572.9 KB — modified 2026-08-16
+- [Prometheus](https://docs.google.com/document/d/12UizH2II71KSIMhfTjU3dJXFU5mndkMYBc1jxKHkctA/edit?usp=drivesdk) — Google Doc — 4.8 KB — modified 2026-07-28
+- [prometheus_telemetry_gateway.py](https://drive.google.com/file/d/1hhkAbX9FSLgmqWQvw6qxt6JPzCiCUhAo/view?usp=drivesdk) — Python — 2.6 KB — modified 2026-08-16
+- [PROVENANCE.md](https://docs.google.com/document/d/1zEzehnwwk6bj4divUBbOSD9iI1I-Jgq5/edit?usp=drivesdk&ouid=109378048563094855542&rtpof=true&sd=true) — Markdown — 16.3 KB — modified 2026-11-07
+- [PTDT v32 Sovereign Hydrodynamic Pipeline: Technical Briefing](https://docs.google.com/document/d/1NSdjId7j7e4p8g7mQJiRFhML4MF-Q3pHtKm0-PGuJxA/edit?usp=drivesdk) — Google Doc — 5.2 KB — modified 2026-07-27
+- [PTDT V33 Cinematic twin copilot](https://docs.google.com/document/d/1_phVQ8DPb6mFGHetO5l-4kysDYt7GZft8q4S6NT89Vc/edit?usp=drivesdk) — Google Doc — 21.6 KB — modified 2026-08-12
+- [PTDT v34](https://docs.google.com/document/d/1_qPXFaCQFHeK3zHrmskuUcXuIGHcRsR7WMVBH5myHu4/edit?usp=drivesdk) — Google Doc — 69.4 KB — modified 2026-08-11
+- [PTDT v35 Regulatory Compliance Document Suite: 13101 Bonebank Road Site](https://docs.google.com/document/d/1D10dg9XS0D2osaQPd2hoLKc_uWk6Oa9XVxcHWMc8-hk/edit?usp=drivesdk) — Google Doc — 5.8 KB — modified 2026-08-17
+- [PTDT V35 USB edition](https://docs.google.com/document/d/1SNBYEKB8quQ_tcBs04_NT6uuKLFSgRN3L-bZQNej16I/edit?usp=drivesdk) — Google Doc — 19.5 KB — modified 2026-09-02
+- [PTDT V35 USB edition](https://docs.google.com/document/d/1V4JV7Y47Okixnx4LlSi_-6gjCxJPDEfGCFEju_mD54s/edit?usp=drivesdk) — Google Doc — 4.4 KB — modified 2026-09-21
+- [ptdt-cluster-spatial-mesh-sync.sql](https://drive.google.com/file/d/1o9PF894omADt96tdDexbjTkWdlMKQOeh/view?usp=drivesdk) — text/x-sql — 4.6 KB — modified 2026-09-26
+- [ptdt-evidentiary-dossier.pdf](https://drive.google.com/file/d/1xao17q3m34drYnIikjH4BkF-YEjiTzGg/view?usp=drivesdk) — PDF — 367.4 KB — modified 2026-09-26
+- [ptdt-fema-map-pack-v35.pdf](https://drive.google.com/file/d/1pZU8YgnEChGnMwy3xyG2aL3sfz5b5gYv/view?usp=drivesdk) — PDF — 219.2 KB — modified 2026-09-26
+- [ptdt-fema-submission-v35.pdf](https://drive.google.com/file/d/1Q8uUE0yLCj8taBQTeKcdcCTai6x1pxtG/view?usp=drivesdk) — PDF — 375.1 KB — modified 2026-09-26
+- [ptdt-idnr-transmittal-v35.pdf](https://drive.google.com/file/d/1zRjPlW66fxICJ-oomO0AJaGdlW5octWt/view?usp=drivesdk) — PDF — 215.3 KB — modified 2026-09-26
+- [ptdt-section408-permit-v35.pdf](https://drive.google.com/file/d/1N22MTZJYiWw2iKnuhtRnPp-IRJk-MRsY/view?usp=drivesdk) — PDF — 12.1 KB — modified 2026-09-26
+- [ptdt-sovereign-platform-full-architecture.html](https://drive.google.com/file/d/17CfacbfRvrx44D8szOLBsYLEZOxLJCir/view?usp=drivesdk) — HTML — 1.3 MB — modified 2026-11-07
+- [PTDT-TriState Unified Version 33 Dashboard](https://docs.google.com/document/d/1s_tskkO2wXBP_5O71P3Ildu-4Qs6yEEAZX6IFf7EIeI/edit?usp=drivesdk) — Google Doc — 54.6 KB — modified 2026-08-12
+- [ptdt-v35-fema-idnr-evidence-bundle.pdf](https://drive.google.com/file/d/1NLNNf1Ie2IuE7Kqk9oeLHIGXr1M5xhBT/view?usp=drivesdk) — PDF — 17.2 KB — modified 2026-09-26
+- [ptdt-v35-sovereign-spec-v2.pdf](https://drive.google.com/file/d/1jSrFEpEwLSStY3Vs4XsXQzgzqinkFPe7/view?usp=drivesdk) — PDF — 217.2 KB — modified 2026-09-26
+- [ptdt_automation_worker.service](https://drive.google.com/file/d/1LUpXBUmj2DCPB5t-BXlO9rfClo8_u2I-/view?usp=drivesdk) — binary — 866.0 B — modified 2026-09-26
+- [PTDT_Multi_Agency_Verification_Dossier.pdf](https://drive.google.com/file/d/1ixyNPA5w_wvEfhQxylkswE430bDYRXjb/view?usp=drivesdk) — PDF — 62.2 KB — modified 2026-09-26
+- [ptdt_performance.conf](https://drive.google.com/file/d/1CQtIbU-ePeqAIWE4hp7pAizOhl8cKESo/view?usp=drivesdk) — Text — 3.3 KB — modified 2026-09-26
+- [PTDT_v35_Master_Integration_README.md](https://docs.google.com/document/d/1JNratsE-DvfoDVqwrRhS6LZy_hLzVI0413PLNXPm9nA/edit?usp=drivesdk) — Google Doc — 2.1 KB — modified 2026-08-16
+- [PymatchTorch%20Provisional%20Patent.pdf.pdf](https://drive.google.com/file/d/1oudoqXsn2MjPlzwXmOvH01YribV2-nbK/view?usp=drivesdk) — PDF — 94.9 KB — modified 2026-05-21
+- [QG04_AND_VRAM_BUDGETS.md.pdf](https://drive.google.com/file/d/1z5x5BLMPf_m89jnPvvhFSbBdX-FGWaKs/view?usp=drivesdk) — PDF — 253.6 KB — modified 2026-08-16
+- [qiskit_x5f_nature_x5f_bridge_x5f_fixed.py](https://drive.google.com/file/d/1XJUYTIrTC7aUtB1gB4unBu9eQYN23iTk/view?usp=drivesdk) — Python — 2.1 KB — modified 2026-11-07
+- [QRCE app.html](https://drive.google.com/file/d/1dSzN3b4Apj7GrELkfFuUsVhKnl9SuboC/view?usp=drivesdk) — HTML — 234.9 KB — modified 2026-11-07
+- [Quantum ibm.html](https://drive.google.com/file/d/14f3l-7tsmO7Ae7R-rI6sUwQ-CGKAsN8z/view?usp=drivesdk) — HTML — 212.1 KB — modified 2026-11-07
+- [Quantum Rcube ibm.html](https://drive.google.com/file/d/1rkHU2lczPXBQGCI1UMuPS-Q2VQ-9j6CI/view?usp=drivesdk) — HTML — 388.4 KB — modified 2026-11-07
+- [Quantum react App.pdf](https://drive.google.com/file/d/18iInOE1bWHPWqgAtRj_mK_9VWhei-cfH/view?usp=drivesdk) — PDF — 550.9 KB — modified 2026-11-07
+- [Quantum react.html](https://drive.google.com/file/d/1N-UJzoAgrQ0XmZ8VKFEmeQz_G9Mstn2m/view?usp=drivesdk) — HTML — 397.4 KB — modified 2026-11-07
+- [quantum_x5f_cure_x5f_engine_x5f_fixed.py](https://drive.google.com/file/d/1Xc6-6TGuEmCIoTS6TshN6Q5bEZpfCY8X/view?usp=drivesdk) — Python — 5.9 KB — modified 2026-11-07
+- [QUILL-AND-BUF-RPC.md](https://docs.google.com/document/d/1uVS-PGDE9GHTxiDBt1TWyQf4CrPDvL6r/edit?usp=drivesdk&ouid=109378048563094855542&rtpof=true&sd=true) — Markdown — 2.1 KB — modified 2026-09-26
+- [R-Node_Subsystem_Implementation_Plan.md](https://docs.google.com/document/d/1oiygy16I64qH-WCMJnanqd8H_mA1uK9h/edit?usp=drivesdk&ouid=109378048563094855542&rtpof=true&sd=true) — Markdown — 4.5 KB — modified 2026-09-26
+- [rasplot_v3_user-guide.pdf](https://drive.google.com/file/d/1CLU5RCkU74vHUnY22IrbNTLyzlH6ZRJY/view?usp=drivesdk) — PDF — 3.1 MB — modified 2026-11-07
+- [React Artifact.html](https://drive.google.com/file/d/1hF47dYZLlJNo8Big3S9RzACjZM2IB0Ei/view?usp=drivesdk) — HTML — 285.2 KB — modified 2026-09-26
+- [React Artifact.html](https://drive.google.com/file/d/1YKfUvU2OfhNZhW0dH5fxu8DDGjln9-IW/view?usp=drivesdk) — HTML — 224.0 KB — modified 2026-11-07
+- [React Artifact.html](https://drive.google.com/file/d/1Iww0YKUBPkEHBM5s2NgLBo5tqe70kyWg/view?usp=drivesdk) — HTML — 417.2 KB — modified 2026-11-07
+- [README.md](https://docs.google.com/document/d/1g_3qhHP2qXClfNV4rM_ioTohC9oRpujN/edit?usp=drivesdk&ouid=109378048563094855542&rtpof=true&sd=true) — Markdown — 4.2 KB — modified 2026-09-26
+- [README.md](https://docs.google.com/document/d/1jZUSj1lN2ECm178RUWIm_C_MlAHB5HMf/edit?usp=drivesdk&ouid=109378048563094855542&rtpof=true&sd=true) — Markdown — 1.2 KB — modified 2026-11-07
+- [README_3D_VISUALIZATION.md](https://docs.google.com/document/d/1Btk4tmg_xpbgkJwSVAmK2LuXilQKRfZ1/edit?usp=drivesdk&ouid=109378048563094855542&rtpof=true&sd=true) — Markdown — 5.9 KB — modified 2026-10-08
+- [Real API calls.pdf](https://drive.google.com/file/d/1ebEug1dnLDMdrkTD0yyGisbLd5uR0iJR/view?usp=drivesdk) — PDF — 404.8 KB — modified 2026-07-18
+- [realtime-spatial-triggers.sql](https://drive.google.com/file/d/1a0tA1DiNSQiWKgHsdNIy7UMBfPuTyPYV/view?usp=drivesdk) — text/x-sql — 4.3 KB — modified 2026-09-26
+- [Rebuilder.html](https://drive.google.com/file/d/1vAEjxDtRaupZk1rTD2t5XQiXHb5epI6N/view?usp=drivesdk) — HTML — 122.9 KB — modified 2026-11-07
+- [recomputed delta.json](https://drive.google.com/file/d/1fNcX5QiaeLi-CDqas22ae6TSH7k3UCHK/view?usp=drivesdk) — JSON — 136.7 KB — modified 2026-11-07
+- [Regular PE](https://docs.google.com/document/d/1O8vuRoNieCaYGc_Gnr9dx8MahOhwaY6pc-DLZQGMnO4/edit?usp=drivesdk) — Google Doc — 4.0 KB — modified 2026-07-27
+- [Regulatory Engineering Dossier: Point Township Digital Twin (PTDT) v35](https://docs.google.com/document/d/1vc3Oqa0AyAjoO0gbCVLksodnIheOaRjXoz4d3cgYBBI/edit?usp=drivesdk) — Google Doc — 6.1 KB — modified 2026-08-26
+- [Regulatory Submission Summary: 13101 Bonebank Road Sovereign Node](https://docs.google.com/document/d/1owqdVGxjkV5_AnrDIJzkRhEOqQXKPdbWvqxrFMij0YU/edit?usp=drivesdk) — Google Doc — 5.2 KB — modified 2026-08-12
+- [Render my house 13101 Bonebank Road Mount Vernon I...](https://docs.google.com/document/d/1Wpv8lyVi7yZDC1Sqcqo-8BSnUnk81tPbouPA1XZJp5M/edit?usp=drivesdk) — Google Doc — 295.5 KB — modified 2026-07-18
+- [Request Additional Data:Fee for LOMC 26-05-2022A.pdf](https://drive.google.com/file/d/1J_LdSQksW9CcrUUJptPmchDQKtIXYRDG/view?usp=drivesdk) — PDF — 33.9 KB — modified 2026-09-26
+- [Research_report_Point_Township_Digital_Twin_Sovereign_Core_U.md](https://docs.google.com/document/d/1HewDJxe4LRm-eUIyd0k6uYDfQuq6BUvd/edit?usp=drivesdk&ouid=109378048563094855542&rtpof=true&sd=true) — Markdown — 3.0 KB — modified 2026-09-26
+- [s3-userguide.pdf](https://drive.google.com/file/d/19Z4kvF4j13C_j8ExxELPElqPKjWg16BR/view?usp=drivesdk) — PDF — 29.9 MB — modified 2026-10-07
+- [SDE%20for%20Fault.pdf.pdf](https://drive.google.com/file/d/1ABHh2tMK3hEa-0q4YxgWNBzzujjaGExF/view?usp=drivesdk) — PDF — 138.9 KB — modified 2026-05-21
+- [setup-wtg-enclave.ps1](https://drive.google.com/file/d/1cnU2ORTDSpjNVXgEizW0EaTZU_nng9Nm/view?usp=drivesdk) — binary — 12.0 KB — modified 2026-09-26
+- [Show me the mathematical and scientific backed full source code block and any other suggestion for the entire tri-state so we help all communitys in the river valley](https://docs.google.com/document/d/1zk9Qz9SKBX88-s_EiqgQTWI3_2wmITXwebJuGcRux5o/edit?usp=drivesdk) — Google Doc — 10.3 KB — modified 2026-09-18
+- [Sources list.pdf](https://drive.google.com/file/d/1pb8OSbvieZF7N_Rrz_OadFW3hZejqC1F/view?usp=drivesdk) — PDF — 510.6 KB — modified 2026-10-08
+- [Sovereign Tri-River PTDT & Federal Ingestion Control Suite](https://docs.google.com/document/d/1gO_vzSDdqoYWoOv_24Gry5RFbbznwLHtKgtKWX8Rv-w/edit?usp=drivesdk) — Google Doc — 28.8 KB — modified 2026-08-05
+- [spatial-migration.sql](https://drive.google.com/file/d/1CUdS8vetGEIrivWMcmldsc2hi16152UN/view?usp=drivesdk) — text/x-sql — 6.5 KB — modified 2026-09-26
+- [stac_collection_schema.json.pdf](https://drive.google.com/file/d/1xkuIPFo3YKMSUnpW8HDkrJLNl8p8O0FR/view?usp=drivesdk) — PDF — 305.5 KB — modified 2026-08-16
+- [start-sovereign-cluster-v35.ps1](https://drive.google.com/file/d/1B8sTj_DEdrjpVvZbx_5aydzetcDmqgI5/view?usp=drivesdk) — binary — 12.7 KB — modified 2026-09-26
+- [structure_x5f_routes_x5f_fixed.py](https://drive.google.com/file/d/1a0Gb0XygrexvrZciC1Kt26Aj2UMJ4IYI/view?usp=drivesdk) — Python — 7.0 KB — modified 2026-11-07
+- [tabScreenshot.png](https://drive.google.com/file/d/1dczQURcZJxDBZnZYsja3adSmi51fx7kX/view?usp=drivesdk) — PNG — 177.7 KB — modified 2026-11-07
+- [Technical Design Specification: Multi-Source GIS Fusion & Path-Traced Rendering Framework](https://docs.google.com/document/d/1EsYVpXp63Eq9Ml9TrWYYGceR9d2ftTEFs3Y3D9jzEQM/edit?usp=drivesdk) — Google Doc — 8.6 KB — modified 2026-08-12
+- [Technical Evaluation of Hydraulic Analysis Methodologies: Version 32 Alignment with FEMA and State Standards](https://docs.google.com/document/d/1Fcc-0DhWMzW38aR9UcQ2rdl0klYetgPmYKur-yygRus/edit?usp=drivesdk) — Google Doc — 6.2 KB — modified 2026-07-17
+- [Telemetry and jazz’s](https://docs.google.com/document/d/1LJbun7gReRaDZtXn6gr4udWWNTiTzHBj22ulUCeuJ20/edit?usp=drivesdk) — Google Doc — 3.8 KB — modified 2026-07-27
+- [terrain-coverage.ts](https://drive.google.com/file/d/17jUkDKUcnxTd8n0e2IvVQPbiIqiZzZMu/view?usp=drivesdk) — text/texmacs — 7.0 KB — modified 2026-11-07
+- [test_x5f_acceptance_x5f_criteria.py](https://drive.google.com/file/d/1ZhdLvP3rZFByHM40VeT44z5rmiy-9nA_/view?usp=drivesdk) — Python — 35.9 KB — modified 2026-11-07
+- [tests_test_hec_ras_pipeline.py](https://drive.google.com/file/d/1eHuInukDjorjyLoo1hwPW4aIie04nzbR/view?usp=drivesdk) — Python — 4.8 KB — modified 2026-08-16
+- [The Temporal Fracture SDDE: A Guide to the Time-Traveling Engine of Compute](https://docs.google.com/document/d/168q3PCD-lUiWZO2mc6Jgl6vKtdu0g_sGH6gEVr1J1Pc/edit?usp=drivesdk) — Google Doc — 6.1 KB — modified 2026-05-29
+- [TheOhioRiverCommunityHEC-RASmodel.pdf](https://drive.google.com/file/d/1ObawF-iQfzc_kEfauhd3rlmGo9tDyXCH/view?usp=drivesdk) — PDF — 453.2 KB — modified 2026-11-07
+- [Three.js geospatial client viewport orchestration harness to parse the tile payload bytes also draft the automated database schema validation parameters for the remaining FEMA FIRM panels](https://docs.google.com/document/d/1x70VXm9X4ZgF0Hj6wmTWg64Nz1529EDZ8ymr3pFdu3U/edit?usp=drivesdk) — Google Doc — 9.5 KB — modified 2026-09-18
+- [tileset_schema_sample.json](https://drive.google.com/file/d/1rV0g0II9xojjZdyhGdUID0vjo3II6iWB/view?usp=drivesdk) — JSON — 1.3 KB — modified 2026-10-07
+- [TMRDS Evidence Cube — Implementation Plan.pdf](https://drive.google.com/file/d/1Alz2-FE1gkwBMq-68qBkeO75PsQoiLIn/view?usp=drivesdk) — PDF — 120.4 KB — modified 2026-11-07
+- [TMRDS Research Discovery Upgrade Roadmap.pdf](https://drive.google.com/file/d/1KwJYfMUntlPWEY0nhu76al4-OOFCUpZm/view?usp=drivesdk) — PDF — 209.4 KB — modified 2026-11-07
+- [TMRDS.html](https://drive.google.com/file/d/1eDuxJzSW83RR3abJPcZKAH63ihcKDuU9/view?usp=drivesdk) — HTML — 387.4 KB — modified 2026-11-07
+- [TMRDS.pdf](https://drive.google.com/file/d/1-r-VbnoU92HNKsHf3iXknCTDH_rlqbg5/view?usp=drivesdk) — PDF — 491.7 KB — modified 2026-11-07
+- [tmrds_x5f_complete_x5f_routes_x5f_final.py](https://drive.google.com/file/d/1NhCRWc8bHA_-8X5uig9Xu5VPttH9FUQo/view?usp=drivesdk) — Python — 25.5 KB — modified 2026-11-07
+- [tmrds_x5f_eigenkit_x5f_ibm_x5f_integration.py](https://drive.google.com/file/d/1SnEzfD79buY634jUDtqryTznP2bpCPJs/view?usp=drivesdk) — Python — 14.4 KB — modified 2026-11-07
+- [tmrds_x5f_ibm_x5f_quantum_x5f_system_x5f_rest.py](https://drive.google.com/file/d/1ZWXDVx0cm6egIeqVmjhxEJlIoQVA8gu9/view?usp=drivesdk) — Python — 10.7 KB — modified 2026-11-07
+- [tmrds_x5f_phase0_x5f_source_x5f_registry.py](https://drive.google.com/file/d/1unFY0B33p0zQDFs6PisFbTLGCGV_B4Jk/view?usp=drivesdk) — Python — 40.3 KB — modified 2026-11-07
+- [tmrds_x5f_phase1_x5f_federated_x5f_search.py](https://drive.google.com/file/d/1h3fEAADZjhp6wJ2Ox2gXQociHLkhQf0g/view?usp=drivesdk) — Python — 33.0 KB — modified 2026-11-07
+- [tmrds_x5f_phase2_x5f_disease_x5f_graph.py](https://drive.google.com/file/d/14tnavJHMBOfpCPi9ykie3X0pXQ9_Ackp/view?usp=drivesdk) — Python — 49.6 KB — modified 2026-11-07
+- [tmrds_x5f_phase5_x5f_education.py](https://drive.google.com/file/d/18j7FY4PDITh_DcY-I6ylMB3iBjNkiWEk/view?usp=drivesdk) — Python — 25.1 KB — modified 2026-11-07
+- [Tools & Links.pdf](https://drive.google.com/file/d/1lIuWoUFjcGofOVU84_EV3WYagef5mpJq/view?usp=drivesdk) — PDF — 58.3 KB — modified 2026-11-07
+- [Topological_information_extraction_from_buildings_.pdf](https://drive.google.com/file/d/1ucUHzRndDvoEfrCZmVyGr6z5zhgAlkps/view?usp=drivesdk) — PDF — 888.0 KB — modified 2026-11-09
+- [transvoxel-stitch.ts](https://drive.google.com/file/d/1jAl3aGSVp4YgREGp0T2_i6OBXZ-nEY0L/view?usp=drivesdk) — text/texmacs — 10.0 KB — modified 2026-11-07
+- [transvoxel_tables.txt](https://drive.google.com/file/d/120TjcZTkIic3e5l9UdlrU74K_8w3j0Hp/view?usp=drivesdk) — Text — 4.8 KB — modified 2026-11-07
+- [transvoxel_transition_mesh.txt](https://drive.google.com/file/d/12fiYJgic8_AcZl8kN6sGYXWk1e4n7kmT/view?usp=drivesdk) — Text — 6.0 KB — modified 2026-11-07
+- [Tri-County](https://docs.google.com/document/d/1ZfxJPDOQuw7hSAEyceXpC-wPXJeS7j4G9us5sqajSTo/edit?usp=drivesdk) — Google Doc — 109.1 KB — modified 2026-08-09
+- [Tri-County Engineer System.md](https://docs.google.com/document/d/1NmUAk_eAdDmrAUHLVKlfS8mYN5OEBso4/edit?usp=drivesdk&ouid=109378048563094855542&rtpof=true&sd=true) — Markdown — 163.1 KB — modified 2026-09-26
+- [Tri-County River Valley Cinematic Digital Twin: Technical and Regulatory Briefing](https://docs.google.com/document/d/1CcXwhflpu_XuAWdGPFyFSZOPWH-vGZZyNbLdE4GPT1o/edit?usp=drivesdk) — Google Doc — 6.7 KB — modified 2026-08-25
+- [Tri-County River Valley Digital Twin Dashboard](https://docs.google.com/document/d/1lWIiCHOWasZXeKODapQGBXhRgKe8fpA5XHRD3ZTI6H0/edit?usp=drivesdk) — Google Doc — 34.6 KB — modified 2026-08-18
+- [Tri-River Valley Family Engineering System](https://docs.google.com/document/d/1TZijoVoVOAeaxhX6B00wXxnbrDmdhOQMHFPrTngHH8k/edit?usp=drivesdk) — Google Doc — 135.4 KB — modified 2026-08-04
+- [Tri-State 3D System Code Architecture Summary.pdf](https://drive.google.com/file/d/1xLCxY4WYoiZ1c7uEObP7ITMXGN4eYnaG/view?usp=drivesdk) — PDF — 797.7 KB — modified 2026-07-18
+- [Tri-State Engineering 3D Simulator — PTDT v32 Sovereign Platform Specification.pdf](https://drive.google.com/file/d/1ruNJ2kMtM-bkK0ABkiQb9fso2B6X9TBC/view?usp=drivesdk) — PDF — 899.0 KB — modified 2026-07-18
+- [Tri-State Family Engineering System All Gem](https://docs.google.com/document/d/1ErdhzZlqmHNMR-oLpTh-Pz7cdPCyjdl_jOriAVsylos/edit?usp=drivesdk) — Google Doc — 130.3 KB — modified 2026-08-12
+- [Tri-State Family Engineering System Console](https://docs.google.com/document/d/1qGyCUwI2qMBtCWh1RTz88EbTXajl2nc7SnpIz4cjsms/edit?usp=drivesdk) — Google Doc — 37.7 KB — modified 2026-08-07
+- [Tri-State Family Engineering System • Complete Stable Production Node](https://docs.google.com/document/d/1HHvvXkHa_NZTVMmDeuI0Fk0_-y6fbyRjgTS6_H7aj2A/edit?usp=drivesdk) — Google Doc — 38.8 KB — modified 2026-08-10
+- [Tri-State River Valley 3D 4D OpenWorld - Real as Possible.html](https://drive.google.com/file/d/1rjjl1uqganJEZCA_5j4V_vb3rgZQE644/view?usp=drivesdk) — HTML — 33.2 KB — modified 2026-11-07
+- [Tri-State River Valley Public-Interest Engineering Master Binder](https://docs.google.com/document/d/10lyDEYb0Z2ebUEYETY3L6Y6sXifeEslD06ILru-SG5s/edit?usp=drivesdk) — Google Doc — 23.4 KB — modified 2026-08-24
+- [Tri-State Systems Manager Audit](https://docs.google.com/document/d/1fLIIYk7ymTZQCx5Sn4eiQ0qxl6R5pNNCxpxDVEDSSv0/edit?usp=drivesdk) — Google Doc — 12.3 KB — modified 2026-10-17
+- [Tri-State Systems Manager Dashboard.html](https://drive.google.com/file/d/1SAWWOrsgUvFjgzu7IAHjQQSe4iIjIyq4/view?usp=drivesdk) — HTML — 50.0 KB — modified 2026-10-08
+- [Tri-State Systems Manager Dashboard.html](https://drive.google.com/file/d/15SwGk7F-LQIDYyi5Wl6xXGPG5z-rysft/view?usp=drivesdk) — HTML — 283.7 KB — modified 2026-11-07
+- [Tri-State Systems Manager Dashboard.pdf](https://drive.google.com/file/d/1rmPLkDoypZZ9iUHrzH0hT2eaw8uxupyg/view?usp=drivesdk) — PDF — 2.5 MB — modified 2026-11-07
+- [Tri-State Twin 1](https://docs.google.com/document/d/18BhO_rgocsky6yMzoGiEH_yphlWn7NBBtUapTtdBv6s/edit?usp=drivesdk) — Google Doc — 325.5 KB — modified 2026-07-10
+- [Tri-State Twin all code](https://docs.google.com/document/d/18ZsXI3S5er2BNocZeLFgL6h-HIqeCtSI4JFnVD0MhCs/edit?usp=drivesdk) — Google Doc — 121.4 KB — modified 2026-07-12
+- [Tri-State Twin code raw](https://docs.google.com/document/d/1FX5MRwQu6kA_7ULta25A1GBAwtoFdi87nj1KWo9_8dk/edit?usp=drivesdk) — Google Doc — 150.9 KB — modified 2026-07-10
+- [tri-state-pages-build-deploy-fix.patch](https://drive.google.com/file/d/13sbgzbgAqJP615HqpIn7oznn23Zw7q0g/view?usp=drivesdk) — text/x-diff — 11.6 KB — modified 2026-11-07
+- [Tri-State-Systems-Manager-executed-2026-09-25.zip](https://drive.google.com/file/d/1hLotWZDmvQorg8u9NBia8qjP0Qxc8V7s/view?usp=drivesdk) — ZIP — 1.1 MB — modified 2026-09-26
+- [Tri-State-Systems-Manager-main.zip](https://drive.google.com/file/d/1ktQ-SP2swD1JYfHaeIMlDcLKwTlPR9cK/view?usp=drivesdk) — ZIP — 1.2 MB — modified 2026-09-26
+- [Tri-State-Systems-Manager-Multi-Installer.zip](https://drive.google.com/file/d/1bB0mZ4FPtCzRArXz2X2h3H8FvW_5Sf0L/view?usp=drivesdk) — ZIP — 1.0 MB — modified 2026-09-24
+- [tri-state-systems-manager-overview-20260926.pdf_](https://drive.google.com/file/d/1Yg7E97YdqBlKBP6x8NtO4zABatsD9wL4/view?usp=drivesdk) — binary — 11.0 B — modified 2026-09-26
+- [Tri-State-Systems-Manager-pages-fix.zip](https://drive.google.com/file/d/1GORWas9v1qEtNo9tva4aCH7FHJwseJfI/view?usp=drivesdk) — ZIP — 1.1 MB — modified 2026-11-07
+- [Tri-State-Systems-Manager-patched.zip](https://drive.google.com/file/d/1VG3kBAoKmSkmW-TDt2gki5IxNkVCX75X/view?usp=drivesdk) — ZIP — 1.1 MB — modified 2026-11-07
+- [Tri-State_Systems_Manager_Architecture_Blueprint.pdf](https://drive.google.com/file/d/1HMnCwuUf3j5JeF6UeuhGEZ-eKIiHe78t/view?usp=drivesdk) — PDF — 13.6 MB — modified 2026-11-07
+- [Tri-Tucker Valley .pdf](https://drive.google.com/file/d/1vSXF7rcRev2yTQbpvTHKdIaUod1pn16k/view?usp=drivesdk) — PDF — 914.1 KB — modified 2026-07-18
+- [Tristate orchestra](https://docs.google.com/document/d/1GGUfjTVLsMh82Gc2j30rPPGOZCg_tDDkLG4vtZ_V4Vs/edit?usp=drivesdk) — Google Doc — 13.1 KB — modified 2026-07-28
+- [TriState. PY](https://docs.google.com/document/d/1_YwWh7LkwakK7N_qNSlsRjom1ug-zbmDnDAhRkU775o/edit?usp=drivesdk) — Google Doc — 168.4 KB — modified 2026-08-10
+- [TriState3DConsole.tsx](https://drive.google.com/file/d/1HRhDejZQyZZF3YgSZbMORE4JhX34Sazo/view?usp=drivesdk) — binary — 11.1 KB — modified 2026-10-08
+- [tristate_3d_pipeline.py](https://drive.google.com/file/d/1FWydN_cPaSuSor0nqMEWNsXuXNlduZfm/view?usp=drivesdk) — Python — 11.6 KB — modified 2026-10-08
+- [tristate_4d_model.ts](https://drive.google.com/file/d/1fa0BfkCtzDQrwc0PedsIbLf4skv8AEsK/view?usp=drivesdk) — text/texmacs — 22.9 KB — modified 2026-10-08
+- [tristate_posey_buildings_4d.gocad](https://drive.google.com/file/d/1y-ZOHgIIiIwz6ulGsEBoYs6bWl94Lhoj/view?usp=drivesdk) — binary — 437.0 B — modified 2026-10-07
+- [TSM](https://docs.google.com/document/d/1VPC0M5AGNPJRXxMzy8YO53djfLNq4JzyWL6KrQ4uzmo/edit?usp=drivesdk) — Google Doc — 1.0 KB — modified 2026-09-26
+- [TSM Console - Final Working Version.html](https://drive.google.com/file/d/1JbPJtaQtVSPY_OXa93VmNtlY8B0Ektjs/view?usp=drivesdk) — HTML — 3.2 MB — modified 2026-10-08
+- [TSM Console.html](https://drive.google.com/file/d/1Cn5xfuVW7iQQF__z36s7AhGHUIfRxdpb/view?usp=drivesdk) — HTML — 67.9 MB — modified 2026-11-07
+- [TSM Console.pdf](https://drive.google.com/file/d/1T5sYEMSiNh3ObjnjhnA88j57bLEpQA7u/view?usp=drivesdk) — PDF — 2.2 MB — modified 2026-11-07
+- [TSM Digital Twin Cinematic Showcase.html](https://drive.google.com/file/d/1I8t7Ctqb7FWQmPioRJ-YYWVC1MxeDpVR/view?usp=drivesdk) — HTML — 522.7 KB — modified 2026-10-08
+- [TSM Evidence Workbench.html](https://drive.google.com/file/d/1rwyaK58zdU-79FyI3i_FXfej31mYpz5f/view?usp=drivesdk) — HTML — 1.9 MB — modified 2026-11-07
+- [TSM Evidence Workbench.pdf](https://drive.google.com/file/d/1DleUw8QPf-1VLq21wyn8jXsNap2_cJdx/view?usp=drivesdk) — PDF — 93.8 KB — modified 2026-11-07
+- [TSM Flood Ops.html](https://drive.google.com/file/d/1bm65daI6spI9sygZztECNhaayd-XimI1/view?usp=drivesdk) — HTML — 2.0 MB — modified 2026-11-07
+- [TSM Government & Mapping Source Master Inventory.html](https://drive.google.com/file/d/1KXjZc5fRpbw9hR8VceMDYGdIuPbLu-8j/view?usp=drivesdk) — HTML — 149.2 KB — modified 2026-10-08
+- [TSM Government & Mapping Source Master Inventory.html](https://drive.google.com/file/d/1OlB5lDIaam0GiYmOba3Ir0DvUFn9e7UM/view?usp=drivesdk) — HTML — 196.5 KB — modified 2026-11-07
+- [TSM Mission Control.html](https://drive.google.com/file/d/1KTHdy3pyotLDuwH2xDVAD6QYtk5FdXE5/view?usp=drivesdk) — HTML — 106.6 KB — modified 2026-11-07
+- [TSM Mission Control.pdf](https://drive.google.com/file/d/1vPtgfm7-s90NAgt0OXorzBvRlA2OEVoU/view?usp=drivesdk) — PDF — 27.1 KB — modified 2026-11-07
+- [TSM Model Lab.html](https://drive.google.com/file/d/1Z0E1ZJM5L760wd_c6IsJWcQwpVtcKN4r/view?usp=drivesdk) — HTML — 87.1 KB — modified 2026-11-07
+- [TSM Model Lab.pdf](https://drive.google.com/file/d/1D08YWm0VXQNg-4x6yjOZct9nKlsV0Ctx/view?usp=drivesdk) — PDF — 245.1 KB — modified 2026-11-07
+- [TSM UACF Blessed Complete.html](https://drive.google.com/file/d/1GW-hdwZqvZYpIIAA87eEmQez9ozHTM10/view?usp=drivesdk) — HTML — 30.0 KB — modified 2026-11-07
+- [TSM Verified Evidence 2026-11-09](https://drive.google.com/drive/folders/1QvSnec14KQOcdz3-GpFx7dmmf_2YTAZf) — Folder — — — modified 2026-11-09
+- [TSM-3D-source-expansion-hardening-2026-10-07.zip](https://drive.google.com/file/d/112FFQKyxsCgwcTUG2IYpuTTzx3vJXWIp/view?usp=drivesdk) — ZIP — 17.3 MB — modified 2026-10-08
+- [tsm-architecture-design.md](https://docs.google.com/document/d/1110hRNh-cDskykdacSWhdsrhNVFZgSI1/edit?usp=drivesdk&ouid=109378048563094855542&rtpof=true&sd=true) — Markdown — 10.6 KB — modified 2026-09-26
+- [tsm-bootstrap-stack-v1.zip](https://drive.google.com/file/d/18eBrZlhL_HlLIUg_2PQlC-7caqoJi8-N/view?usp=drivesdk) — ZIP — 20.0 KB — modified 2026-11-07
+- [TSM-Console-Win11-0.2.1.zip](https://drive.google.com/file/d/17UUOgb-PZCtwRlyucC3jLpFelKUQMJ_D/view?usp=drivesdk) — ZIP — 107.5 MB — modified 2026-11-10
+- [tsm-data-fabric-pack-20261001.zip](https://drive.google.com/file/d/1Xln6bONwgm20k_pTMyPh2QiYKTotPCak/view?usp=drivesdk) — ZIP — 34.3 MB — modified 2026-10-08
+- [TSM-EPQS-DEM-Validation-and-3DEP-RMSE-Simple.docx](https://docs.google.com/document/d/1Q5WWiVNJ2k6wOZhkENhvxbGMGcQTKwav/edit?usp=drivesdk&ouid=109378048563094855542&rtpof=true&sd=true) — DOCX — 37.4 KB — modified 2026-11-07
+- [TSM-FEMA-Letter-LOMA-26-05-2022A-Evidence-Methods-2026-11-07.docx](https://docs.google.com/document/d/1CpoIeyJUNIxBTwwDG8Ew6ZAQQHnOo6xO/edit?usp=drivesdk&ouid=109378048563094855542&rtpof=true&sd=true) — DOCX — 39.3 KB — modified 2026-11-07
+- [tsm-flood-forecasting-integration-plan.pdf](https://drive.google.com/file/d/1vlTQHJGYE1uN9JyyTXI5okak86Ltr2dQ/view?usp=drivesdk) — PDF — 102.4 KB — modified 2026-11-07
+- [tsm-government-3d-evidence-followup-2026-10-26.zip](https://drive.google.com/file/d/1Rp3RQ3Udq0iPAISZ6P-0sx2fWgHzr7oD/view?usp=drivesdk) — ZIP — 13.7 KB — modified 2026-11-07
+- [tsm-government-source-verification-v1.json](https://drive.google.com/file/d/10vEqcgVCyqYmJPepRCjvTJJdlF3247r4/view?usp=drivesdk) — JSON — 5.5 KB — modified 2026-11-07
+- [tsm-hardened-integration-blueprint.pdf](https://drive.google.com/file/d/1oWKI-OBoC7fTWL7aEkgAoWdsq1Dhsgov/view?usp=drivesdk) — PDF — 40.5 KB — modified 2026-09-26
+- [TSM-LOMA-Package-Accuracy-and-EPQS-RMSE-Guide-2026-11-07.docx](https://docs.google.com/document/d/1utOE0PPyd-dyZJdMFa2BNkU886ARvxVL/edit?usp=drivesdk&ouid=109378048563094855542&rtpof=true&sd=true) — DOCX — 38.8 KB — modified 2026-11-07
+- [TSM-LOMA-Package-Accuracy-and-EPQS-RMSE-Guide-2026-11-07.md](https://docs.google.com/document/d/1_b2ywPxaXPnrVIJr9_-05cI3K5vBnxAn/edit?usp=drivesdk&ouid=109378048563094855542&rtpof=true&sd=true) — Markdown — 1.6 KB — modified 2026-11-07
+- [tsm-site-constants-cross-reference-report.pdf](https://drive.google.com/file/d/1UCAgG9ughDU9nZ8NeZyu9WDhyTfUZ8Wq/view?usp=drivesdk) — PDF — 9.5 KB — modified 2026-09-26
+- [TSM-Windows-Install-0.2.1.zip](https://drive.google.com/file/d/1wP2NPxjeacse5jIVebknwFmxValbbMC7/view?usp=drivesdk) — ZIP — 242.3 MB — modified 2026-10-08
+- [TSM_Community_Presentation_Assets.zip](https://drive.google.com/file/d/13ORef9H4XVZDoq5WCWFFUAFCOWwKRhLF/view?usp=drivesdk) — ZIP — 4.3 MB — modified 2026-11-13
+- [tsm_deployment_manifest.md](https://docs.google.com/document/d/17qRTKgfoJ8acLQkZX6wfceX8kuiEjiyR/edit?usp=drivesdk&ouid=109378048563094855542&rtpof=true&sd=true) — Markdown — 8.5 KB — modified 2026-09-26
+- [TSM_Local_Admin_Packet_26-05-2022A.pdf](https://drive.google.com/file/d/1axHJktylkDkB4w2WcVfdTCiXaIjiFlIy/view?usp=drivesdk) — PDF — 5.3 KB — modified 2026-09-26
+- [tsm_postgis_mvt_health_check.sql](https://drive.google.com/file/d/1r0eHRG38NHyDg2-U-VL25RZeSduo_ksH/view?usp=drivesdk) — text/x-sql — 4.7 KB — modified 2026-09-26
+- [tsm_postgis_mvt_procedural_views.sql](https://drive.google.com/file/d/1fTF4PdSrkYd1TXC_VLLK6zbo3yLCg0UX/view?usp=drivesdk) — text/x-sql — 5.3 KB — modified 2026-09-26
+- [tsm_temporal_4d_engine.py](https://drive.google.com/file/d/1lQmqRqm0MEkpqMgxPgSopipJ90KN1KG3/view?usp=drivesdk) — Python — 5.6 KB — modified 2026-10-07
+- [tsm_x5f_data_x5f_fabrics_x5f_complete_x5f_database.sql](https://drive.google.com/file/d/1P_Gw8PujPhp9k0I7aDaoxCgSeMk-V_PX/view?usp=drivesdk) — text/x-sql — 15.1 KB — modified 2026-11-07
+- [Tucker Ecosystem Technical Audit.pdf](https://drive.google.com/file/d/1p30e2wt8fV5cOrptiZ8u2pLQAqWNmJK2/view?usp=drivesdk) — PDF — 245.9 KB — modified 2026-11-07
+- [Tucker Power.pptx](https://docs.google.com/presentation/d/1KIVnM0wgfya-8ABoPPIGh47EvPETuyCu/edit?usp=drivesdk&ouid=109378048563094855542&rtpof=true&sd=true) — application/vnd.openxmlformats-officedocument.presentationml.presentation — 28.0 MB — modified 2026-11-07
+- [Tucker-PCM-Real-RD-Plan-Rev1.0.pdf](https://drive.google.com/file/d/16wK1Vqwvvh8Pr85YznxZRYBFT_KO_2x3/view?usp=drivesdk) — PDF — 15.3 KB — modified 2026-11-07
+- [tucker-power-derms-honest-rd-plan-rev1.md](https://docs.google.com/document/d/1Lqqonu6P2bnCp9aXqpknhcrGoW3Olc4s/edit?usp=drivesdk&ouid=109378048563094855542&rtpof=true&sd=true) — Markdown — 11.4 KB — modified 2026-11-07
+- [tucker-power-derms-honest-rd-plan-rev1.pdf](https://drive.google.com/file/d/1HKCp2vMgy_HN5Og-0BxoVJYp7vaqaQB_/view?usp=drivesdk) — PDF — 136.3 KB — modified 2026-11-07
+- [tucker_ecosystem_repository.zip](https://drive.google.com/file/d/1ay5lPdNnQVZkP6LShcD46xs_mwDIDNT3/view?usp=drivesdk) — ZIP — 11.7 KB — modified 2026-11-07
+- [Tuckers Electronic Waste Management Company.html](https://drive.google.com/file/d/18Jt8csOWhkumVQXBEH0sNmWVLH8V_BTk/view?usp=drivesdk) — HTML — 68.7 KB — modified 2026-11-07
+- [TWENTY-METER-MATCH-GATE.md](https://docs.google.com/document/d/1IpdKd-1joT42prDRW-UrUji557ADr9WS/edit?usp=drivesdk&ouid=109378048563094855542&rtpof=true&sd=true) — Markdown — 1.6 KB — modified 2026-11-07
+- [Unreal](https://docs.google.com/document/d/1ZANwyc4AXNIKpb29Fs32VyhcDGGx-t4N40XJeUroX8s/edit?usp=drivesdk) — Google Doc — 51.7 KB — modified 2026-08-07
+- [Unreal Blender](https://docs.google.com/document/d/1pLPAZUfkwIdXM5GannC9WNe0kZHyQyKV83y2_f10vFk/edit?usp=drivesdk) — Google Doc — 30.6 KB — modified 2026-09-30
+- [Unreal Blender.pdf](https://drive.google.com/file/d/11qrhjPRiVUcP3PLid7j_hyPFAlWZFqr-/view?usp=drivesdk) — PDF — 361.9 KB — modified 2026-10-08
+- [Untitled map](https://earth.google.com/earth/d/1Q348VQI2ty_p5JK1dwexwdCRMbv5dxNi) — application/vnd.google-apps.earth — — — modified 2026-03-23
+- [update the MapLibre rendering setup within the browser plane to visually flags gauges that fall into a STALE or SOURCE_UNAVAILABLE state based on these exact data objects, expand the backend python suite to H3 spatial indexing conversions against your PostGIS framework](https://docs.google.com/document/d/1u96NQkmslDTrPGBBvK3601rig85oe7UE6sndTu-tVdk/edit?usp=drivesdk) — Google Doc — 7.0 KB — modified 2026-10-01
+- [US-Army-Corps-districts-in-Indiana.pdf](https://drive.google.com/file/d/1r0VHXdxcLge9gN0NmmhK0bo5Y9-3iW69/view?usp=drivesdk) — PDF — 596.5 KB — modified 2026-11-07
+- [USA Structures / FEMA Geospatial Resource Center.pdf](https://drive.google.com/file/d/1T9RNsrNR0Cq24VktNPcLfK7i6OXD4lf0/view?usp=drivesdk) — PDF — 2.7 MB — modified 2026-11-07
+- [usace-ifa-regulatory-templates.docx](https://docs.google.com/document/d/1n-bQRN0pwH0lvL2BnXnBbBEREHRQb2jp/edit?usp=drivesdk&ouid=109378048563094855542&rtpof=true&sd=true) — DOCX — 38.5 KB — modified 2026-09-26
+- [USACE_Request.pdf](https://drive.google.com/file/d/1q6C6xgSYC0706vxVH9YNC033CJPBncW4/view?usp=drivesdk) — PDF — 1.7 KB — modified 2026-09-26
+- [usd/water.usda](https://docs.google.com/document/d/1ZoJtJG49yZFepNTC7p3H2ywiaCACWu-fcF7i4QoV3AE/edit?usp=drivesdk) — Google Doc — 1.2 KB — modified 2026-08-16
+- [V32 3D game sim render.pdf](https://drive.google.com/file/d/10CEJ79XJXcb6HIMJ81XIw-JGRa7KsT0E/view?usp=drivesdk) — PDF — 901.6 KB — modified 2026-07-18
+- [V35 dashboard](https://docs.google.com/document/d/1KJIVfZvGHvumBjsIalRJLRNdbJPpOZlVdCv8u51WdPE/edit?usp=drivesdk) — Google Doc — 168.2 KB — modified 2026-08-17
+- [V35 mapping](https://docs.google.com/document/d/1PEDp3AauBVDV1J96d4if09wt5SiaUbGU7kKBY_p-Iao/edit?usp=drivesdk) — Google Doc — 59.3 KB — modified 2026-08-17
+- [verify-electron-sandbox.ps1](https://drive.google.com/file/d/1xKibVu-ea2Q44_CtG52ll7YOaMqEomVE/view?usp=drivesdk) — binary — 10.1 KB — modified 2026-09-26
+- [verify-navd88-geoid18.py](https://drive.google.com/file/d/1wiZwoMtSxBaoefnB0maT0vQw9Av5lWvl/view?usp=drivesdk) — Python — 13.0 KB — modified 2026-11-07
+- [verify_x5f_tmrds_x5f_final.py](https://drive.google.com/file/d/1HjmPwOhPpjXLu5rBF0NuYWpuKB85jYBY/view?usp=drivesdk) — Python — 5.8 KB — modified 2026-11-07
+- [Virtual IDE and sandbox needs tailwind css](https://docs.google.com/document/d/1MnTspZemL9CDPVJdOBBLPuzJ2ByeWpXHD3sdChnWIIU/edit?usp=drivesdk) — Google Doc — 12.8 KB — modified 2026-08-01
+- [Visualizing the Tri-County: Three.js vs. WebGPU Graphics Pipelines](https://docs.google.com/document/d/151cyCJLvvLDHXNN0PIoU4hZngf1kTSrjpNTEY4hquik/edit?usp=drivesdk) — Google Doc — 6.1 KB — modified 2026-08-26
+- [What is worth keeping.pdf](https://drive.google.com/file/d/1njReAJrHz_E54Pz1ALgPn7S9LMeluZRl/view?usp=drivesdk) — PDF — 164.7 KB — modified 2026-11-07
+- [Windows 11 exe script](https://docs.google.com/document/d/192tnPdtPhFjbT9UHeO0MGWdJWRiMqhxoKdHXRBAGovw/edit?usp=drivesdk) — Google Doc — 5.8 KB — modified 2026-08-24
+- [Windows 11 isso.pdf](https://drive.google.com/file/d/1LarLp9TVpHT521ZNGUVe9pyBhSnbNsSb/view?usp=drivesdk) — PDF — 598.5 KB — modified 2026-09-26
+- [Windows 11 version](https://docs.google.com/document/d/1_8NBPxHyVRXRyApT3jF2Kb9WeUnyeoBnt7PnPDubgkU/edit?usp=drivesdk) — Google Doc — 280.7 KB — modified 2026-08-08
+- [Windows 11 version 2 of 2](https://docs.google.com/document/d/1MpkVmjbaEgWsiGC2LpoGu9CYap4XlswWWvMIZtYP59A/edit?usp=drivesdk) — Google Doc — 88.9 KB — modified 2026-08-08
+- [windows_11_deployment_manifest.txt](https://drive.google.com/file/d/1YZiGHMAY2Eavy29oCDrBYM4MaFkbgY_a/view?usp=drivesdk) — Text — 1.7 KB — modified 2026-09-26
+- [wire the HEC-RAS geometry parser directly into a PostGIS initialization script to pre-populate your spatial coordinate lookup tables, build out the FastAPI router endpoints to allow automated batch processing queries for multiple cell IDs simultaneously](https://docs.google.com/document/d/1P73QTv89htHAwWr5X3uMOBiJl9IsaPMaljd6rVI4Iag/edit?usp=drivesdk) — Google Doc — 221.1 KB — modified 2026-09-27
+- [World build Implementation_Plan.md](https://docs.google.com/document/d/1N_Jk9bd0Cd73DTmZgy9mHKS-_PIbhVkJ/edit?usp=drivesdk&ouid=109378048563094855542&rtpof=true&sd=true) — Markdown — 2.2 KB — modified 2026-09-26
+- [Zero-Footprint_Watchdog___Crash_Handler.ps1](https://drive.google.com/file/d/1TSX-ii6UmM6aCxHLcCEAV0lCI8y83z9a/view?usp=drivesdk) — binary — 1.7 KB — modified 2026-09-26
+- [Zustand and zod](https://docs.google.com/document/d/1S5CTWi3kbSd8-QTYLPp5doXBjwcn7oMXwlW3P6e5SvE/edit?usp=drivesdk) — Google Doc — 1.1 KB — modified 2026-07-28
+
+### My Drive/TSM Mapping Files/TSM Verified Evidence 2026-11-09 (9 items)
+
+- [dem-inspection-2026-11-09.json.sha256](https://drive.google.com/file/d/10FurtAUS991ZW83PZV8kYTvK2e6Bz45l/view?usp=drivesdk) — Text — 97.0 B — modified 2026-11-09
+- [posey-dem-evidence-gate-2026-11-09.json.sha256](https://drive.google.com/file/d/1XbbGh1Gt0ilB8BjwhIx_Vh52lePNilTj/view?usp=drivesdk) — Text — 106.0 B — modified 2026-11-09
+- [posey-reconciliation-2026-11-09.json.sha256](https://drive.google.com/file/d/16Or6065z0Q9C3qX9pWugnYIceLhxLRSA/view?usp=drivesdk) — Text — 103.0 B — modified 2026-11-09
+- [posey-source-validation-2026-11-09.json](https://drive.google.com/file/d/1Kl1KvOmN5ubztau_bWrD59ErWJ3nfpL9/view?usp=drivesdk) — JSON — 3.4 KB — modified 2026-11-09
+- [Tri-State-Systems-Manager.zip](https://drive.google.com/file/d/12LxCW3hmhK-de_Y73SywhodgC1OjRnLw/view?usp=drivesdk) — ZIP — 134.8 MB — modified 2026-11-09
+- [TSM Native UE5.8 Input Snapshots](https://drive.google.com/drive/folders/1efwQlV1D3Aat4rhcmYPoo_kNtCRMNUt3) — Folder — — — modified 2026-11-09
+- [TSM Native UE5.8 Shipping Artifacts](https://drive.google.com/drive/folders/1qc7cSiAplGakgBwrjwiFQ4yNy9TV7gwF) — Folder — — — modified 2026-11-09
+- [tsm-tristate-map-pack-20261001](https://drive.google.com/drive/folders/1m79Q-q_VTqVgCtmWVTm4CZHFKrXl-DMQ) — Folder — — — modified 2026-11-10
+- [tsm-tristate-map-pack-20261001](https://drive.google.com/drive/folders/1-CJn1oo0DHmCJgkbGgslqI6RAyJtTWQT) — Folder — — — modified 2026-11-10
+
+### My Drive/TSM Tri-State Map Pack 2026-10-01 (2 items)
+
+- [tsm-data-fabric-pack-20261001.zip](https://drive.google.com/file/d/1Bu3I_hAY_LLUcQP4cXje-R_KzW6VuJU9/view?usp=drivesdk) — ZIP — 7.3 MB — modified 2026-10-01
+- [tsm-tristate-map-pack-20261001.zip](https://drive.google.com/file/d/1---ubYMZRNKZaejEBIH6g7zmVQbSBuXd/view?usp=drivesdk) — ZIP — 151.2 MB — modified 2026-10-01
+
+### My Drive/TSM-4D-Twin (4 items)
+
+- [EXTERNAL_DATA_ACQUISITION.md](https://drive.google.com/file/d/14Yy93X9DTTnUHIHoMqFKtUWOx1UlXRsX/view?usp=drivesdk) — Text — 3.4 KB — modified 2026-11-26
+- [TSM_4D_Twin_Architecture_Package.md](https://drive.google.com/file/d/1qyTxbysm_eQKJqBTEhCclaYIhZC0aG2w/view?usp=drivesdk) — Text — 7.7 KB — modified 2026-11-26
+- [TSM_E2E_COMPLETION_STATUS.md](https://drive.google.com/file/d/1Kzge4tvKCP1fNQZFcyh92WlbvSv3LOcs/view?usp=drivesdk) — Text — 2.3 KB — modified 2026-11-26
+- [TSM_LOD_LEVELS_OF_DETAIL.md](https://drive.google.com/file/d/1eflkYuCeDvmOr2Aj6Umbl2Vu-aFW-faN/view?usp=drivesdk) — Text — 1.6 KB — modified 2026-11-26
+
+### My Drive/TSM-Posey-DEM (34 items)
+
+- [Arcgisparcel](https://drive.google.com/file/d/1WNRrJM7Ygu0RtPulzc9OfJawwBlei5S1/view?usp=drivesdk) — PDF — 62.6 KB — modified 2026-11-19
+- [Automatic reply- Just sharing what I’ve been building for my community.pdf](https://drive.google.com/file/d/1IZiq1mN0qbaiBuXL5XBJ17FvtvJh5LFx/view?usp=drivesdk) — PDF — 48.5 KB — modified 2026-11-19

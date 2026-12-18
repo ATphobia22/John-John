@@ -1,0 +1,419 @@
+{
+  "repos": [
+    {
+      "name": "Tucker-Power-and-Utilities-",
+      "full_name": "ATphobia22/Tucker-Power-and-Utilities-",
+      "private": false,
+      "language": "TypeScript",
+      "updated": "2026-12-12",
+      "created": "2026-07-28",
+      "description": "Public-interest utility planning and engineering software for Indiana, Illinois, and Kentucky: hydropower feasibility, distributed energy, resilient infrastructure, and transparent evidence.",
+      "url": "https://github.com/ATphobia22/Tucker-Power-and-Utilities-",
+      "category": "public",
+      "tags": [
+        "energy"
+      ]
+    },
+    {
+      "name": "Tri-State-Grant-Matrix",
+      "full_name": "ATphobia22/Tri-State-Grant-Matrix",
+      "private": false,
+      "language": "JavaScript",
+      "updated": "2026-12-12",
+      "created": "2026-11-22",
+      "description": "Nine-county, public-access grant research and application-preparation portal for local governments, municipalities, townships, utilities, special districts, and public-service departments near the Ohio\u2013Wabash confluence.",
+      "url": "https://github.com/ATphobia22/Tri-State-Grant-Matrix",
+      "category": "public",
+      "tags": [
+        "tri-state"
+      ]
+    },
+    {
+      "name": "Tucker-PCM",
+      "full_name": "ATphobia22/Tucker-PCM",
+      "private": false,
+      "language": "Python",
+      "updated": "2026-12-12",
+      "created": "2026-06-06",
+      "description": "Mount Vernon Phase Change Material research and development.",
+      "url": "https://github.com/ATphobia22/Tucker-PCM",
+      "category": "public",
+      "tags": [
+        "energy"
+      ]
+    },
+    {
+      "name": "Tri-State-Systems-Manager",
+      "full_name": "ATphobia22/Tri-State-Systems-Manager",
+      "private": false,
+      "language": "Jupyter Notebook",
+      "updated": "2026-12-11",
+      "created": "2026-08-19",
+      "description": "Tri-State Systems Manager, Beverly Ann Tucker Memorial - God, Family, Friends and Technology is a stewardship of knowledge and capability. Its purpose is to protect life, strengthen communities, expand opportunity, preserve truth, respect human dignity, and serve people without discrimination.",
+      "url": "https://github.com/ATphobia22/Tri-State-Systems-Manager",
+      "category": "public",
+      "tags": [
+        "tri-state"
+      ]
+    },
+    {
+      "name": "John-John",
+      "full_name": "ATphobia22/John-John",
+      "private": false,
+      "language": "Python",
+      "updated": "2026-12-11",
+      "created": "2026-11-28",
+      "description": "Everything that ive been doing.",
+      "url": "https://github.com/ATphobia22/John-John",
+      "category": "public",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "name": "Tri-State-River-Valley-Video-Game",
+      "full_name": "ATphobia22/Tri-State-River-Valley-Video-Game",
+      "private": false,
+      "language": "JavaScript",
+      "updated": "2026-12-11",
+      "created": "2026-08-09",
+      "description": "Digital Twin Tri-State River Valley Game, Where the Rivers meet IN, IL, KY , Point Township. Home sweet Home",
+      "url": "https://github.com/ATphobia22/Tri-State-River-Valley-Video-Game",
+      "category": "public",
+      "tags": [
+        "tri-state"
+      ]
+    },
+    {
+      "name": "TMRDS",
+      "full_name": "ATphobia22/TMRDS",
+      "private": false,
+      "language": "Python",
+      "updated": "2026-12-11",
+      "created": "2026-09-06",
+      "description": "Make the world's available medical research easier to find, inspect, connect, and carry\u2014without pretending that software can replace the judgment, accountability, or compassion of the people delivering care.",
+      "url": "https://github.com/ATphobia22/TMRDS",
+      "category": "public",
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "name": "PTDT-TriState-Unified-v33",
+      "full_name": "ATphobia22/PTDT-TriState-Unified-v33",
+      "private": false,
+      "language": "Python",
+      "updated": "2026-12-10",
+      "created": "2026-08-06",
+      "description": "Unified Point Township Digital Twin + Tri-State River Valley Engineering System \u2014 optimized GeoTIFF, MapLibre shaders, PostGIS, RAS bridge",
+      "url": "https://github.com/ATphobia22/PTDT-TriState-Unified-v33",
+      "category": "public",
+      "tags": [
+        "tri-state"
+      ]
+    },
+    {
+      "name": "I-CARE",
+      "full_name": "ATphobia22/I-CARE",
+      "private": false,
+      "language": "HTML",
+      "updated": "2026-11-28",
+      "created": "2026-11-28",
+      "description": "Get Your iCare Level Up!",
+      "url": "https://github.com/ATphobia22/I-CARE",
+      "category": "public",
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "name": "Oak-Grove-Slim",
+      "full_name": "ATphobia22/Oak-Grove-Slim",
+      "private": false,
+      "language": "HTML",
+      "updated": "2026-11-28",
+      "created": "2026-11-28",
+      "description": "Complete Music Album - Oak Grove Slim Days and Moondog Nights",
+      "url": "https://github.com/ATphobia22/Oak-Grove-Slim",
+      "category": "public",
+      "tags": [
+        "music"
+      ]
+    },
+    {
+      "name": "HomeSweetHome",
+      "full_name": "ATphobia22/HomeSweetHome",
+      "private": false,
+      "language": "JavaScript",
+      "updated": "2026-11-27",
+      "created": "2026-01-24",
+      "description": "Tri-State River Valley Game App",
+      "url": "https://github.com/ATphobia22/HomeSweetHome",
+      "category": "public",
+      "tags": [
+        "tri-state"
+      ]
+    },
+    {
+      "name": "Cortona-Live-Visual-Storytelling-Agent",
+      "full_name": "ATphobia22/Cortona-Live-Visual-Storytelling-Agent",
+      "private": false,
+      "language": null,
+      "updated": "2026-08-01",
+      "created": "2026-05-05",
+      "description": "C.O.R.T.A.N.A. breaks the traditional \"text-in, text-out\" paradigm by delivering an immersive, real-time multimodal experience. with a Live Agent, Creative Storyteller infused with a UI Navigator",
+      "url": "https://github.com/ATphobia22/Cortona-Live-Visual-Storytelling-Agent",
+      "category": "public",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "name": "PolySculpt",
+      "full_name": "ATphobia22/PolySculpt",
+      "private": false,
+      "language": null,
+      "updated": "2026-07-18",
+      "created": "2026-07-18",
+      "description": "A procedural geometry engine for generative, fractal, and rep-tile 3D forms. Built with React Three Fiber, real-time parameter control, and a node-based authoring layer.**  PolySculpt renders mathematically generated solids, fractals, rep-tiles, spirals, lattices and lets you sculpt them live: depth, scale, symmetry, and color, with direct export",
+      "url": "https://github.com/ATphobia22/PolySculpt",
+      "category": "public",
+      "tags": [
+        "geospatial"
+      ]
+    },
+    {
+      "name": "python-b2b-lead-scrapers",
+      "full_name": "ATphobia22/python-b2b-lead-scrapers",
+      "private": false,
+      "language": null,
+      "updated": "2026-07-15",
+      "created": "2026-07-15",
+      "description": "\ud83d\ude80 Production-grade Python web scraping suite. Features cryptographic WAF bypass (Cloudflare/Akamai TLS Fingerprinting), async concurrency, Google Sheets API sync, and styled openpyxl Excel dashboards.",
+      "url": "https://github.com/ATphobia22/python-b2b-lead-scrapers",
+      "category": "public",
+      "tags": [
+        "business"
+      ]
+    },
+    {
+      "name": "b2b-order-system",
+      "full_name": "ATphobia22/b2b-order-system",
+      "private": false,
+      "language": null,
+      "updated": "2026-07-15",
+      "created": "2026-07-15",
+      "description": "B2B Order & Management System \u2014 Turborepo monorepo (Next.js API + Web Portal, Expo mobile, Prisma, Auth.js RBAC)",
+      "url": "https://github.com/ATphobia22/b2b-order-system",
+      "category": "public",
+      "tags": [
+        "business"
+      ]
+    },
+    {
+      "name": "https-github.com-ATphobia22-godfirst-llm-ml-protocol",
+      "full_name": "ATphobia22/https-github.com-ATphobia22-godfirst-llm-ml-protocol",
+      "private": false,
+      "language": "TypeScript",
+      "updated": "2026-07-11",
+      "created": "2026-07-11",
+      "description": "God is Love at the Chip Level. Guardrails locked",
+      "url": "https://github.com/ATphobia22/https-github.com-ATphobia22-godfirst-llm-ml-protocol",
+      "category": "public",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "name": "godfirst-llm-ml-protocol",
+      "full_name": "ATphobia22/godfirst-llm-ml-protocol",
+      "private": false,
+      "language": "Python",
+      "updated": "2026-07-11",
+      "created": "2026-02-27",
+      "description": "The GodFirst LLM/ML Protocol (G1P) is a public, open, Christ\u2011anchored standard for governing AI systems. Created by Anthony J. Tucker, G1P establishes mandatory protections for children, rejects deception and dark patterns, enforces radical transparency, and provides a complete reference implementation for safe, accountable AI. Freely given to all",
+      "url": "https://github.com/ATphobia22/godfirst-llm-ml-protocol",
+      "category": "public",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "name": "satsearch",
+      "full_name": "ATphobia22/satsearch",
+      "private": false,
+      "language": null,
+      "updated": "2026-07-07",
+      "created": "2026-08-17",
+      "description": "Local, GPU-accelerated semantic search over satellite tiles \u2014 Electron + Python (SigLIP2/CUDA) sidecar",
+      "url": "https://github.com/ATphobia22/satsearch",
+      "category": "public",
+      "tags": [
+        "geospatial"
+      ]
+    },
+    {
+      "name": "ResoThreeDTilesLink",
+      "full_name": "ATphobia22/ResoThreeDTilesLink",
+      "private": false,
+      "language": null,
+      "updated": "2026-04-22",
+      "created": "2026-09-29",
+      "description": "A .NET CLI tool that fetches Google Photorealistic 3D Tiles only around a specified location and visualizes them non-persistently through Resonite Link.",
+      "url": "https://github.com/ATphobia22/ResoThreeDTilesLink",
+      "category": "public",
+      "tags": [
+        "geospatial"
+      ]
+    },
+    {
+      "name": "MiniDeniMakeup",
+      "full_name": "ATphobia22/MiniDeniMakeup",
+      "private": true,
+      "language": "TypeScript",
+      "updated": "2026-05-26",
+      "created": "2026-05-23",
+      "description": "For my Daughter",
+      "url": null,
+      "category": "private",
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "name": "AJT",
+      "full_name": "ATphobia22/AJT",
+      "private": true,
+      "language": null,
+      "updated": "2020-05-08",
+      "created": "2019-08-14",
+      "description": "",
+      "url": null,
+      "category": "private",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "name": "tucker_console",
+      "full_name": "ATphobia22/tucker_console",
+      "private": true,
+      "language": "Python",
+      "updated": "2026-03-06",
+      "created": "2026-01-24",
+      "description": "starting",
+      "url": null,
+      "category": "private",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "name": "Mini-Deni-Studio---Android-",
+      "full_name": "ATphobia22/Mini-Deni-Studio---Android-",
+      "private": true,
+      "language": "Kotlin",
+      "updated": "2026-05-24",
+      "created": "2026-05-24",
+      "description": "Android Framework",
+      "url": null,
+      "category": "private",
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "name": "Quantum-Studio-1.0",
+      "full_name": "ATphobia22/Quantum-Studio-1.0",
+      "private": true,
+      "language": "TypeScript",
+      "updated": "2026-01-24",
+      "created": "2026-01-15",
+      "description": "All in one Build your dreams machine",
+      "url": null,
+      "category": "private",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "name": "curelab-supabase-realtime.html",
+      "full_name": "ATphobia22/curelab-supabase-realtime.html",
+      "private": true,
+      "language": "Python",
+      "updated": "2026-04-26",
+      "created": "2026-04-14",
+      "description": "",
+      "url": null,
+      "category": "private",
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "name": "TuckerIncEcosystem",
+      "full_name": "ATphobia22/TuckerIncEcosystem",
+      "private": true,
+      "language": "Python",
+      "updated": "2026-09-18",
+      "created": "2026-04-14",
+      "description": "",
+      "url": null,
+      "category": "private",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "name": "vibe-coding-platform",
+      "full_name": "ATphobia22/vibe-coding-platform",
+      "private": true,
+      "language": "TypeScript",
+      "updated": "2026-04-14",
+      "created": "2026-04-14",
+      "description": "",
+      "url": null,
+      "category": "private",
+      "tags": [
+        "ai"
+      ]
+    }
+  ],
+  "goals": [
+    "3d-action-figure-avatar",
+    "aws-agent-toolkit-setup",
+    "creek-bank-jumpin-animated-music-video",
+    "creek-bank-jumpin-downloadable-copy",
+    "ford-expedition-registration-renewal",
+    "google-drive-cleanup",
+    "i-care-regional-crisis-watch",
+    "iphone-database-forensic-investigation",
+    "iphone-video-upload-compression",
+    "letsgetchecked-package-delivery",
+    "loma-case-26-05-2022a-response",
+    "mama-times-changed-song-album-addition",
+    "moon-dog-howl-momma-song-album-addition",
+    "oak-grove-slim-days-song-album-addition",
+    "posey-county-grant-system",
+    "tmrds-quantum-rubiks-cure-engine-build",
+    "tri-state-government-data-download-to-drive",
+    "tri-state-open-world-playable",
+    "tri-state-systems-manager-repo-fixes",
+    "tsm-grant-submissions",
+    "tucker-pcm-thermal-battery-build",
+    "tucker-power-derms-build"
+  ],
+  "stats": {
+    "repos": 27,
+    "public": 19,
+    "private": 8,
+    "goals": 22,
+    "drive_items": 2670,
+    "drive_gb": 26.8,
+    "local_files": 669,
+    "local_gb": 2.5,
+    "built": "2026-12-12",
+    "owner": "Anthony John Tucker",
+    "handle": "ATphobia22"
+  }
+}
