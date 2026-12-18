@@ -35,13 +35,23 @@ Even with **1,164,239 lines** verified in the primary inventoried account (**1,1
 | Primary Google Drive & GitHub (Account 1) | 2,670 Drive items (26.8 GB), 669 local uploads (2.5 GB), 27 GitHub repos | Maintain via `refresh-collection.yml` and `wrangle` | Already indexed in `MASTER-COLLECTION.md` |
 | iCloud Drive (Primary / iPhone 11) | Not indexed (no public API) | Open iPhone Files app, copy iCloud Drive folders into Google Drive, then re-run inventory | `inventories/icloud-access-report.md` updated |
 | Additional iCloud Account (Account 2) | Not yet inventoried (1 additional iCloud account listed) | Sign in on iPhone/web, export or copy project folders into staged Drive/local folder, log manifest | File count & size added to `MASTER-COLLECTION.md` |
-| Google Account #2 (Account 3) | Not yet inventoried (1 of 3 remaining Google accounts) | Export Drive file list & sizes (excluding Trash), merge into `inventories/drive-parts/` | `drive-inventory.md` delta recorded |
-| Google Account #3 (Account 4) | Not yet inventoried (2 of 3 remaining Google accounts) | Export Drive file list & sizes, index code/notebooks/songs, append to `drive-systems-timeline.md` | Timeline dates & counts updated |
+| Google Account #2 (`atphobia82@gmail.com`) | **DONE (2026-12-17):** 54 NotebookLM notebooks (2,199 sources / 72.32M tokens), 9 Drive folders, 120+ files, 7 Keep notes, 1,626 Nov 2026 commits | Maintain via `inventories/atphobia82-dossier-2026-12-17.md` | Indexed in `BIOGRAPHY-IN-CODE.md` & Portal |
+| Google Account #3 (`tuckerinc82@gmail.com`) | **DONE (2026-12-17):** 51 NotebookLM notebooks (2,097 sources / 115.05M tokens), 69 Drive folders, 29 standalone code files (~10.9k–16.3k est. LOC), 142+ Docs, 85+ PDFs | Maintain via `inventories/tuckerinc82-inventory-2026-12-17.md` | Indexed in `BIOGRAPHY-IN-CODE.md` & Portal |
 | Google Account #4 (Account 5) | Not yet inventoried (3 of 3 remaining Google accounts) | Export Drive file list & sizes, tag family/civic/engineering files, deduplicate against Account 1 | Zero duplicate entries in `wrangle` SQLite |
 | Microsoft Account #1 (Account 6) | Not yet inventoried (1 of 2 Microsoft accounts) | Export OneDrive / local sync tree manifest (names, paths, sizes, timestamps; no credentials) | Added to `inventories/` |
 | Microsoft Account #2 (Account 7) | Not yet inventoried (2 of 2 Microsoft accounts) | Export OneDrive manifest, verify 19 AI songs / documents / code bundles are accounted for | Total LOC & file count updated |
 | Google Drive Trash | 5 items counted, not listed | Review the 5 trashed items; permanently purge or restore before next inventory pass | Trash count = 0 or documented |
 | Legacy PDF Credentials | Unrotated risk flagged in live-site Gaps | Rotate any API keys, tokens, or passwords that appeared in older PDFs before public indexing | Old keys revoked; `ghp_` never committed |
+
+
+## 4. Multi-Account NotebookLM Rollup (Verified 2026-12-17)
+
+| Google Account | NotebookLM Notebooks | Indexed Sources | Total Tokens | Drive Folders | Inventory File |
+|---|---:|---:|---:|---:|---|
+| `atphobia22@gmail.com` | 59 | 2,414 | 91,085,970 | Primary Archive (2,670 items) | `inventories/notebooklm-notebooks.md` |
+| `atphobia82@gmail.com` | 54 | 2,199 | 72,322,924 | 9 folders (120+ cataloged files) | `inventories/atphobia82-dossier-2026-12-17.md` |
+| `tuckerinc82@gmail.com` | 51 | 2,097 | 115,047,785 | 69 folders (29 code files, 142+ Docs) | `inventories/tuckerinc82-inventory-2026-12-17.md` |
+| **Combined (3 Accounts)** | **164** | **6,710** | **278,456,679** | **3 Google Accounts Audited** | — |
 
 ---
 

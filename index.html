@@ -1,0 +1,1792 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>John-John — Anthony John Tucker | Complete End-to-End Engineering &amp; GitHub Pages Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            paper: '#faf9f5',
+            card: '#ffffff',
+            ink: '#17181a',
+            muted: '#4a4e54',
+            line: '#e4e2dc',
+            teal: '#1f4e5f',
+            gold: '#f2b705',
+            pine: '#2b6e52',
+            amber: '#b45309'
+          },
+          fontFamily: {
+            serif: ['"Source Serif 4"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'Inter', 'system-ui', 'sans-serif'],
+            mono: ['"Geist Mono"', 'ui-monospace', 'monospace']
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    body { background-color: #faf9f5; color: #17181a; font-family: 'Plus Jakarta Sans', system-ui, sans-serif; }
+    .tab-btn[aria-selected="true"] {
+      background-color: #1f4e5f;
+      color: #ffffff;
+      border-color: #1f4e5f;
+    }
+    .county-path {
+      transition: fill 0.18s ease, stroke-width 0.18s ease;
+      cursor: pointer;
+    }
+    .county-path:hover { filter: brightness(0.92); }
+    .toast-enter { animation: fadeUp 0.2s ease-out; }
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body class="min-h-screen antialiased selection:bg-teal/15 selection:text-teal">
+
+  <!-- Top Navigation -->
+  <header class="sticky top-0 z-30 border-b border-line bg-paper/95 backdrop-blur">
+    <div class="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-3 px-4 py-3 sm:px-6">
+      <div class="flex items-center gap-3">
+        <div class="flex h-10 w-10 items-center justify-center rounded-xl bg-teal text-white shadow-sm">
+          <i data-lucide="compass" class="h-5 w-5"></i>
+        </div>
+        <div>
+          <div class="flex items-center gap-2">
+            <span class="font-serif text-lg font-bold tracking-tight text-ink">John-John</span>
+            <span class="rounded-full border border-pine/30 bg-pine/10 px-2 py-0.5 font-mono text-[11px] font-medium text-pine">FAMILY-SAFE PORTAL</span>
+          </div>
+          <p class="text-xs text-muted">Anthony John Tucker (ATphobia22) &middot; Mount Vernon, Posey County, IN</p>
+        </div>
+      </div>
+
+      <nav class="flex flex-wrap items-center gap-1.5" role="tablist" aria-label="Portal Sections">
+        <button type="button" role="tab" aria-selected="true" data-tab="overview" class="tab-btn rounded-lg border border-line bg-card px-2.5 py-1.5 text-xs font-semibold text-ink transition hover:border-teal/40 sm:px-3 sm:text-sm">Overview &amp; Map</button>
+        <button type="button" role="tab" aria-selected="false" data-tab="biography" class="tab-btn rounded-lg border border-line bg-card px-2.5 py-1.5 text-xs font-semibold text-ink transition hover:border-teal/40 sm:px-3 sm:text-sm">Biography in Code</button>
+        <button type="button" role="tab" aria-selected="false" data-tab="pages" class="tab-btn rounded-lg border border-line bg-card px-2.5 py-1.5 text-xs font-semibold text-ink transition hover:border-teal/40 sm:px-3 sm:text-sm">GitHub Pages Hub (7+)</button>
+        <button type="button" role="tab" aria-selected="false" data-tab="timeline" class="tab-btn rounded-lg border border-line bg-card px-2.5 py-1.5 text-xs font-semibold text-ink transition hover:border-teal/40 sm:px-3 sm:text-sm">Drive Systems (2019&ndash;2026)</button>
+        <button type="button" role="tab" aria-selected="false" data-tab="repos" class="tab-btn rounded-lg border border-line bg-card px-2.5 py-1.5 text-xs font-semibold text-ink transition hover:border-teal/40 sm:px-3 sm:text-sm">27 Original Repos</button>
+        <button type="button" role="tab" aria-selected="false" data-tab="civic" class="tab-btn rounded-lg border border-line bg-card px-2.5 py-1.5 text-xs font-semibold text-ink transition hover:border-teal/40 sm:px-3 sm:text-sm">Research, Civic &amp; Apps</button>
+        <button type="button" role="tab" aria-selected="false" data-tab="ecovalley" class="tab-btn rounded-lg border border-line bg-card px-2.5 py-1.5 text-xs font-semibold text-ink transition hover:border-teal/40 sm:px-3 sm:text-sm">Eco-Valley &amp; Family Hub</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="mx-auto max-w-7xl px-4 py-6 sm:px-6 sm:py-8">
+
+    <!-- TAB 1: OVERVIEW & MAP -->
+    <section id="tab-overview" class="tab-panel space-y-6">
+      <div class="rounded-2xl border border-line bg-card p-6 shadow-sm sm:p-8">
+        <div class="flex flex-col gap-6 lg:flex-row lg:items-center lg:justify-between">
+          <div class="max-w-3xl space-y-3">
+            <div class="inline-flex items-center gap-2 rounded-full border border-teal/20 bg-teal/5 px-3 py-1 text-xs font-semibold text-teal">
+              <i data-lucide="book-open" class="h-3.5 w-3.5"></i>
+              <span>Complete End-to-End Biography in Code &middot; 2019&ndash;2026</span>
+            </div>
+            <h1 class="font-serif text-2xl font-bold tracking-tight text-ink sm:text-4xl">
+              Public-Interest Engineering, Hydrology &amp; Creative Systems from the Ohio&ndash;Wabash Confluence
+            </h1>
+            <p class="text-sm leading-relaxed text-muted sm:text-base">
+              The unified family-safe portal connecting all <strong class="text-ink">7 live GitHub Pages</strong>, <strong class="text-ink">27 original repositories</strong>, <strong class="text-ink">1,310+ Google Drive systems &amp; code files</strong> (chronologically indexed from 2019 to 2026), and <strong class="text-ink">59 NotebookLM research corpora</strong>.
+            </p>
+            <blockquote class="border-l-4 border-gold pl-4 font-serif text-sm italic text-ink/90 sm:text-base">
+              &ldquo;Built for the people who keep the lights on, the water clean, and the roads passable along the Ohio and Wabash rivers.&rdquo;
+            </blockquote>
+          </div>
+
+          <div class="grid shrink-0 grid-cols-2 gap-3 sm:w-80">
+            <div class="rounded-xl border border-line bg-paper p-3.5">
+              <div class="font-mono text-xs text-muted">Original LOC</div>
+              <div class="mt-1 font-serif text-2xl font-bold text-teal">1,164,239</div>
+              <div class="text-[11px] text-muted">7,648 files / 27 repos</div>
+            </div>
+            <div class="rounded-xl border border-line bg-paper p-3.5">
+              <div class="font-mono text-xs text-muted">Live Web Sites</div>
+              <div class="mt-1 font-serif text-2xl font-bold text-pine">7 + 2</div>
+              <div class="text-[11px] text-muted">7 GH Pages + 2 cloud apps</div>
+            </div>
+            <div class="rounded-xl border border-line bg-paper p-3.5">
+              <div class="font-mono text-xs text-muted">Drive Systems</div>
+              <div class="mt-1 font-serif text-2xl font-bold text-ink">1,310+</div>
+              <div class="text-[11px] text-muted">2019-11-16 &rarr; 2026-12-12</div>
+            </div>
+            <div class="rounded-xl border border-line bg-paper p-3.5">
+              <div class="font-mono text-xs text-muted">NotebookLM</div>
+              <div class="mt-1 font-serif text-2xl font-bold text-ink">91.09M</div>
+              <div class="text-[11px] text-muted">59 corpora / 2,414 sources</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 6 Engineering Pillars -->
+      <div class="space-y-3">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <h2 class="font-serif text-xl font-bold text-ink">Six Engineering Pillars</h2>
+          <span class="text-xs text-muted">Click any pillar to filter the 27-repository explorer</span>
+        </div>
+        <div id="pillars-grid" class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3"></div>
+      </div>
+
+      <!-- Charts Row -->
+      <div class="grid gap-6 lg:grid-cols-2">
+        <div class="rounded-2xl border border-line bg-card p-5 shadow-sm">
+          <div class="mb-3 flex items-center justify-between">
+            <div>
+              <h3 class="font-serif text-lg font-bold text-ink">Lines of Code by Engineering Pillar</h3>
+              <p class="text-xs text-muted">Verified across all 27 original repositories (1,164,239 total lines)</p>
+            </div>
+            <span class="rounded-md bg-paper px-2 py-1 font-mono text-xs text-teal">LOC</span>
+          </div>
+          <div class="relative h-72">
+            <canvas id="pillarChart"></canvas>
+          </div>
+        </div>
+
+        <div class="rounded-2xl border border-line bg-card p-5 shadow-sm">
+          <div class="mb-3 flex items-center justify-between">
+            <div>
+              <h3 class="font-serif text-lg font-bold text-ink">Top 8 NotebookLM Research Corpora</h3>
+              <p class="text-xs text-muted">Measured in indexed tokens (millions) across 59 total notebooks</p>
+            </div>
+            <span class="rounded-md bg-paper px-2 py-1 font-mono text-xs text-pine">Tokens (M)</span>
+          </div>
+          <div class="relative h-72">
+            <canvas id="notebookChart"></canvas>
+          </div>
+        </div>
+      </div>
+
+      <!-- Interactive 9-County Map -->
+      <div class="rounded-2xl border border-line bg-card p-5 shadow-sm sm:p-6">
+        <div class="mb-4 flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <h2 class="font-serif text-xl font-bold text-ink">Tri-State 9-County Civic Footprint (Ohio&ndash;Wabash Confluence)</h2>
+            <p class="text-xs text-muted sm:text-sm">Click any highlighted county in Indiana, Illinois, or Kentucky to inspect its FIPS code, communities, and active infrastructure work.</p>
+          </div>
+          <div class="flex flex-wrap items-center gap-3 text-xs">
+            <span class="inline-flex items-center gap-1.5"><span class="h-3 w-3 rounded-sm bg-teal"></span> Indiana (4)</span>
+            <span class="inline-flex items-center gap-1.5"><span class="h-3 w-3 rounded-sm bg-pine"></span> Illinois (3)</span>
+            <span class="inline-flex items-center gap-1.5"><span class="h-3 w-3 rounded-sm bg-gold"></span> Kentucky (2)</span>
+          </div>
+        </div>
+
+        <div class="grid gap-6 lg:grid-cols-12">
+          <div class="relative overflow-hidden rounded-xl border border-line bg-paper lg:col-span-7">
+            <div id="map-container" class="h-80 w-full sm:h-96"></div>
+            <div id="map-status" class="border-t border-line bg-card px-3 py-1.5 font-mono text-[11px] text-muted">Loading US county TopoJSON (us-atlas@3)...</div>
+          </div>
+
+          <div id="county-detail" class="flex flex-col justify-between rounded-xl border border-line bg-paper p-5 lg:col-span-5"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 2: GITHUB PAGES HUB -->
+    <section id="tab-pages" class="tab-panel hidden space-y-6">
+      <div class="rounded-2xl border border-line bg-card p-5 shadow-sm sm:p-6">
+        <div class="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+          <div>
+            <h2 class="font-serif text-2xl font-bold text-ink">Connected GitHub Pages &amp; Live Web Ecosystem</h2>
+            <p class="text-xs text-muted sm:text-sm">All 7 active <span class="font-mono text-ink">atphobia22.github.io</span> sites, 2 external cloud deployments, and 7 Pages-ready repositories with root <span class="font-mono text-ink">index.html</span>.</p>
+          </div>
+          <span class="rounded-full border border-pine/30 bg-pine/10 px-3 py-1 font-mono text-xs font-semibold text-pine">9 LIVE DEPLOYMENTS</span>
+        </div>
+
+        <div id="live-sites-grid" class="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3"></div>
+      </div>
+
+      <!-- Interactive Live Site Previewer -->
+      <div class="rounded-2xl border border-line bg-card p-5 shadow-sm sm:p-6">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <h3 class="font-serif text-lg font-bold text-ink">Interactive Live Site Previewer</h3>
+            <p id="preview-caption" class="text-xs text-muted">Select any live GitHub Page above to inspect or launch it in a new tab.</p>
+          </div>
+          <div class="flex items-center gap-2">
+            <a id="preview-open-link" href="https://atphobia22.github.io/Tri-State-Systems-Manager/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-lg bg-teal px-3 py-1.5 text-xs font-semibold text-white transition hover:bg-teal/90">
+              <span>Open in New Tab</span>
+              <i data-lucide="external-link" class="h-3.5 w-3.5"></i>
+            </a>
+          </div>
+        </div>
+        <div class="mt-4 overflow-hidden rounded-xl border border-line bg-paper">
+          <iframe id="site-preview-frame" title="Connected GitHub Page Preview" src="https://atphobia22.github.io/Tri-State-Systems-Manager/" class="h-96 w-full bg-white" loading="lazy" referrerpolicy="no-referrer"></iframe>
+        </div>
+      </div>
+
+      <!-- 7 Pages-Ready Repos -->
+      <div class="rounded-2xl border border-line bg-card p-5 shadow-sm sm:p-6">
+        <h3 class="font-serif text-lg font-bold text-ink">7 Additional Repositories Ready for GitHub Pages</h3>
+        <p class="mt-1 text-xs text-muted">These repositories already include a root <span class="font-mono text-ink">index.html</span>. Enable <strong>Settings &rarr; Pages &rarr; Deploy from branch (main / root)</strong> on GitHub to publish them instantly.</p>
+        <div id="pages-ready-grid" class="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3"></div>
+      </div>
+    </section>
+
+    <!-- TAB 3: CHRONOLOGICAL DRIVE SYSTEMS & WORKING PROGRAMS -->
+    <section id="tab-timeline" class="tab-panel hidden space-y-5">
+      <div class="rounded-2xl border border-line bg-card p-5 shadow-sm sm:p-6">
+        <div class="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
+          <div>
+            <h2 class="font-serif text-2xl font-bold text-ink">Google Drive Systems, Code &amp; Working Programs (Earliest &rarr; Newest)</h2>
+            <p class="text-xs text-muted sm:text-sm">Curated chronological index starting from your oldest 2019 builds through 2026-12-12 (<strong class="text-ink">1,310+</strong> total family-safe Drive systems/code files indexed in <span class="font-mono text-ink">inventories/drive-systems-timeline.md</span>).</p>
+          </div>
+          <button id="export-drive-csv-btn" type="button" class="inline-flex items-center gap-2 self-start rounded-lg border border-pine bg-pine px-3.5 py-2 text-xs font-semibold text-white transition hover:bg-pine/90">
+            <i data-lucide="download" class="h-4 w-4"></i>
+            <span>Export Timeline CSV</span>
+          </button>
+        </div>
+
+        <!-- Filters -->
+        <div class="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+          <div>
+            <label for="drive-search" class="mb-1 block text-xs font-semibold text-muted">Search System or File</label>
+            <input id="drive-search" type="text" placeholder="e.g. Android, PCM, NPR, PTDT, Quantum..." class="w-full rounded-lg border border-line bg-paper px-3 py-2 text-sm text-ink focus:border-teal focus:outline-none" />
+          </div>
+          <div>
+            <label for="era-filter" class="mb-1 block text-xs font-semibold text-muted">Chronological Era</label>
+            <select id="era-filter" class="w-full rounded-lg border border-line bg-paper px-3 py-2 text-sm text-ink focus:border-teal focus:outline-none">
+              <option value="ALL">All Eras (2019 &rarr; 2026)</option>
+              <option value="2019-2020">2019&ndash;2020 Origins (Oldest)</option>
+              <option value="2025-12">Dec 2025 Tucker Inc. Foundation</option>
+              <option value="2026-Q1">Jan&ndash;Mar 2026 Quantum &amp; NPR</option>
+              <option value="2026-Q2">Apr&ndash;Jun 2026 Sovereign &amp; Point Code</option>
+              <option value="2026-Q3">Jul&ndash;Sep 2026 Tri-State Twin &amp; TMRDS</option>
+              <option value="2026-Q4">Oct&ndash;Dec 2026 Production &amp; 4D</option>
+            </select>
+          </div>
+          <div>
+            <label for="drive-cat-filter" class="mb-1 block text-xs font-semibold text-muted">System Type</label>
+            <select id="drive-cat-filter" class="w-full rounded-lg border border-line bg-paper px-3 py-2 text-sm text-ink focus:border-teal focus:outline-none">
+              <option value="ALL">All Categories</option>
+              <option value="Python / Notebook">Python / Notebook</option>
+              <option value="Web / JS / HTML App">Web / JS / HTML App</option>
+              <option value="SQL / PostGIS Schema">SQL / PostGIS Schema</option>
+              <option value="Shell / Automation">Shell / Automation</option>
+              <option value="Architecture / Spec">Architecture / Spec</option>
+              <option value="System Archive">System Archive</option>
+              <option value="GitHub Milestone">GitHub Milestone</option>
+            </select>
+          </div>
+          <div>
+            <label for="drive-sort" class="mb-1 block text-xs font-semibold text-muted">Order</label>
+            <select id="drive-sort" class="w-full rounded-lg border border-line bg-paper px-3 py-2 text-sm text-ink focus:border-teal focus:outline-none">
+              <option value="asc">Oldest &rarr; Newest (Earliest First)</option>
+              <option value="desc">Newest &rarr; Oldest</option>
+            </select>
+          </div>
+        </div>
+
+        <div id="drive-summary-bar" class="mt-4 flex flex-wrap items-center justify-between gap-2 rounded-lg border border-line bg-paper px-3.5 py-2 font-mono text-xs text-muted"></div>
+      </div>
+
+      <div id="timeline-list" class="space-y-3"></div>
+    </section>
+
+    <!-- TAB 4: 27 ORIGINAL REPOS -->
+    <section id="tab-repos" class="tab-panel hidden space-y-5">
+      <div class="rounded-2xl border border-line bg-card p-5 shadow-sm">
+        <div class="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
+          <div>
+            <h2 class="font-serif text-2xl font-bold text-ink">All 27 Original Repositories</h2>
+            <p class="text-xs text-muted sm:text-sm">19 public original repos (1,125,268 lines / 7,374 files) + 8 private original repos (38,971 lines / 274 files). Click any row to inspect.</p>
+          </div>
+          <button id="export-csv-btn" type="button" class="inline-flex items-center gap-2 self-start rounded-lg border border-teal bg-teal px-3.5 py-2 text-xs font-semibold text-white transition hover:bg-teal/90">
+            <i data-lucide="download" class="h-4 w-4"></i>
+            <span>Export Filtered CSV</span>
+          </button>
+        </div>
+
+        <div class="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+          <div>
+            <label for="repo-search" class="mb-1 block text-xs font-semibold text-muted">Search Name or Description</label>
+            <input id="repo-search" type="text" placeholder="e.g. Tri-State, MiniDeni, Quantum..." class="w-full rounded-lg border border-line bg-paper px-3 py-2 text-sm text-ink focus:border-teal focus:outline-none" />
+          </div>
+          <div>
+            <label for="pillar-filter" class="mb-1 block text-xs font-semibold text-muted">Engineering Pillar</label>
+            <select id="pillar-filter" class="w-full rounded-lg border border-line bg-paper px-3 py-2 text-sm text-ink focus:border-teal focus:outline-none">
+              <option value="ALL">All Pillars (27)</option>
+            </select>
+          </div>
+          <div>
+            <label for="vis-filter" class="mb-1 block text-xs font-semibold text-muted">Visibility</label>
+            <select id="vis-filter" class="w-full rounded-lg border border-line bg-paper px-3 py-2 text-sm text-ink focus:border-teal focus:outline-none">
+              <option value="ALL">All (19 Public + 8 Private)</option>
+              <option value="Public">Public Only (19)</option>
+              <option value="Private">Private Only (8)</option>
+            </select>
+          </div>
+          <div>
+            <label for="sort-select" class="mb-1 block text-xs font-semibold text-muted">Sort By</label>
+            <select id="sort-select" class="w-full rounded-lg border border-line bg-paper px-3 py-2 text-sm text-ink focus:border-teal focus:outline-none">
+              <option value="loc_desc">Lines of Code (High &rarr; Low)</option>
+              <option value="files_desc">File Count (High &rarr; Low)</option>
+              <option value="pushed_desc">Last Pushed (Newest)</option>
+              <option value="name_asc">Name (A &rarr; Z)</option>
+            </select>
+          </div>
+        </div>
+
+        <div id="repo-summary-bar" class="mt-4 flex flex-wrap items-center justify-between gap-2 rounded-lg border border-line bg-paper px-3.5 py-2 font-mono text-xs text-muted"></div>
+      </div>
+
+      <div class="grid gap-6 lg:grid-cols-12">
+        <div class="overflow-hidden rounded-2xl border border-line bg-card shadow-sm lg:col-span-8">
+          <div class="overflow-x-auto">
+            <table class="w-full text-left text-sm">
+              <thead class="border-b border-line bg-paper text-xs font-semibold uppercase tracking-wider text-muted">
+                <tr>
+                  <th class="px-4 py-3">Repository</th>
+                  <th class="px-4 py-3">Pillar</th>
+                  <th class="px-4 py-3 text-right">Lines</th>
+                  <th class="px-4 py-3 text-right">Files</th>
+                  <th class="px-4 py-3">Language</th>
+                  <th class="px-4 py-3">Pushed</th>
+                </tr>
+              </thead>
+              <tbody id="repo-table-body" class="divide-y divide-line"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <aside id="repo-inspector" class="rounded-2xl border border-line bg-card p-5 shadow-sm lg:col-span-4 lg:sticky lg:top-20 lg:self-start"></aside>
+      </div>
+
+      <!-- Integrated Repo Files & Unzipped Archives Explorer -->
+      <div class="rounded-2xl border border-line bg-card p-5 shadow-sm sm:p-6">
+        <div class="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+          <div>
+            <span class="inline-flex items-center gap-1.5 rounded-full bg-teal/10 px-2.5 py-0.5 font-mono text-[11px] font-semibold text-teal">REARRANGED &amp; UNZIPPED &middot; <span id="manifest-count-badge">111</span> FILES</span>
+            <h3 class="mt-1.5 font-serif text-xl font-bold text-ink">John-John Repository &amp; Unzipped Archives Explorer</h3>
+            <p class="mt-0.5 text-xs text-muted">Every file in <span class="font-mono text-ink">John-John</span>, including all 26 unzipped files from <span class="font-mono">TuckerConsole16</span> and <span class="font-mono">Tri-State Engineering Source</span>, indexed for GitHub Pages.</p>
+          </div>
+          <input id="manifest-search" type="text" placeholder="Search repo path or extension..." class="w-full rounded-lg border border-line bg-paper px-3 py-2 text-sm text-ink focus:border-teal focus:outline-none sm:w-64" />
+        </div>
+        <div id="manifest-folder-pills" class="mt-4 flex flex-wrap gap-1.5"></div>
+        <div class="mt-4 max-h-96 overflow-y-auto rounded-xl border border-line">
+          <table class="w-full text-left text-xs">
+            <thead class="sticky top-0 border-b border-line bg-paper font-semibold uppercase tracking-wider text-muted">
+              <tr>
+                <th class="px-3 py-2">Path</th>
+                <th class="px-3 py-2">Folder</th>
+                <th class="px-3 py-2 text-right">Lines</th>
+                <th class="px-3 py-2 text-right">Bytes</th>
+              </tr>
+            </thead>
+            <tbody id="manifest-table-body" class="divide-y divide-line"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 5: RESEARCH, CIVIC & GITHUB APPS -->
+    <section id="tab-civic" class="tab-panel hidden space-y-6">
+      <!-- NotebookLM & Sources -->
+      <div class="rounded-2xl border border-line bg-card p-5 shadow-sm sm:p-6">
+        <div class="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+          <div>
+            <h2 class="font-serif text-2xl font-bold text-ink">NotebookLM Research Corpora &amp; Primary Sources</h2>
+            <p class="text-xs text-muted sm:text-sm">Across 3 audited Google accounts (2026-12-17): <strong>164 NotebookLM notebooks</strong>, <strong>6,710 indexed sources</strong>, and <strong>278,456,679 tokens</strong>.</p>
+          </div>
+          <input id="source-search" type="text" placeholder="Filter corpora or URLs..." class="w-full rounded-lg border border-line bg-paper px-3 py-2 text-sm text-ink focus:border-teal focus:outline-none sm:w-64" />
+        </div>
+
+        <h3 class="mt-6 mb-3 font-serif text-lg font-bold text-ink">Top 8 NotebookLM Knowledge Bases</h3>
+        <div class="overflow-x-auto rounded-xl border border-line">
+          <table class="w-full text-left text-sm">
+            <thead class="border-b border-line bg-paper text-xs font-semibold uppercase tracking-wider text-muted">
+              <tr>
+                <th class="px-4 py-2.5">Notebook Title</th>
+                <th class="px-4 py-2.5">Focus Domain</th>
+                <th class="px-4 py-2.5 text-right">Sources</th>
+                <th class="px-4 py-2.5 text-right">Indexed Tokens</th>
+              </tr>
+            </thead>
+            <tbody id="notebooks-body" class="divide-y divide-line"></tbody>
+          </table>
+        </div>
+
+        <div class="mt-7 flex flex-wrap items-center justify-between gap-3">
+          <h3 class="font-serif text-lg font-bold text-ink">Verified Technical &amp; Scientific Sources</h3>
+          <div id="source-cat-pills" class="flex flex-wrap gap-1.5"></div>
+        </div>
+        <div id="sources-grid" class="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3"></div>
+      </div>
+
+      <!-- Civic Correspondence -->
+      <div class="rounded-2xl border border-line bg-card p-5 shadow-sm sm:p-6">
+        <h2 class="font-serif text-2xl font-bold text-ink">Civic, Federal &amp; Institutional Correspondence</h2>
+        <p class="mt-1 text-xs text-muted sm:text-sm">Public-interest outreach documented from verified project correspondence in <span class="font-mono text-ink">atphobia22@gmail.com</span>.</p>
+        <div id="civic-grid" class="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3"></div>
+      </div>
+
+      <!-- GitHub Pages & GitHub Apps Config -->
+      <div class="rounded-2xl border border-line bg-card p-5 shadow-sm sm:p-6">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <h2 class="font-serif text-2xl font-bold text-ink">End-to-End GitHub Pages &amp; GitHub Apps Deployment</h2>
+            <p class="mt-1 text-xs text-muted sm:text-sm">Workflows <span class="font-mono text-ink">.github/workflows/pages.yml</span> &amp; <span class="font-mono text-ink">refresh-collection.yml</span> are pre-configured on <span class="font-mono text-ink">main</span>.</p>
+          </div>
+          <span class="rounded-full border border-pine/30 bg-pine/10 px-3 py-1 font-mono text-xs font-semibold text-pine">LEAST-PRIVILEGE READY</span>
+        </div>
+
+        <div class="mt-4 rounded-xl border border-amber-300 bg-amber-50/70 p-4">
+          <div class="flex flex-col gap-2 sm:flex-row sm:items-start sm:justify-between">
+            <div>
+              <h3 class="font-serif text-base font-bold text-ink">Why <span class="font-mono text-amber-800">atphobia22.github.io</span> Showed 404 &amp; How to Fix It</h3>
+              <p class="mt-1 text-xs leading-relaxed text-ink">
+                GitHub serves a user root domain (<span class="font-mono">https://atphobia22.github.io/</span>) only from a public repo named exact-case <span class="font-mono font-semibold">ATphobia22.github.io</span>.
+                The <span class="font-mono font-semibold">John-John</span> portal is a project site served at <span class="font-mono font-semibold text-teal">https://atphobia22.github.io/John-John/</span>.
+                To make both URLs work for your family: (1) enable <strong>Settings &rarr; Pages &rarr; Source: GitHub Actions</strong> on <span class="font-mono">John-John</span>, and (2) optionally create a public <span class="font-mono">ATphobia22.github.io</span> repo containing the included <span class="font-mono">ATphobia22.github.io-redirect/index.html</span> file.
+              </p>
+            </div>
+            <span class="shrink-0 rounded-full border border-amber-300 bg-white px-2.5 py-1 font-mono text-[11px] font-semibold text-amber-800">404 FIX INCLUDED</span>
+          </div>
+        </div>
+
+        <div class="mt-5 grid gap-5 lg:grid-cols-2">
+          <div class="rounded-xl border border-line bg-paper p-4 space-y-3">
+            <div class="flex items-center gap-2">
+              <span class="flex h-6 w-6 items-center justify-center rounded-full bg-teal text-xs font-bold text-white">1</span>
+              <h3 class="font-serif text-base font-bold text-ink">Deploy via GitHub Actions</h3>
+            </div>
+            <ul class="space-y-1.5 text-xs text-ink">
+              <li class="flex items-start gap-2"><i data-lucide="check-circle-2" class="mt-0.5 h-4 w-4 shrink-0 text-pine"></i><span>In GitHub: <strong>Settings &rarr; Pages &rarr; Source: GitHub Actions</strong>.</span></li>
+              <li class="flex items-start gap-2"><i data-lucide="check-circle-2" class="mt-0.5 h-4 w-4 shrink-0 text-pine"></i><span>Pushing <span class="font-mono">docs/index.html</span> and <span class="font-mono">docs/data/*.json</span> automatically deploys <span class="font-mono text-teal">https://atphobia22.github.io/John-John/</span>.</span></li>
+            </ul>
+          </div>
+
+          <div class="rounded-xl border border-line bg-paper p-4 space-y-3">
+            <div class="flex items-center gap-2">
+              <span class="flex h-6 w-6 items-center justify-center rounded-full bg-teal text-xs font-bold text-white">2</span>
+              <h3 class="font-serif text-base font-bold text-ink">&ldquo;John-John Inventory Bot&rdquo; App Scope</h3>
+            </div>
+            <p class="text-xs leading-relaxed text-muted">
+              Scope strictly to <span class="font-mono text-ink">ATphobia22/John-John</span> with <span class="font-mono text-ink">Metadata: Read</span> &amp; <span class="font-mono text-ink">Contents: Write</span>. Never grant access to private repos or commit <span class="font-mono">ghp_</span> tokens.
+            </p>
+          </div>
+        </div>
+
+        <div class="mt-5 rounded-xl border border-line bg-paper p-4">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <h3 class="font-serif text-base font-bold text-ink">Deploy Updated Archive to <span class="font-mono">main</span></h3>
+              <p class="text-xs text-muted">Unzip into your local <span class="font-mono">John-John</span> repo, push to <span class="font-mono">main</span>, then revoke any temporary PAT.</p>
+            </div>
+            <button id="copy-git-btn" type="button" class="inline-flex items-center gap-1.5 rounded-lg border border-line bg-card px-3 py-1.5 text-xs font-semibold text-ink transition hover:border-teal">
+              <i data-lucide="copy" class="h-3.5 w-3.5"></i>
+              <span>Copy Commands</span>
+            </button>
+          </div>
+          <pre id="git-cmd-block" class="mt-3 overflow-x-auto rounded-lg bg-ink p-3.5 font-mono text-xs leading-relaxed text-paper">unzip -o John-John-Update-2026-12-12.zip -d /path/to/John-John
+cd /path/to/John-John
+git add docs/index.html docs/data/ BIOGRAPHY-IN-CODE.md MASTER-COLLECTION.md inventories/
+git commit -m "Innovate John-John portal with 7 GH Pages hub and 2019-2026 Drive systems"
+git push origin main</pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 6: ECO-VALLEY & DENI LYNNS FAMILY HUB -->
+    <section id="tab-ecovalley" class="tab-panel hidden space-y-6">
+      <div class="rounded-2xl border border-line bg-card p-5 shadow-sm sm:p-6">
+        <div class="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+          <div>
+            <span class="inline-flex items-center gap-1.5 rounded-full bg-pine/10 px-2.5 py-0.5 font-mono text-[11px] font-semibold text-pine">ALL TUCKER INC82 &middot; SOVEREIGN OS V21.0</span>
+            <h2 class="mt-2 font-serif text-2xl font-bold text-ink">Mount Vernon 47620 Eco-Valley &amp; Industrial Anchors</h2>
+            <p class="mt-1 text-xs text-muted sm:text-sm">Circular-economy industrial modernization where waste streams from one anchor become fuel or feedstock for another, backed by federal and state grant stacks.</p>
+          </div>
+          <div class="flex flex-wrap gap-1.5" id="eco-grant-pills"></div>
+        </div>
+        <div id="eco-anchors-grid" class="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3"></div>
+      </div>
+
+      <div class="rounded-2xl border border-line bg-card p-5 shadow-sm sm:p-6">
+        <div class="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
+          <div>
+            <h2 class="font-serif text-2xl font-bold text-ink">God&rsquo;s Love Protocol (&ldquo;Architecture of Agape&rdquo;)</h2>
+            <p class="mt-1 text-xs text-muted sm:text-sm">Ethical mandate ensuring technology and industrial wealth serve families and Posey County through the Posey County Stewardship Fund (PCSF).</p>
+          </div>
+          <span class="rounded-full border border-teal/30 bg-teal/10 px-3 py-1 font-mono text-xs font-semibold text-teal">4 CORE PILLARS</span>
+        </div>
+        <div id="agape-pillars-grid" class="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-4"></div>
+        <div id="agape-detail" class="mt-4 rounded-xl border border-line bg-paper p-4 text-sm text-ink"></div>
+      </div>
+
+      <div class="rounded-2xl border border-line bg-card p-5 shadow-sm sm:p-6">
+        <div class="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+          <div>
+            <h2 class="font-serif text-2xl font-bold text-ink">The Deni Lynns Hub &amp; Family Anchors</h2>
+            <p class="mt-1 text-xs text-muted sm:text-sm">Self-sustaining community, childcare, automotive heritage, and youth discipleship programs named for and built around family.</p>
+          </div>
+        </div>
+        <div id="family-hub-tabs" class="mt-4 flex flex-wrap gap-2"></div>
+        <div id="family-hub-detail" class="mt-4 rounded-xl border border-line bg-paper p-5"></div>
+      </div>
+
+      <div class="rounded-2xl border border-line bg-card p-5 shadow-sm sm:p-6">
+        <h2 class="font-serif text-2xl font-bold text-ink">Drive Software, 3D Flood Modeling &amp; Google Labs Catalog</h2>
+        <p class="mt-1 text-xs text-muted sm:text-sm">Additional working prototypes, geospatial solvers, and experimental AI integrations documented in the <span class="font-mono text-ink">All Tucker Inc82</span> archive.</p>
+        <div id="drive-prototypes-grid" class="mt-4 grid gap-4 sm:grid-cols-2"></div>
+      </div>
+    </section>
+
+    <!-- TAB 7: BIOGRAPHY IN CODE (2019-2026) -->
+    <section id="tab-biography" class="tab-panel hidden space-y-6">
+      <div class="rounded-2xl border border-line bg-card p-6 shadow-sm sm:p-8">
+        <span class="inline-flex items-center gap-1.5 rounded-full bg-teal/10 px-3 py-1 font-mono text-[11px] font-semibold text-teal">GOD FIRST &middot; UNCONDITIONAL LOVE &middot; HONEST ACCOUNTING</span>
+        <h2 class="mt-3 font-serif text-3xl font-bold leading-tight text-ink sm:text-4xl">Building 1.16 Million Lines Against the Odds (2019&ndash;2026)</h2>
+        <p class="mt-3 text-sm leading-relaxed text-muted sm:text-base">
+          Between 2019 and December 2026, Anthony John Tucker built <strong class="text-ink">1,164,239 lines of original code</strong> across <strong class="text-ink">7,648 files</strong> and <strong class="text-ink">27 repositories</strong>&mdash;while serving <strong class="text-ink">2.5 years locked up</strong>, working exclusively on an <strong class="text-ink">iPhone 11</strong> with <strong class="text-ink">free software, no Wi-Fi, and no outside technical help</strong>. Across that same span, he endured two flooded properties, two family deaths, lingering metal and glass shrapnel from a wreck roughly 17 years earlier, and daily mental health battles.
+        </p>
+        <blockquote class="mt-4 border-l-2 border-amber bg-paper/70 px-4 py-2.5 font-serif text-sm italic text-ink">
+          &ldquo;Built for the people who keep the lights on, the water clean, and the roads passable along the Ohio and Wabash rivers.&rdquo;
+        </blockquote>
+
+        <div class="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+          <div class="rounded-xl border border-line bg-paper p-3.5">
+            <div class="font-mono text-[11px] uppercase tracking-wider text-muted">Build Device</div>
+            <div class="mt-1 font-serif text-lg font-bold text-ink">iPhone 11 Only</div>
+            <div class="text-xs text-muted">Free tools, no Wi-Fi, solo execution</div>
+          </div>
+          <div class="rounded-xl border border-line bg-paper p-3.5">
+            <div class="font-mono text-[11px] uppercase tracking-wider text-muted">Self-Education</div>
+            <div class="mt-1 font-serif text-lg font-bold text-ink">2,404+ Sources</div>
+            <div class="text-xs text-muted">~4,000 sites &amp; 91.09M tokens</div>
+          </div>
+          <div class="rounded-xl border border-line bg-paper p-3.5">
+            <div class="font-mono text-[11px] uppercase tracking-wider text-muted">Service Footprint</div>
+            <div class="mt-1 font-serif text-lg font-bold text-ink">3 States / 9 Counties</div>
+            <div class="text-xs text-muted">Ohio&ndash;Wabash Confluence (IN, IL, KY)</div>
+          </div>
+          <div class="rounded-xl border border-line bg-paper p-3.5">
+            <div class="font-mono text-[11px] uppercase tracking-wider text-muted">Multi-Account Projection</div>
+            <div class="mt-1 font-serif text-lg font-bold text-ink">~3.0M LOC Total</div>
+            <div class="text-xs text-muted">5+ accounts still to inventory</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Constraint-Forged Architecture Timeline -->
+      <div class="rounded-2xl border border-line bg-card p-5 shadow-sm sm:p-6">
+        <h3 class="font-serif text-2xl font-bold text-ink">1. The Constraint-Forged Architecture (2019&ndash;2026)</h3>
+        <p class="mt-1 text-xs text-muted sm:text-sm">Select an era to inspect the exact dated milestones from the GitHub logs and Drive timeline.</p>
+        <div id="bio-era-tabs" class="mt-4 flex flex-wrap gap-2"></div>
+        <div id="bio-era-detail" class="mt-4 rounded-xl border border-line bg-paper p-5"></div>
+      </div>
+
+      <!-- Six Engineering Pillars: One Unconditional Mission -->
+      <div class="rounded-2xl border border-line bg-card p-5 shadow-sm sm:p-6">
+        <h3 class="font-serif text-2xl font-bold text-ink">2. Six Engineering Pillars: One Unconditional Mission</h3>
+        <p class="mt-1 text-xs text-muted sm:text-sm">How each technical domain maps directly to lived experience and community purpose.</p>
+        <div class="mt-4 overflow-x-auto rounded-xl border border-line">
+          <table class="w-full text-left text-xs sm:text-sm">
+            <thead class="border-b border-line bg-paper text-[11px] font-semibold uppercase tracking-wider text-muted">
+              <tr>
+                <th class="px-4 py-2.5">Engineering Pillar</th>
+                <th class="px-4 py-2.5 text-right">Verified LOC</th>
+                <th class="px-4 py-2.5 text-right">Repos</th>
+                <th class="px-4 py-2.5">Flagship Systems</th>
+                <th class="px-4 py-2.5">Lived Context &amp; Community Purpose</th>
+              </tr>
+            </thead>
+            <tbody id="bio-pillars-table" class="divide-y divide-line"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Multi-Account Audits Rollup (2026-12-17) -->
+      <div class="rounded-2xl border border-line bg-card p-5 shadow-sm sm:p-6">
+        <div class="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
+          <div>
+            <h3 class="font-serif text-2xl font-bold text-ink">Multi-Account Audit Rollup (Dec 17, 2026)</h3>
+            <p class="mt-1 text-xs text-muted sm:text-sm">Combined verified NotebookLM &amp; Drive totals across all 3 audited Google accounts (<span class="font-mono">atphobia22</span>, <span class="font-mono">atphobia82</span>, <span class="font-mono">tuckerinc82</span>).</p>
+          </div>
+          <span class="rounded-full border border-teal/30 bg-teal/10 px-3 py-1 font-mono text-xs font-semibold text-teal">164 NOTEBOOKS &middot; 278.5M TOKENS</span>
+        </div>
+        <div class="mt-4 overflow-x-auto rounded-xl border border-line">
+          <table class="w-full text-left text-xs sm:text-sm">
+            <thead class="border-b border-line bg-paper text-[11px] font-semibold uppercase tracking-wider text-muted">
+              <tr>
+                <th class="px-4 py-2.5">Google Account</th>
+                <th class="px-4 py-2.5 text-right">Notebooks</th>
+                <th class="px-4 py-2.5 text-right">Indexed Sources</th>
+                <th class="px-4 py-2.5 text-right">Total Tokens</th>
+                <th class="px-4 py-2.5">Drive Scope</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-line">
+              <tr class="hover:bg-paper/60">
+                <td class="px-4 py-2.5 font-mono font-semibold text-ink">atphobia22@gmail.com</td>
+                <td class="px-4 py-2.5 text-right font-mono text-ink">59</td>
+                <td class="px-4 py-2.5 text-right font-mono text-ink">2,414</td>
+                <td class="px-4 py-2.5 text-right font-mono text-teal">91,085,970</td>
+                <td class="px-4 py-2.5 text-xs text-muted">2,670 items (26.8 GB), 27 GitHub repos</td>
+              </tr>
+              <tr class="hover:bg-paper/60">
+                <td class="px-4 py-2.5 font-mono font-semibold text-ink">atphobia82@gmail.com</td>
+                <td class="px-4 py-2.5 text-right font-mono text-ink">54</td>
+                <td class="px-4 py-2.5 text-right font-mono text-ink">2,199</td>
+                <td class="px-4 py-2.5 text-right font-mono text-teal">72,322,924</td>
+                <td class="px-4 py-2.5 text-xs text-muted">9 folders, 120+ files, 1,626 Nov 2026 commits, 7 Keep notes</td>
+              </tr>
+              <tr class="hover:bg-paper/60">
+                <td class="px-4 py-2.5 font-mono font-semibold text-ink">tuckerinc82@gmail.com</td>
+                <td class="px-4 py-2.5 text-right font-mono text-ink">51</td>
+                <td class="px-4 py-2.5 text-right font-mono text-ink">2,097</td>
+                <td class="px-4 py-2.5 text-right font-mono text-teal">115,047,785</td>
+                <td class="px-4 py-2.5 text-xs text-muted">69 folders, 29 standalone code files, 142+ Docs, 85+ PDFs</td>
+              </tr>
+              <tr class="bg-paper font-semibold">
+                <td class="px-4 py-2.5 text-ink">Combined Verified Total (3 Accounts)</td>
+                <td class="px-4 py-2.5 text-right font-mono text-ink">164</td>
+                <td class="px-4 py-2.5 text-right font-mono text-ink">6,710</td>
+                <td class="px-4 py-2.5 text-right font-mono text-teal">278,456,679</td>
+                <td class="px-4 py-2.5 text-xs text-muted">Note: counts may overlap on shared Drive/Notebook items</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- From One Account to Six: Interactive Inventory & Security Checklist -->
+      <div class="rounded-2xl border border-line bg-card p-5 shadow-sm sm:p-6">
+        <div class="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
+          <div>
+            <h3 class="font-serif text-2xl font-bold text-ink">3. From One Account to Six: Inventory &amp; Security Checklist</h3>
+            <p class="mt-1 text-xs text-muted sm:text-sm">Honest accounting of what is built and what is still missing across iCloud, Google, Microsoft, and Drive Trash.</p>
+          </div>
+          <span id="checklist-progress-badge" class="rounded-full border border-pine/30 bg-pine/10 px-3 py-1 font-mono text-xs font-semibold text-pine">3 / 10 VERIFIED</span>
+        </div>
+        <div class="mt-4 overflow-x-auto rounded-xl border border-line">
+          <table class="w-full text-left text-xs">
+            <thead class="border-b border-line bg-paper font-semibold uppercase tracking-wider text-muted">
+              <tr>
+                <th class="px-3 py-2.5">Status</th>
+                <th class="px-3 py-2.5">Account / Gap Item</th>
+                <th class="px-3 py-2.5">Current Status in Sources</th>
+                <th class="px-3 py-2.5">Required Action</th>
+                <th class="px-3 py-2.5">Verification Target</th>
+              </tr>
+            </thead>
+            <tbody id="bio-checklist-body" class="divide-y divide-line"></tbody>
+          </table>
+        </div>
+
+        <div class="mt-5 rounded-xl border border-line bg-paper p-4">
+          <h4 class="font-serif text-base font-bold text-ink">4. Initialize Local-First <span class="font-mono">wrangle/</span> Search</h4>
+          <p class="mt-1 text-xs text-muted">Once additional account manifests are staged locally, ingest into SQLite + TF-IDF hybrid search (keeping <span class="font-mono">WRANGLE_ALLOW_GITHUB_WRITE=1</span> disabled until ready).</p>
+          <pre class="mt-2 overflow-x-auto rounded-lg border border-line bg-card p-3 font-mono text-xs text-ink">wrangle ingest --root .
+wrangle cluster --threshold 0.5
+wrangle search --query "flood plain"
+wrangle github-sync --repos-file inventories/github-repos-list.txt</pre>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <div id="toast" class="pointer-events-none fixed bottom-5 right-5 z-50 hidden rounded-xl bg-ink px-4 py-2.5 text-xs font-medium text-paper shadow-lg"></div>
+
+  <script>
+    // =========================================================================
+    // GROUNDED DATA (Verified 2026-12-12)
+    // =========================================================================
+    const PILLARS = [
+      { id: 'Geospatial & 4D Digital Twins', icon: 'layers', color: '#1f4e5f', loc: 787580, repos: 4, summary: 'Ohio-Wabash LiDAR terrain, 3D Tiles 1.1, NFHL flood coupling, and municipal digital twins.' },
+      { id: 'Utilities, Energy & Civic Grants', icon: 'zap', color: '#2b6e52', loc: 112830, repos: 3, summary: 'Hydropower feasibility, phase-change thermal storage (Tucker-PCM), and 9-county grant matrix.' },
+      { id: 'AI Agents, Quantum & Ecosystems', icon: 'cpu', color: '#7c3aed', loc: 24570, repos: 8, summary: 'Neurosymbolic agents, QCS quantum tooling, vibe-coding platform, and sovereign console.' },
+      { id: 'Medical & Clinical Informatics', icon: 'heart-pulse', color: '#be123c', loc: 72314, repos: 3, summary: 'TMRDS PostgreSQL/pgvector/FHIR clinical decision platform, I-CARE, and CureLab realtime.' },
+      { id: 'B2B Commerce & Automation', icon: 'briefcase', color: '#b45309', loc: 65696, repos: 2, summary: 'Lead discovery scrapers and full-stack B2B order management workflows.' },
+      { id: '3D Games, Family & Creative Apps', icon: 'gamepad-2', color: '#0369a1', loc: 101249, repos: 7, summary: 'Babylon.js 9.37.2 river-valley game, PolySculpt, MiniDeniMakeup ("For my Daughter"), and John-John.' }
+    ];
+
+    const LIVE_SITES = [
+      { name: 'Tri-State-Systems-Manager', type: 'GitHub Pages', url: 'https://atphobia22.github.io/Tri-State-Systems-Manager/', created: '2026-08-19', loc: '735,214', desc: 'Beverly Ann Tucker Memorial 4D municipal digital twin, hydrology & LiDAR showcase.' },
+      { name: 'Tri-State-River-Valley-Video-Game', type: 'GitHub Pages', url: 'https://atphobia22.github.io/Tri-State-River-Valley-Video-Game/', created: '2026-08-09', loc: '37,013', desc: 'Babylon.js 9.37.2 + Havok 3D open-world rural river-valley simulation.' },
+      { name: 'TMRDS', type: 'GitHub Pages', url: 'https://atphobia22.github.io/TMRDS/', created: '2026-09-06', loc: '56,351', desc: 'Tucker Medical Research & Diagnostic System with FHIR, AlphaFold DB & Qiskit.' },
+      { name: 'Tri-State-Grant-Matrix', type: 'GitHub Pages', url: 'https://atphobia22.github.io/Tri-State-Grant-Matrix/', created: '2026-11-22', loc: '13,756', desc: 'Nine-county public-access grant research portal for local governments & utilities.' },
+      { name: 'Oak-Grove-Slim', type: 'GitHub Pages', url: 'https://atphobia22.github.io/Oak-Grove-Slim/', created: '2026-11-28', loc: '237', desc: 'Community music & storytelling showcase ("Creek Bank Jumpin").' },
+      { name: 'I-CARE', type: 'GitHub Pages', url: 'https://atphobia22.github.io/I-CARE/', created: '2026-11-28', loc: '14,110', desc: 'Community health access and patient care coordination web portal.' },
+      { name: 'John-John', type: 'GitHub Pages', url: 'https://atphobia22.github.io/John-John/', created: '2026-11-28', loc: '10,604', desc: 'This master biographical archive, chronological timeline, and ecosystem hub.' },
+      { name: 'PolySculpt', type: 'Railway Cloud', url: 'https://polysculpt-production.up.railway.app/', created: '2026-07-18', loc: '19,006', desc: 'Browser-based 3D sculpting and collectible figure prototyping studio.' },
+      { name: 'python-b2b-lead-scrapers', type: 'External App', url: 'https://vasiledev.com/', created: '2026-07-15', loc: '52,180', desc: 'Automated B2B lead discovery and regional business intelligence.' }
+    ];
+
+    const PAGES_READY = [
+      { name: 'HomeSweetHome', created: '2026-01-24', repo: 'https://github.com/ATphobia22/HomeSweetHome' },
+      { name: 'godfirst-llm-ml-protocol', created: '2026-02-27', repo: 'https://github.com/ATphobia22/godfirst-llm-ml-protocol' },
+      { name: 'Cortona-Live-Visual-Storytelling-Agent', created: '2026-05-05', repo: 'https://github.com/ATphobia22/Cortona-Live-Visual-Storytelling-Agent' },
+      { name: 'Tucker-PCM', created: '2026-06-06', repo: 'https://github.com/ATphobia22/Tucker-PCM' },
+      { name: 'https-github.com-ATphobia22-godfirst-llm-ml-protocol', created: '2026-07-11', repo: 'https://github.com/ATphobia22/https-github.com-ATphobia22-godfirst-llm-ml-protocol' },
+      { name: 'PTDT-TriState-Unified-v33', created: '2026-08-06', repo: 'https://github.com/ATphobia22/PTDT-TriState-Unified-v33' }
+    ];
+
+    // Curated Chronological Drive Systems, Code & Working Programs (Earliest 2019 -> Newest 2026-12-12)
+    const DRIVE_SYSTEMS = [
+      { date: '2019-08-14', era: '2019-2020', cat: 'GitHub Milestone', title: 'AJT (Earliest GitHub Repository)', desc: 'First repository milestone under ATphobia22.', url: 'https://github.com/ATphobia22' },
+      { date: '2019-11-16', era: '2019-2020', cat: 'Architecture / Spec', title: 'Android System', desc: 'Earliest system-level file preserved in Google Drive.', url: 'https://drive.google.com/drive/u/0/my-drive' },
+      { date: '2019-12-14', era: '2019-2020', cat: 'System Archive', title: 'master.zip', desc: '2.3 MB earliest archived code bundle in Drive.', url: 'https://drive.google.com/file/d/12OEIpWZ5WI_Lele1hV5YqXjYNLYeSOnO/view?usp=drivesdk' },
+      { date: '2025-12-09', era: '2025-12', cat: 'Architecture / Spec', title: 'Tucker Inc. Global', desc: 'Foundational Tucker Inc. enterprise architecture specification.', url: 'https://drive.google.com/drive/u/0/my-drive' },
+      { date: '2025-12-17', era: '2025-12', cat: 'Architecture / Spec', title: 'Installing Gods love protocol', desc: 'Early ethical governance and safety guardrail protocol.', url: 'https://drive.google.com/drive/u/0/my-drive' },
+      { date: '2025-12-21', era: '2025-12', cat: 'Architecture / Spec', title: 'Tucker Inc. operational blueprint', desc: 'Operational systems blueprint for distributed ventures.', url: 'https://drive.google.com/drive/u/0/my-drive' },
+      { date: '2025-12-24', era: '2025-12', cat: 'Architecture / Spec', title: 'Tucker Inc. PCM prototype', desc: 'Initial Phase Change Material thermal storage prototype.', url: 'https://drive.google.com/drive/u/0/my-drive' },
+      { date: '2025-12-31', era: '2025-12', cat: 'Architecture / Spec', title: 'Anthony Tucker Thermal Battery', desc: 'Thermal battery energy storage engineering notes.', url: 'https://drive.google.com/drive/u/0/my-drive' },
+      { date: '2026-01-06', era: '2026-Q1', cat: 'Architecture / Spec', title: 'Tucker Quantum App', desc: 'First Quantum application architecture in Drive.', url: 'https://drive.google.com/drive/u/0/my-drive' },
+      { date: '2026-01-08', era: '2026-Q1', cat: 'Web / JS / HTML App', title: 'Complete Apk QuantumAI.html', desc: 'Working standalone HTML QuantumAI application.', url: 'https://drive.google.com/drive/u/0/my-drive' },
+      { date: '2026-01-15', era: '2026-Q1', cat: 'System Archive', title: 'quantum-studio-1.0.zip', desc: 'Quantum Studio 1.0 packaged source archive.', url: 'https://drive.google.com/drive/u/0/my-drive' },
+      { date: '2026-01-18', era: '2026-Q1', cat: 'Python / Notebook', title: 'New LCOD.py', desc: 'Core LCOD policy validator & governance script.', url: 'https://drive.google.com/drive/u/0/my-drive' },
+      { date: '2026-01-18', era: '2026-Q1', cat: 'Shell / Automation', title: 'Install$.sh / Run$Locally.sh / Startup$.sh', desc: 'Local sovereign node provisioning & startup shell scripts.', url: 'https://drive.google.com/drive/u/0/my-drive' },
+      { date: '2026-01-18', era: '2026-Q1', cat: 'Web / JS / HTML App', title: 'service-worker.js & Run Files$.js', desc: 'Offline-first service worker and JS runner.', url: 'https://drive.google.com/drive/u/0/my-drive' },
+      { date: '2026-01-18', era: '2026-Q1', cat: 'System Archive', title: 'tucker-sovereign-node.zip & ToolsOfTheTrade-master.zip', desc: 'Early packaged sovereign node & toolchain archives.', url: 'https://drive.google.com/drive/u/0/my-drive' },
+      { date: '2026-01-24', era: '2026-Q1', cat: 'GitHub Milestone', title: 'HomeSweetHome (First 2026 Repo)', desc: 'Community web app repo created 2026-01-24.', url: 'https://github.com/ATphobia22/HomeSweetHome' },
+      { date: '2026-03-18', era: '2026-Q1', cat: 'Architecture / Spec', title: 'Tucker Console LCOD System Components and Features', desc: 'Google Sheet inventory of NPR Engine, QEC Medical, N6G, and PQC Kyber-768.', url: 'https://docs.google.com/spreadsheets/d/17V5zsAvOdKGB9IT43DazjXDCA0vABuBdHlbXSEBu4f4/edit?usp=drivesdk' },
+      { date: '2026-05-26', era: '2026-Q2', cat: 'Architecture / Spec', title: 'Tucker Full Code (Cognitive AI OS v21.0)', desc: 'Complete monorepo spec: EverythingEverywhere.sh, Go CausalReplicator, RSAEngine, MemoryOS.', url: 'https://docs.google.com/document/d/13Ky3AlMKy4DhkA6DhK7QT97XPq4hkyZaCo7rS-r-2_4/edit?usp=drivesdk' },
+      { date: '2026-06-08', era: '2026-Q2', cat: 'Architecture / Spec', title: 'GOD Is Love Operational System', desc: 'Christ-centered cognitive architecture with TurboVec memory & 12-agent council.', url: 'https://docs.google.com/document/d/14_jWHpiFYioVdahj8iQQ3W-FPWdvWlFCYuRcSCzQZOU/edit?usp=drivesdk' },
+      { date: '2026-06-12', era: '2026-Q2', cat: 'Python / Notebook', title: 'Point Digital Code (PTDT v21.0)', desc: 'gis_posey.py hydrology, SCS Curve Number, Dupuit-Forchheimer seepage, and research_ingest.py.', url: 'https://docs.google.com/document/d/154cL1x1d0sV7fuS0FnSfy2l4BzsUb88NgIONV-aB1uI/edit?usp=drivesdk' },
+      { date: '2026-07-02', era: '2026-Q3', cat: 'Architecture / Spec', title: 'Tri-State Twin code raw (PTDT v23)', desc: 'Docker Compose, Terraform AWS VPC, CI/CD SBOM pipeline & CUDA HLL solver.', url: 'https://docs.google.com/document/d/1FX5MRwQu6kA_7ULta25A1GBAwtoFdi87nj1KWo9_8dk/edit?usp=drivesdk' },
+      { date: '2026-07-10', era: '2026-Q3', cat: 'Shell / Automation', title: 'Tri-State Twin all code (compile_sovereign_node.sh)', desc: 'Master compiler script generating PostGIS, SurrealDB, Redis, Ray GPU, and CUDA HLL solver.', url: 'https://docs.google.com/document/d/18ZsXI3S5er2BNocZeLFgL6h-HIqeCtSI4JFnVD0MhCs/edit?usp=drivesdk' },
+      { date: '2026-07-18', era: '2026-Q3', cat: 'Web / JS / HTML App', title: 'TMRDS code (Next.js 14 + Dexie + MedGemma)', desc: 'Offline-first clinical workstation with IndexedDB storage and FHIR patient graphs.', url: 'https://docs.google.com/document/d/11grTXWCZZ4AImMNg0XVI0i0j0aXYepzOMIdZ8PvRwbY/edit?usp=drivesdk' },
+      { date: '2026-07-18', era: '2026-Q3', cat: 'Architecture / Spec', title: 'Tri-State 3D System Code Architecture Summary', desc: 'PTDT v32 Prefect DAGs, OpenMI 2.0, Vulkan/WebGPU, and FastAPI backend.', url: 'https://docs.google.com/document/d/1CCuXOIBlEX6ru9YpBB7903n1yVHo1nBDAFJ5VbuRnUE/edit?usp=drivesdk' },
+      { date: '2026-08-05', era: '2026-Q3', cat: 'Web / JS / HTML App', title: 'Tri-State Family Engineering System All Gem', desc: 'React Three Fiber + Three.js procedural city & Houdini VAT flood shader pipeline.', url: 'https://docs.google.com/document/d/1ErdhzZlqmHNMR-oLpTh-Pz7cdPCyjdl_jOriAVsylos/edit?usp=drivesdk' },
+      { date: '2026-08-11', era: '2026-Q3', cat: 'Web / JS / HTML App', title: 'Tri-State Family Engineering System Stable Production Node', desc: 'Single-file Three.js 3D viewport with BFE 375.0 ft / LAG 377.2 ft HUD.', url: 'https://docs.google.com/document/d/1HHvvXkHa_NZTVMmDeuI0Fk0_-y6fbyRjgTS6_H7aj2A/edit?usp=drivesdk' },
+      { date: '2026-08-15', era: '2026-Q3', cat: 'Python / Notebook', title: 'MASTER_COMPLETE_CODE_COMPENDIUM.md (PTDT v34)', desc: 'EPSG:2966 constants, IDNR BAFM bridge, SHA-256 sealing, and HEC-RAS HDF5 pipeline.', url: 'https://docs.google.com/document/d/1CiSUtD5uJQV4frjHnE3wWnMmEwhrs7XhpVgnWpN3O0k/edit?usp=drivesdk' },
+      { date: '2026-09-27', era: '2026-Q3', cat: 'Python / Notebook', title: 'V35 Subsurface Migration & Crypto Ledger Unit Tests', desc: 'Docker PostGIS V35 migration verifier and SHA-256 telemetry chain pytest suite.', url: 'https://docs.google.com/document/d/1xkk6P4TUfWdRkOMQBj4nE86A8cLTJcpZSDhN_zujOcU/edit?usp=drivesdk' },
+      { date: '2026-11-08', era: '2026-Q4', cat: 'SQL / PostGIS Schema', title: 'tsm_data_fabrics_complete_database.sql', desc: 'Complete PostGIS schema covering 26 data sources: 3DEP, USGS OGC API, NWPS, NFHL, NLD2.', url: 'https://drive.google.com/file/d/1P_Gw8PujPhp9k0I7aDaoxCgSeMk-V_PX/view?usp=drivesdk' },
+      { date: '2026-11-08', era: '2026-Q4', cat: 'Python / Notebook', title: 'tmrds_complete_routes_final.py & eigenkit IBM bridge', desc: 'FastAPI AlphaFold DB + IBM Quantum Heron/Eagle REST integration.', url: 'https://drive.google.com/file/d/1NhCRWc8bHA_-8X5uig9Xu5VPttH9FUQo/view?usp=drivesdk' },
+      { date: '2026-11-08', era: '2026-Q4', cat: 'Python / Notebook', title: 'verify-navd88-geoid18.py', desc: 'GEOID18 orthometric height verifier and 5 USACE HEC Release Gate checker.', url: 'https://drive.google.com/file/d/1K7TSiqPf1WRhncTT4h-ShjedFpxFRo25/view?usp=drivesdk' },
+      { date: '2026-11-08', era: '2026-Q4', cat: 'Web / JS / HTML App', title: 'Indiana_Grant_Master_Matrix_App.html & TSM Flood Ops.html', desc: 'Working standalone HTML grant matrix and MapLibre flood operations apps.', url: 'https://drive.google.com/file/d/17UFLtjFyKrzEinwnT09y1PxDVYORG-Dl/view?usp=drivesdk' },
+      { date: '2026-11-08', era: '2026-Q4', cat: 'Web / JS / HTML App', title: 'Quantum react.html & QRCE app.html', desc: 'Interactive Quantum Rubik\'s Cube and React simulation apps.', url: 'https://drive.google.com/file/d/1LOqGrfrhqmjX98F4TXH-dgi3UHy8rvFW/view?usp=drivesdk' },
+      { date: '2026-11-19', era: '2026-Q4', cat: 'Shell / Automation', title: 'igio_s3_to_drive_v2.sh', desc: 'Anonymous AWS S3 Indiana Elevation/Imagery (giselevationingov) rclone pipeline.', url: 'https://drive.google.com/file/d/1Wf7PLgHLqcDlP5TV2JbmfXmWoTKdNyGA/view?usp=drivesdk' },
+      { date: '2026-11-19', era: '2026-Q4', cat: 'Web / JS / HTML App', title: 'Avatar in the Scenes.html & Video Making Techniques.html', desc: 'Oak Grove Slim 2D/3D rigged character stage & Pixar-meets-Point-Township pipeline.', url: 'https://drive.google.com/file/d/169nuhIowrzh2etRGDe7jkzdDgcOMA80T/view?usp=drivesdk' },
+      { date: '2026-11-20', era: '2026-Q4', cat: 'Python / Notebook', title: 'Openmvg_To_Micmac_Adapter.py', desc: 'Bundle-adjustment OrientationConique & AutoCal XML adapter with orthonormal check.', url: 'https://drive.google.com/file/d/1ggkK9x3azXBWxRlYQz6FqKLVKW7Ft55C/view?usp=drivesdk' },
+      { date: '2026-11-21', era: '2026-Q4', cat: 'Python / Notebook', title: 'mv_town_generator_v5.py (Mount Vernon OSS)', desc: 'Generates 9 GeoJSON layers + integrates 20 open-source photogrammetry/PDAL/GIS tools.', url: 'https://drive.google.com/file/d/1VSK9uerl3eGJECBNpkHNeMlSJYnje9Hh/view?usp=drivesdk' },
+      { date: '2026-11-26', era: '2026-Q4', cat: 'System Archive', title: 'posey-igio-official-snapshot-2026-11-26.zip & TSM-4D-Twin', desc: 'Official Posey County IGIO snapshot, production policy v2, and 4D Twin package.', url: 'https://drive.google.com/file/d/1hdSIE_OBkUBpeZsWz4lkgBJG55c6AB-8/view?usp=drivesdk' },
+      { date: '2026-11-28', era: '2026-Q4', cat: 'System Archive', title: 'TMRDS-main.zip, Tri-State-Grant-Matrix-main.zip & Oak-Grove-Slim-main.zip', desc: 'Full repository archive snapshots stored in Google Drive.', url: 'https://drive.google.com/file/d/1BkS5AxaKlPrRqOWCrjyGjetPoSjzkfl7/view?usp=drivesdk' },
+      { date: '2026-12-12', era: '2026-Q4', cat: 'Architecture / Spec', title: 'TSM Master Doc & KY-IL-Fabrics-2026-11-30', desc: 'Latest Tri-State Systems Manager doc and 10 county/NFHL/LiDAR manifests.', url: 'https://docs.google.com/document/d/1b68eotoZRm-bgHP4VOUYLftdEKi4GnSpOyW5mJdDmYY/edit?usp=drivesdk' }
+    ];
+
+    const REPOS = [
+      { name: 'Tri-State-Systems-Manager', vis: 'Public', pillar: 'Geospatial & 4D Digital Twins', loc: 735214, files: 4784, lang: 'Jupyter Notebook', pushed: '2026-12-11', url: 'https://github.com/ATphobia22/Tri-State-Systems-Manager', desc: 'Flagship 4D municipal digital twin, LiDAR/PDAL terrain & hydrologic infrastructure platform for the Tri-State region.' },
+      { name: 'Tucker-Power-and-Utilities-', vis: 'Public', pillar: 'Utilities, Energy & Civic Grants', loc: 84355, files: 649, lang: 'TypeScript', pushed: '2026-12-12', url: 'https://github.com/ATphobia22/Tucker-Power-and-Utilities-', desc: 'Public-interest utility planning for IN, IL, and KY: hydropower feasibility, distributed energy, and resilient grids.' },
+      { name: 'TMRDS', vis: 'Public', pillar: 'Medical & Clinical Informatics', loc: 56351, files: 432, lang: 'Python', pushed: '2026-12-11', url: 'https://github.com/ATphobia22/TMRDS', desc: 'Tucker Medical Research & Diagnostic System with PostgreSQL/pgvector, FHIR interoperability, and SaMD architecture.' },
+      { name: 'python-b2b-lead-scrapers', vis: 'Public', pillar: 'B2B Commerce & Automation', loc: 52180, files: 162, lang: 'Python / Mixed', pushed: '2026-07-15', url: 'https://github.com/ATphobia22/python-b2b-lead-scrapers', desc: 'Automated B2B lead discovery, enrichment, and regional business intelligence pipelines.' },
+      { name: 'Tri-State-River-Valley-Video-Game', vis: 'Public', pillar: '3D Games, Family & Creative Apps', loc: 37013, files: 357, lang: 'JavaScript', pushed: '2026-12-11', url: 'https://github.com/ATphobia22/Tri-State-River-Valley-Video-Game', desc: 'Babylon.js 9.37.2 + Havok 3D open-world rural river-valley simulation set in the Ohio-Wabash confluence.' },
+      { name: 'ResoThreeDTilesLink', vis: 'Public', pillar: 'Geospatial & 4D Digital Twins', loc: 26183, files: 169, lang: 'TypeScript / Mixed', pushed: '2026-04-22', url: 'https://github.com/ATphobia22/ResoThreeDTilesLink', desc: '3D Tiles 1.1 streaming connector and geospatial asset bridge for high-resolution terrain and structures.' },
+      { name: 'PTDT-TriState-Unified-v33', vis: 'Public', pillar: 'Geospatial & 4D Digital Twins', loc: 24244, files: 217, lang: 'Python', pushed: '2026-12-10', url: 'https://github.com/ATphobia22/PTDT-TriState-Unified-v33', desc: 'Unified Tri-State data pipeline v33 integrating county parcels, elevation, and flood-risk layers.' },
+      { name: 'PolySculpt', vis: 'Public', pillar: '3D Games, Family & Creative Apps', loc: 19006, files: 90, lang: 'TypeScript / Mixed', pushed: '2026-07-18', url: 'https://github.com/ATphobia22/PolySculpt', desc: 'Browser-based 3D sculpting, mesh modeling, and collectible figure prototyping studio.' },
+      { name: 'MiniDeniMakeup', vis: 'Private', pillar: '3D Games, Family & Creative Apps', loc: 18223, files: 62, lang: 'TypeScript', pushed: '2026-10-18', url: '', desc: 'Dedicated creative makeup & studio web application built "For my Daughter" (private family repo).' },
+      { name: 'satsearch', vis: 'Public', pillar: 'Geospatial & 4D Digital Twins', loc: 16562, files: 108, lang: 'Python / Mixed', pushed: '2026-07-07', url: 'https://github.com/ATphobia22/satsearch', desc: 'Satellite imagery discovery and STAC catalog search tooling for Earth observation workflows.' },
+      { name: 'Tucker-PCM', vis: 'Public', pillar: 'Utilities, Energy & Civic Grants', loc: 14719, files: 71, lang: 'Python', pushed: '2026-12-12', url: 'https://github.com/ATphobia22/Tucker-PCM', desc: 'Mount Vernon Phase Change Material (PCM) thermal energy storage research and simulation suite.' },
+      { name: 'I-CARE', vis: 'Public', pillar: 'Medical & Clinical Informatics', loc: 14110, files: 57, lang: 'HTML', pushed: '2026-11-28', url: 'https://github.com/ATphobia22/I-CARE', desc: 'Community health access and patient care coordination web portal.' },
+      { name: 'Tri-State-Grant-Matrix', vis: 'Public', pillar: 'Utilities, Energy & Civic Grants', loc: 13756, files: 51, lang: 'JavaScript', pushed: '2026-12-12', url: 'https://github.com/ATphobia22/Tri-State-Grant-Matrix', desc: 'Nine-county public-access grant research & application portal for local governments and utilities.' },
+      { name: 'b2b-order-system', vis: 'Public', pillar: 'B2B Commerce & Automation', loc: 13516, files: 73, lang: 'TypeScript / Mixed', pushed: '2026-07-15', url: 'https://github.com/ATphobia22/b2b-order-system', desc: 'Commercial B2B order processing, inventory, and fulfillment management system.' },
+      { name: 'vibe-coding-platform', vis: 'Private', pillar: 'AI Agents, Quantum & Ecosystems', loc: 11060, files: 107, lang: 'TypeScript', pushed: '2026-11-01', url: '', desc: 'Interactive AI-assisted software prototyping and multi-agent workspace (private).' },
+      { name: 'John-John', vis: 'Public', pillar: '3D Games, Family & Creative Apps', loc: 10604, files: 66, lang: 'Python', pushed: '2026-12-11', url: 'https://github.com/ATphobia22/John-John', desc: 'Master biographical archive, inventory scripts, and GitHub Pages family portal.' },
+      { name: 'Mini-Deni-Studio---Android-', vis: 'Private', pillar: '3D Games, Family & Creative Apps', loc: 3255, files: 19, lang: 'Kotlin', pushed: '2026-05-24', url: '', desc: 'Native Kotlin Android companion framework for Mini Deni Studio (private).' },
+      { name: 'TuckerIncEcosystem', vis: 'Private', pillar: 'AI Agents, Quantum & Ecosystems', loc: 3211, files: 62, lang: 'Python', pushed: '2026-09-13', url: '', desc: 'Core Tucker Inc. 82 sovereign orchestration and automation modules (private).' },
+      { name: 'Cortona-Live-Visual-Storytelling-Agent', vis: 'Public', pillar: '3D Games, Family & Creative Apps', loc: 2947, files: 15, lang: 'TypeScript / Mixed', pushed: '2026-08-01', url: 'https://github.com/ATphobia22/Cortona-Live-Visual-Storytelling-Agent', desc: 'Live multimodal visual storytelling and narrative scene generation agent.' },
+      { name: 'HomeSweetHome', vis: 'Public', pillar: '3D Games, Family & Creative Apps', loc: 1875, files: 14, lang: 'JavaScript', pushed: '2026-11-27', url: 'https://github.com/ATphobia22/HomeSweetHome', desc: 'Interactive local-community and home-centered web experience.' },
+      { name: 'curelab-supabase-realtime.html', vis: 'Private', pillar: 'Medical & Clinical Informatics', loc: 1853, files: 6, lang: 'Python / HTML', pushed: '2026-04-26', url: '', desc: 'Real-time CureLab formulation and experiment tracking interface (private).' },
+      { name: 'godfirst-llm-ml-protocol', vis: 'Public', pillar: 'AI Agents, Quantum & Ecosystems', loc: 1735, files: 48, lang: 'Python', pushed: '2026-07-11', url: 'https://github.com/ATphobia22/godfirst-llm-ml-protocol', desc: 'Structured LLM/ML protocol definitions and reasoning pipeline experiments.' },
+      { name: 'Quantum-Studio-1.0', vis: 'Private', pillar: 'AI Agents, Quantum & Ecosystems', loc: 940, files: 13, lang: 'TypeScript', pushed: '2026-01-15', url: '', desc: '"All in one Build your dreams machine" — quantum & creative studio workbench (private).' },
+      { name: 'https-github.com-ATphobia22-godfirst-llm-ml-protocol', vis: 'Public', pillar: 'AI Agents, Quantum & Ecosystems', loc: 661, files: 9, lang: 'TypeScript', pushed: '2026-07-11', url: 'https://github.com/ATphobia22/https-github.com-ATphobia22-godfirst-llm-ml-protocol', desc: 'TypeScript companion client for the godfirst LLM/ML protocol.' },
+      { name: 'tucker_console', vis: 'Private', pillar: 'AI Agents, Quantum & Ecosystems', loc: 428, files: 4, lang: 'Python', pushed: '2026-03-06', url: '', desc: 'Initial sovereign operator console and telemetry runner (private).' },
+      { name: 'Oak-Grove-Slim', vis: 'Public', pillar: '3D Games, Family & Creative Apps', loc: 237, files: 2, lang: 'HTML', pushed: '2026-11-28', url: 'https://github.com/ATphobia22/Oak-Grove-Slim', desc: 'Lightweight static web page for Oak Grove community outreach.' },
+      { name: 'AJT', vis: 'Private', pillar: 'AI Agents, Quantum & Ecosystems', loc: 1, files: 1, lang: 'Markdown', pushed: '2019-08-14', url: '', desc: 'Earliest 2019 repository milestone under ATphobia22 (private).' }
+    ];
+
+    const COUNTIES = [
+      { fips: '18129', name: 'Posey County', state: 'IN', communities: 'Mount Vernon, New Harmony, Poseyville, Cynthiana', focus: 'Home base of ATphobia22. Wabash-Ohio confluence flood modeling, Posey County Commissioners & Area Plan correspondence, Tucker-PCM thermal research.' },
+      { fips: '18163', name: 'Vanderburgh County', state: 'IN', communities: 'Evansville, Darmstadt', focus: 'Regional Ohio River urban corridor, Tri-State Systems Manager 3D Tiles & utility resilience modeling.' },
+      { fips: '18051', name: 'Gibson County', state: 'IN', communities: 'Princeton, Oakland City, Fort Branch', focus: 'Wabash Valley watershed drainage, power & utility corridor planning, Tri-State Grant Matrix coverage.' },
+      { fips: '18173', name: 'Warrick County', state: 'IN', communities: 'Boonville, Newburgh, Chandler', focus: 'Ohio Riverfront infrastructure, distributed energy feasibility, and county-level grant readiness.' },
+      { fips: '17193', name: 'White County', state: 'IL', communities: 'Carmi, Grayville, Crossville', focus: 'Little Wabash & Wabash River floodplain elevation manifests (KY-IL-Fabrics-2026-11-30) and NFHL integration.' },
+      { fips: '17185', name: 'Wabash County', state: 'IL', communities: 'Mount Carmel, Allendale', focus: 'Wabash River confluence hydraulic coupling and cross-state emergency-services grant research.' },
+      { fips: '17059', name: 'Gallatin County', state: 'IL', communities: 'Shawneetown, Ridgway, Equality', focus: 'Lower Ohio-Wabash levee & backwater flood modeling and rural infrastructure resilience.' },
+      { fips: '21101', name: 'Henderson County', state: 'KY', communities: 'Henderson, Corydon, Spottsville', focus: 'Cross-river Ohio corridor, Henderson KY civic outreach, and Tri-State River Valley simulation terrain.' },
+      { fips: '21225', name: 'Union County', state: 'KY', communities: 'Morganfield, Sturgis, Uniontown', focus: 'Ohio River Lock & Dam 50/JT Myers basin hydrology and Tri-State Grant Matrix eligibility.' }
+    ];
+
+    const NOTEBOOKS = [
+      { title: 'Systems Manager Dashboard', domain: '4D Digital Twin, LiDAR & Municipal Infrastructure', sources: 54, tokens: 16883708 },
+      { title: 'Native Parallel Reasoner', domain: 'Parallel AI Reasoning & Agent Architectures', sources: 50, tokens: 4616556 },
+      { title: 'QBert Quantum Framework', domain: 'Quantum Computing, QCS & Tensor Networks', sources: 47, tokens: 3813307 },
+      { title: 'The Geometry of the Infinite Cryptos', domain: 'Mathematical Geometry & Cryptographic Structures', sources: 50, tokens: 3601284 },
+      { title: 'Tucker Os', domain: 'Operating Systems, Sovereign Node & Telemetry', sources: 50, tokens: 3530178 },
+      { title: 'Tucker Inc. 82 Ecosystem', domain: 'Enterprise Architecture & Cross-Repo Integration', sources: 66, tokens: 3438702 },
+      { title: 'HP ProBook Hardware Specifications', domain: 'Local Workstation Hardware & Edge Compute', sources: 50, tokens: 3250776 },
+      { title: 'AJT', domain: 'Personal Knowledge Archive & Multi-Domain Notes', sources: 51, tokens: 3105952 }
+    ];
+
+    const SOURCES = [
+      { cat: 'Geospatial & Digital Twin', title: 'Indiana Statewide Elevation Catalog (AWS)', url: 'https://aws.amazon.com/marketplace/pp/prodview-fqzdn3akrwax6' },
+      { cat: 'Geospatial & Digital Twin', title: 'Tri-State Systems Manager Live Memorial', url: 'https://atphobia22.github.io/Tri-State-Systems-Manager/' },
+      { cat: 'AI Agents & Neurosymbolic', title: 'Google Coral Architecture Guide', url: 'https://developers.google.com/coral/guides/architecture' },
+      { cat: 'AI Agents & Neurosymbolic', title: 'Common Lisp: Gentle Intro to Symbolic Computation (CMU)', url: 'https://www.cs.cmu.edu/~dst/LispBook/book.pdf' },
+      { cat: 'AI Agents & Neurosymbolic', title: 'HybridQuestion (arXiv:2602.03849)', url: 'https://arxiv.org/pdf/2602.03849' },
+      { cat: 'AI Agents & Neurosymbolic', title: 'Imandra Neurosymbolic AI', url: 'https://www.imandra.ai/articles/imandra-universe-launch' },
+      { cat: 'AI Agents & Neurosymbolic', title: 'DeepChem (Drug Discovery & Quantum Chemistry)', url: 'https://github.com/deepchem/deepchem' },
+      { cat: 'Quantum & Silicon Design', title: 'Rigetti Computing & QCS Documentation', url: 'https://docs.rigetti.com/qcs' },
+      { cat: 'Quantum & Silicon Design', title: 'ITensor Tensor Network Library', url: 'https://itensor.org/' },
+      { cat: 'Quantum & Silicon Design', title: 'NVIDIA Matrix Multiplication Performance Guide', url: 'https://docs.nvidia.com/deeplearning/performance/dl-performance-matrix-multiplication/index.html' },
+      { cat: 'Quantum & Silicon Design', title: 'RTL to GDSII VLSI Design Flow', url: 'https://www.takshila-vlsi.com/blog/rtl-to-gdsii-flow-vlsi-design/' },
+      { cat: 'Patents & Scientific', title: 'USPTO Basics of Prior Art Searching', url: 'https://www.uspto.gov/sites/default/files/documents/Basics-of-Prior-Art-Searching.pdf' },
+      { cat: 'Patents & Scientific', title: 'USPTO 35 U.S.C. 101 Eligibility Memo', url: 'https://www.uspto.gov/sites/default/files/documents/memo-101-20250804.pdf' },
+      { cat: 'Patents & Scientific', title: 'WIPO Standard Essential Patents', url: 'https://www.wipo.int/en/web/patents/topics/sep' },
+      { cat: 'Patents & Scientific', title: 'Space Telescope Science Institute (STScI)', url: 'https://www.stsci.edu/site-map' }
+    ];
+
+    const CIVIC_ITEMS = [
+      { org: 'Posey County Commissioners & Area Plan', role: 'Local Government', detail: 'Municipal 4D digital twin, parcel/elevation alignment, and Mount Vernon infrastructure outreach.' },
+      { org: 'USACE ERDC (ERDC/CHL TR-22-4)', role: 'Federal Hydrology', detail: 'Coastal & Hydraulics Laboratory technical reference alignment for Ohio-Wabash river modeling.' },
+      { org: 'FEMA FMIX (Flood Map Information Exchange)', role: 'Federal Floodplain', detail: 'NFHL boundary validation and Lowest Adjacent Grade (LAG) vs. Base Flood Elevation (BFE) rigor.' },
+      { org: 'Indiana DHS & Indiana IOT', role: 'State Infrastructure', detail: 'Statewide elevation data, emergency resilience, and civic technology coordination.' },
+      { org: 'Henderson County, Kentucky', role: 'Cross-River Partner', detail: 'Bi-state Ohio River corridor planning and Tri-State Grant Matrix regional coverage.' },
+      { org: 'Webby Awards', role: 'Public Showcase', detail: 'Civic-tech and interactive digital twin recognition submission record.' }
+    ];
+
+    // =========================================================================
+    // STATE & HELPERS
+    // =========================================================================
+    const state = {
+      activeTab: 'overview',
+      selectedCountyFips: '18129',
+      selectedRepoName: REPOS[0].name,
+      selectedLiveSite: LIVE_SITES[0].url,
+      repoSearch: '',
+      pillarFilter: 'ALL',
+      visFilter: 'ALL',
+      sortBy: 'loc_desc',
+      driveSearch: '',
+      eraFilter: 'ALL',
+      driveCatFilter: 'ALL',
+      driveSort: 'asc',
+      sourceSearch: '',
+      sourceCat: 'ALL'
+    };
+
+    function showToast(msg) {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.classList.remove('hidden');
+      el.classList.add('toast-enter');
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => el.classList.add('hidden'), 2400);
+    }
+
+    function escapeHtml(str) {
+      return String(str).replace(/[&<>"']/g, s => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[s]));
+    }
+
+    function switchTab(tabId) {
+      state.activeTab = tabId;
+      document.querySelectorAll('.tab-btn').forEach(btn => {
+        btn.setAttribute('aria-selected', btn.dataset.tab === tabId ? 'true' : 'false');
+      });
+      document.querySelectorAll('.tab-panel').forEach(panel => {
+        panel.classList.toggle('hidden', panel.id !== 'tab-' + tabId);
+      });
+    }
+
+    document.querySelectorAll('.tab-btn').forEach(btn => {
+      btn.addEventListener('click', () => switchTab(btn.dataset.tab));
+    });
+
+    // =========================================================================
+    // PILLARS & CHARTS
+    // =========================================================================
+    function renderPillars() {
+      const grid = document.getElementById('pillars-grid');
+      grid.innerHTML = PILLARS.map(p => `
+        <button type="button" data-pillar="${escapeHtml(p.id)}" class="pillar-card group flex flex-col justify-between rounded-2xl border border-line bg-card p-5 text-left shadow-sm transition hover:border-teal/50 hover:shadow-md">
+          <div>
+            <div class="flex items-center justify-between">
+              <span class="inline-flex h-9 w-9 items-center justify-center rounded-xl text-white" style="background:${p.color}">
+                <i data-lucide="${p.icon}" class="h-4 w-4"></i>
+              </span>
+              <span class="rounded-full bg-paper px-2.5 py-0.5 font-mono text-xs font-medium text-muted">${p.repos} repos</span>
+            </div>
+            <h3 class="mt-3 font-serif text-base font-bold text-ink group-hover:text-teal">${escapeHtml(p.id)}</h3>
+            <p class="mt-1 text-xs leading-relaxed text-muted">${escapeHtml(p.summary)}</p>
+          </div>
+          <div class="mt-4 flex items-center justify-between border-t border-line pt-3 font-mono text-xs">
+            <span class="text-muted">Verified Lines</span>
+            <span class="font-semibold text-ink">${p.loc.toLocaleString()}</span>
+          </div>
+        </button>
+      `).join('');
+
+      grid.querySelectorAll('.pillar-card').forEach(card => {
+        card.addEventListener('click', () => {
+          state.pillarFilter = card.dataset.pillar;
+          document.getElementById('pillar-filter').value = state.pillarFilter;
+          renderRepos();
+          switchTab('repos');
+          showToast('Filtered repositories by: ' + state.pillarFilter);
+        });
+      });
+    }
+
+    function initCharts() {
+      if (typeof Chart === 'undefined') return;
+      new Chart(document.getElementById('pillarChart'), {
+        type: 'bar',
+        data: {
+          labels: PILLARS.map(p => p.id.split('&')[0].trim()),
+          datasets: [{ label: 'Lines of Code', data: PILLARS.map(p => p.loc), backgroundColor: PILLARS.map(p => p.color), borderRadius: 6 }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          indexAxis: 'y',
+          plugins: { legend: { display: false } },
+          scales: {
+            x: { ticks: { callback: v => v >= 1000 ? (v / 1000) + 'k' : v, font: { family: 'Geist Mono', size: 11 } }, grid: { color: '#eceae4' } },
+            y: { ticks: { font: { family: 'Plus Jakarta Sans', size: 11 } }, grid: { display: false } }
+          }
+        }
+      });
+
+      new Chart(document.getElementById('notebookChart'), {
+        type: 'bar',
+        data: {
+          labels: NOTEBOOKS.map(n => n.title.length > 22 ? n.title.slice(0, 21) + '…' : n.title),
+          datasets: [{ label: 'Tokens (Millions)', data: NOTEBOOKS.map(n => +(n.tokens / 1e6).toFixed(2)), backgroundColor: '#2b6e52', borderRadius: 6 }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          indexAxis: 'y',
+          plugins: { legend: { display: false } },
+          scales: {
+            x: { ticks: { callback: v => v + 'M', font: { family: 'Geist Mono', size: 11 } }, grid: { color: '#eceae4' } },
+            y: { ticks: { font: { family: 'Plus Jakarta Sans', size: 11 } }, grid: { display: false } }
+          }
+        }
+      });
+    }
+
+    // =========================================================================
+    // GITHUB PAGES HUB
+    // =========================================================================
+    function renderPagesHub() {
+      const grid = document.getElementById('live-sites-grid');
+      grid.innerHTML = LIVE_SITES.map(s => {
+        const active = s.url === state.selectedLiveSite;
+        const badgeCls = s.type === 'GitHub Pages' ? 'bg-pine/10 text-pine border-pine/30' : 'bg-teal/10 text-teal border-teal/30';
+        return `
+          <div class="flex flex-col justify-between rounded-xl border p-4 transition ${active ? 'border-teal bg-teal/5 shadow-sm' : 'border-line bg-paper hover:border-teal/40'}">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="rounded-full border px-2 py-0.5 font-mono text-[10px] font-semibold ${badgeCls}">${escapeHtml(s.type)}</span>
+                <span class="font-mono text-[11px] text-muted">${escapeHtml(s.created)}</span>
+              </div>
+              <h3 class="mt-2 font-serif text-base font-bold text-ink">${escapeHtml(s.name)}</h3>
+              <p class="mt-1 text-xs leading-relaxed text-muted">${escapeHtml(s.desc)}</p>
+            </div>
+            <div class="mt-3 flex items-center justify-between gap-2 border-t border-line pt-3">
+              <button type="button" data-site="${escapeHtml(s.url)}" data-name="${escapeHtml(s.name)}" class="preview-site-btn rounded-lg border border-line bg-card px-2.5 py-1 text-xs font-semibold text-ink transition hover:border-teal hover:text-teal">Preview Here</button>
+              <a href="${escapeHtml(s.url)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-semibold text-teal hover:underline">
+                <span>Launch</span>
+                <i data-lucide="external-link" class="h-3 w-3"></i>
+              </a>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      grid.querySelectorAll('.preview-site-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.selectedLiveSite = btn.dataset.site;
+          document.getElementById('site-preview-frame').src = state.selectedLiveSite;
+          document.getElementById('preview-open-link').href = state.selectedLiveSite;
+          document.getElementById('preview-caption').textContent = `Previewing ${btn.dataset.name} (${state.selectedLiveSite})`;
+          renderPagesHub();
+          showToast('Loaded preview: ' + btn.dataset.name);
+        });
+      });
+
+      document.getElementById('pages-ready-grid').innerHTML = PAGES_READY.map(r => `
+        <a href="${escapeHtml(r.repo)}" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between rounded-xl border border-line bg-paper px-3.5 py-2.5 transition hover:border-teal/50 hover:bg-card">
+          <div>
+            <div class="text-xs font-bold text-ink">${escapeHtml(r.name)}</div>
+            <div class="font-mono text-[11px] text-muted">Created ${escapeHtml(r.created)} &middot; root index.html</div>
+          </div>
+          <i data-lucide="arrow-up-right" class="h-4 w-4 text-teal"></i>
+        </a>
+      `).join('');
+    }
+
+    // =========================================================================
+    // CHRONOLOGICAL DRIVE SYSTEMS (EARLIEST -> NEWEST)
+    // =========================================================================
+    function getFilteredDriveSystems() {
+      const q = state.driveSearch.trim().toLowerCase();
+      let list = DRIVE_SYSTEMS.filter(item => {
+        if (state.eraFilter !== 'ALL' && item.era !== state.eraFilter) return false;
+        if (state.driveCatFilter !== 'ALL' && item.cat !== state.driveCatFilter) return false;
+        if (q && !item.title.toLowerCase().includes(q) && !item.desc.toLowerCase().includes(q) && !item.cat.toLowerCase().includes(q)) return false;
+        return true;
+      });
+      list.sort((a, b) => state.driveSort === 'asc' ? a.date.localeCompare(b.date) : b.date.localeCompare(a.date));
+      return list;
+    }
+
+    function renderDriveTimeline() {
+      const list = getFilteredDriveSystems();
+      document.getElementById('drive-summary-bar').innerHTML = `
+        <span>Showing <strong>${list.length}</strong> curated milestone systems (${state.driveSort === 'asc' ? 'Oldest &rarr; Newest' : 'Newest &rarr; Oldest'})</span>
+        <span>Full Drive index: 1,310+ code/system files (2019-11-16 &rarr; 2026-12-12)</span>
+      `;
+      const container = document.getElementById('timeline-list');
+      if (!list.length) {
+        container.innerHTML = '<div class="rounded-xl border border-line bg-card p-8 text-center text-sm text-muted">No matching Drive systems or milestones.</div>';
+        return;
+      }
+      container.innerHTML = list.map(item => `
+        <div class="flex flex-col justify-between gap-3 rounded-xl border border-line bg-card p-4 shadow-sm transition hover:border-teal/40 sm:flex-row sm:items-center">
+          <div class="space-y-1">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="rounded-md bg-teal px-2 py-0.5 font-mono text-xs font-semibold text-white">${escapeHtml(item.date)}</span>
+              <span class="rounded-md border border-line bg-paper px-2 py-0.5 font-mono text-[11px] font-medium text-ink">${escapeHtml(item.cat)}</span>
+            </div>
+            <h3 class="font-serif text-base font-bold text-ink">${escapeHtml(item.title)}</h3>
+            <p class="text-xs leading-relaxed text-muted">${escapeHtml(item.desc)}</p>
+          </div>
+          <a href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer" class="inline-flex shrink-0 items-center gap-1.5 self-start rounded-lg border border-line bg-paper px-3 py-1.5 text-xs font-semibold text-teal transition hover:border-teal hover:bg-teal hover:text-white sm:self-center">
+            <span>Open Source</span>
+            <i data-lucide="external-link" class="h-3.5 w-3.5"></i>
+          </a>
+        </div>
+      `).join('');
+      if (window.lucide) lucide.createIcons();
+    }
+
+    function exportDriveCsv() {
+      const list = getFilteredDriveSystems();
+      const headers = ['Date', 'Era', 'Category', 'Title', 'Description', 'URL'];
+      const rows = list.map(r => [r.date, r.era, r.cat, r.title, r.desc, r.url].map(v => `"${String(v).replace(/"/g, '""')}"`).join(','));
+      const csv = [headers.join(','), ...rows].join('\n');
+      const blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'john-john-drive-systems-timeline.csv';
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+      showToast(`Exported ${list.length} timeline items to CSV`);
+    }
+
+    // =========================================================================
+    // D3 + TOPOJSON 9-COUNTY MAP
+    // =========================================================================
+    function renderCountyDetail() {
+      const c = COUNTIES.find(x => x.fips === state.selectedCountyFips) || COUNTIES[0];
+      const badgeColor = c.state === 'IN' ? 'bg-teal text-white' : c.state === 'IL' ? 'bg-pine text-white' : 'bg-gold text-ink';
+      document.getElementById('county-detail').innerHTML = `
+        <div class="space-y-4">
+          <div class="flex items-start justify-between gap-3">
+            <div>
+              <span class="inline-block rounded-md px-2 py-0.5 font-mono text-xs font-semibold ${badgeColor}">${escapeHtml(c.state)} &middot; FIPS ${escapeHtml(c.fips)}</span>
+              <h3 class="mt-2 font-serif text-2xl font-bold text-ink">${escapeHtml(c.name)}</h3>
+            </div>
+            <i data-lucide="map-pin" class="h-5 w-5 text-teal"></i>
+          </div>
+          <div>
+            <div class="text-xs font-semibold uppercase tracking-wider text-muted">Key Communities</div>
+            <p class="mt-1 text-sm font-medium text-ink">${escapeHtml(c.communities)}</p>
+          </div>
+          <div>
+            <div class="text-xs font-semibold uppercase tracking-wider text-muted">Engineering &amp; Civic Focus</div>
+            <p class="mt-1 text-sm leading-relaxed text-muted">${escapeHtml(c.focus)}</p>
+          </div>
+        </div>
+        <div class="mt-5 border-t border-line pt-4">
+          <div class="mb-2 text-xs font-semibold text-muted">Quick-Select County</div>
+          <div class="flex flex-wrap gap-1.5">
+            ${COUNTIES.map(x => `
+              <button type="button" data-fips="${x.fips}" class="county-chip rounded-md border px-2 py-1 text-xs font-medium transition ${x.fips === c.fips ? 'border-teal bg-teal text-white' : 'border-line bg-card text-ink hover:border-teal/50'}">
+                ${escapeHtml(x.name.replace(' County', ''))}, ${x.state}
+              </button>
+            `).join('')}
+          </div>
+        </div>
+      `;
+      document.querySelectorAll('.county-chip').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.selectedCountyFips = btn.dataset.fips;
+          renderCountyDetail();
+          highlightMapCounty();
+        });
+      });
+      if (window.lucide) lucide.createIcons();
+    }
+
+    function highlightMapCounty() {
+      d3.selectAll('.county-path')
+        .attr('stroke', d => String(d.id).padStart(5, '0') === state.selectedCountyFips ? '#17181a' : '#faf9f5')
+        .attr('stroke-width', d => String(d.id).padStart(5, '0') === state.selectedCountyFips ? 2.4 : 0.8);
+    }
+
+    async function initMap() {
+      const container = document.getElementById('map-container');
+      const statusEl = document.getElementById('map-status');
+      const fipsMap = new Map(COUNTIES.map(c => [c.fips, c]));
+      const stateColors = { IN: '#1f4e5f', IL: '#2b6e52', KY: '#f2b705' };
+
+      try {
+        const topo = await d3.json('https://cdn.jsdelivr.net/npm/us-atlas@3/counties-10m.json');
+        const allCounties = topojson.feature(topo, topo.objects.counties);
+        const triCounties = {
+          type: 'FeatureCollection',
+          features: allCounties.features.filter(f => fipsMap.has(String(f.id).padStart(5, '0')))
+        };
+        const contextCounties = allCounties.features.filter(f => {
+          const id = String(f.id).padStart(5, '0');
+          return id.startsWith('18') || id.startsWith('17') || id.startsWith('21');
+        });
+
+        const width = container.clientWidth || 640;
+        const height = container.clientHeight || 380;
+        const svg = d3.select(container).append('svg')
+          .attr('viewBox', `0 0 ${width} ${height}`)
+          .attr('class', 'h-full w-full');
+
+        const projection = d3.geoMercator().fitExtent([[28, 24], [width - 28, height - 24]], triCounties);
+        const path = d3.geoPath(projection);
+
+        svg.append('g').selectAll('path').data(contextCounties).join('path')
+          .attr('d', path).attr('fill', '#edeae2').attr('stroke', '#faf9f5').attr('stroke-width', 0.6);
+
+        svg.append('g').selectAll('path').data(triCounties.features).join('path')
+          .attr('class', 'county-path').attr('d', path)
+          .attr('fill', d => { const c = fipsMap.get(String(d.id).padStart(5, '0')); return c ? stateColors[c.state] : '#1f4e5f'; })
+          .on('click', (_, d) => { state.selectedCountyFips = String(d.id).padStart(5, '0'); renderCountyDetail(); highlightMapCounty(); });
+
+        svg.append('g').selectAll('text').data(triCounties.features).join('text')
+          .attr('transform', d => `translate(${path.centroid(d)})`)
+          .attr('text-anchor', 'middle').attr('dy', '0.35em').attr('font-size', '10px').attr('font-weight', '700').attr('pointer-events', 'none')
+          .attr('fill', d => { const c = fipsMap.get(String(d.id).padStart(5, '0')); return c && c.state === 'KY' ? '#17181a' : '#ffffff'; })
+          .text(d => { const c = fipsMap.get(String(d.id).padStart(5, '0')); return c ? c.name.replace(' County', '') : ''; });
+
+        highlightMapCounty();
+        statusEl.textContent = 'Interactive D3 + TopoJSON (us-atlas@3) loaded — 9 Tri-State counties active.';
+      } catch (err) {
+        statusEl.textContent = 'Vector map offline fallback active — use the Quick-Select County chips on the right.';
+      }
+    }
+
+    // =========================================================================
+    // 27 REPOS EXPLORER
+    // =========================================================================
+    function populatePillarDropdown() {
+      const sel = document.getElementById('pillar-filter');
+      PILLARS.forEach(p => {
+        const opt = document.createElement('option');
+        opt.value = p.id;
+        opt.textContent = `${p.id} (${p.repos})`;
+        sel.appendChild(opt);
+      });
+    }
+
+    function getFilteredRepos() {
+      const q = state.repoSearch.trim().toLowerCase();
+      let list = REPOS.filter(r => {
+        if (state.pillarFilter !== 'ALL' && r.pillar !== state.pillarFilter) return false;
+        if (state.visFilter !== 'ALL' && r.vis !== state.visFilter) return false;
+        if (q && !r.name.toLowerCase().includes(q) && !r.desc.toLowerCase().includes(q) && !r.lang.toLowerCase().includes(q)) return false;
+        return true;
+      });
+      list.sort((a, b) => {
+        if (state.sortBy === 'loc_desc') return b.loc - a.loc;
+        if (state.sortBy === 'files_desc') return b.files - a.files;
+        if (state.sortBy === 'pushed_desc') return b.pushed.localeCompare(a.pushed);
+        return a.name.localeCompare(b.name);
+      });
+      return list;
+    }
+
+    function renderRepoInspector() {
+      const r = REPOS.find(x => x.name === state.selectedRepoName) || REPOS[0];
+      const visBadge = r.vis === 'Public'
+        ? '<span class="rounded-full bg-pine/10 px-2.5 py-0.5 font-mono text-xs font-semibold text-pine">Public</span>'
+        : '<span class="rounded-full bg-amber/10 px-2.5 py-0.5 font-mono text-xs font-semibold text-amber">Private (Redacted)</span>';
+
+      const linkHtml = r.url
+        ? `<a href="${escapeHtml(r.url)}" target="_blank" rel="noopener noreferrer" class="mt-4 inline-flex w-full items-center justify-center gap-2 rounded-lg bg-teal px-4 py-2 text-xs font-semibold text-white transition hover:bg-teal/90"><span>Open on GitHub</span><i data-lucide="external-link" class="h-3.5 w-3.5"></i></a>`
+        : `<div class="mt-4 rounded-lg border border-amber/30 bg-amber/5 p-3 text-xs text-amber">Private repository &mdash; only family-safe metadata and verified line counts are displayed here.</div>`;
+
+      document.getElementById('repo-inspector').innerHTML = `
+        <div class="flex items-center justify-between gap-2">
+          <span class="font-mono text-xs uppercase tracking-wider text-muted">Repo Inspector</span>
+          ${visBadge}
+        </div>
+        <h3 class="mt-2 break-words font-serif text-xl font-bold text-ink">${escapeHtml(r.name)}</h3>
+        <p class="mt-2 text-sm leading-relaxed text-muted">${escapeHtml(r.desc)}</p>
+        <dl class="mt-4 grid grid-cols-2 gap-3 border-t border-line pt-4 text-xs">
+          <div><dt class="text-muted">Lines of Code</dt><dd class="mt-0.5 font-mono text-base font-bold text-ink">${r.loc.toLocaleString()}</dd></div>
+          <div><dt class="text-muted">Files</dt><dd class="mt-0.5 font-mono text-base font-bold text-ink">${r.files.toLocaleString()}</dd></div>
+          <div><dt class="text-muted">Primary Stack</dt><dd class="mt-0.5 font-semibold text-ink">${escapeHtml(r.lang)}</dd></div>
+          <div><dt class="text-muted">Last Pushed</dt><dd class="mt-0.5 font-mono text-ink">${escapeHtml(r.pushed)}</dd></div>
+          <div class="col-span-2"><dt class="text-muted">Engineering Pillar</dt><dd class="mt-0.5 font-semibold text-teal">${escapeHtml(r.pillar)}</dd></div>
+        </dl>
+        ${linkHtml}
+      `;
+      if (window.lucide) lucide.createIcons();
+    }
+
+    function renderRepos() {
+      const list = getFilteredRepos();
+      const totalLoc = list.reduce((s, r) => s + r.loc, 0);
+      const totalFiles = list.reduce((s, r) => s + r.files, 0);
+      document.getElementById('repo-summary-bar').innerHTML = `
+        <span>Showing <strong>${list.length}</strong> of 27 original repos</span>
+        <span>${totalLoc.toLocaleString()} lines &middot; ${totalFiles.toLocaleString()} files</span>
+      `;
+      const tbody = document.getElementById('repo-table-body');
+      if (!list.length) {
+        tbody.innerHTML = '<tr><td colspan="6" class="px-4 py-8 text-center text-sm text-muted">No repositories match the current filters.</td></tr>';
+        return;
+      }
+      tbody.innerHTML = list.map(r => {
+        const active = r.name === state.selectedRepoName;
+        const visDot = r.vis === 'Public' ? 'bg-pine' : 'bg-amber';
+        return `
+          <tr data-repo="${escapeHtml(r.name)}" class="repo-row cursor-pointer transition hover:bg-paper ${active ? 'bg-teal/5' : ''}">
+            <td class="px-4 py-3"><div class="flex items-center gap-2"><span class="h-2 w-2 shrink-0 rounded-full ${visDot}" title="${r.vis}"></span><span class="font-semibold text-ink">${escapeHtml(r.name)}</span></div></td>
+            <td class="px-4 py-3 text-xs text-muted">${escapeHtml(r.pillar.split('&')[0].trim())}</td>
+            <td class="px-4 py-3 text-right font-mono text-xs font-semibold text-ink">${r.loc.toLocaleString()}</td>
+            <td class="px-4 py-3 text-right font-mono text-xs text-muted">${r.files.toLocaleString()}</td>
+            <td class="px-4 py-3 text-xs text-muted">${escapeHtml(r.lang)}</td>
+            <td class="px-4 py-3 font-mono text-xs text-muted">${escapeHtml(r.pushed)}</td>
+          </tr>
+        `;
+      }).join('');
+      tbody.querySelectorAll('.repo-row').forEach(row => {
+        row.addEventListener('click', () => { state.selectedRepoName = row.dataset.repo; renderRepos(); renderRepoInspector(); });
+      });
+    }
+
+    function exportReposCsv() {
+      const list = getFilteredRepos();
+      const headers = ['Name', 'Visibility', 'Pillar', 'Lines', 'Files', 'Language', 'LastPushed', 'Description'];
+      const rows = list.map(r => [r.name, r.vis, r.pillar, r.loc, r.files, r.lang, r.pushed, r.desc].map(v => `"${String(v).replace(/"/g, '""')}"`).join(','));
+      const csv = [headers.join(','), ...rows].join('\n');
+      const blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'john-john-27-repos.csv';
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+      showToast(`Exported ${list.length} repositories to CSV`);
+    }
+
+    // =========================================================================
+    // RESEARCH & CIVIC
+    // =========================================================================
+    function renderResearch() {
+      const q = state.sourceSearch.trim().toLowerCase();
+      const nbs = NOTEBOOKS.filter(n => !q || n.title.toLowerCase().includes(q) || n.domain.toLowerCase().includes(q));
+      document.getElementById('notebooks-body').innerHTML = nbs.length ? nbs.map(n => `
+        <tr class="hover:bg-paper">
+          <td class="px-4 py-2.5 font-semibold text-ink">${escapeHtml(n.title)}</td>
+          <td class="px-4 py-2.5 text-xs text-muted">${escapeHtml(n.domain)}</td>
+          <td class="px-4 py-2.5 text-right font-mono text-xs text-muted">${n.sources}</td>
+          <td class="px-4 py-2.5 text-right font-mono text-xs font-semibold text-pine">${n.tokens.toLocaleString()}</td>
+        </tr>
+      `).join('') : '<tr><td colspan="4" class="px-4 py-6 text-center text-xs text-muted">No matching notebooks.</td></tr>';
+
+      const cats = ['ALL', ...new Set(SOURCES.map(s => s.cat))];
+      document.getElementById('source-cat-pills').innerHTML = cats.map(c => `
+        <button type="button" data-cat="${escapeHtml(c)}" class="src-cat-btn rounded-full border px-2.5 py-1 text-xs font-medium transition ${state.sourceCat === c ? 'border-teal bg-teal text-white' : 'border-line bg-paper text-muted hover:text-ink'}">
+          ${escapeHtml(c === 'ALL' ? 'All Sources' : c)}
+        </button>
+      `).join('');
+
+      document.querySelectorAll('.src-cat-btn').forEach(btn => {
+        btn.addEventListener('click', () => { state.sourceCat = btn.dataset.cat; renderResearch(); });
+      });
+
+      const filteredSources = SOURCES.filter(s => {
+        if (state.sourceCat !== 'ALL' && s.cat !== state.sourceCat) return false;
+        if (q && !s.title.toLowerCase().includes(q) && !s.url.toLowerCase().includes(q)) return false;
+        return true;
+      });
+
+      document.getElementById('sources-grid').innerHTML = filteredSources.map(s => `
+        <a href="${escapeHtml(s.url)}" target="_blank" rel="noopener noreferrer" class="group flex flex-col justify-between rounded-xl border border-line bg-paper p-3.5 transition hover:border-teal/50 hover:bg-card">
+          <div>
+            <span class="font-mono text-[10px] font-semibold uppercase tracking-wider text-teal">${escapeHtml(s.cat)}</span>
+            <h4 class="mt-1 text-sm font-semibold text-ink group-hover:text-teal">${escapeHtml(s.title)}</h4>
+          </div>
+          <div class="mt-2 truncate font-mono text-[11px] text-muted">${escapeHtml(s.url)}</div>
+        </a>
+      `).join('');
+    }
+
+    function renderCivic() {
+      document.getElementById('civic-grid').innerHTML = CIVIC_ITEMS.map(item => `
+        <div class="rounded-xl border border-line bg-paper p-4">
+          <span class="rounded-md bg-teal/10 px-2 py-0.5 font-mono text-[11px] font-semibold text-teal">${escapeHtml(item.role)}</span>
+          <h3 class="mt-2 font-serif text-base font-bold text-ink">${escapeHtml(item.org)}</h3>
+          <p class="mt-1 text-xs leading-relaxed text-muted">${escapeHtml(item.detail)}</p>
+        </div>
+      `).join('');
+    }
+
+    // =========================================================================
+    // ECO-VALLEY & DENI LYNNS FAMILY HUB DATA
+    // =========================================================================
+    const ECO_GRANTS = [
+      'USDA REAP', 'FEMA BRIC', 'USDA WFPO', 'DOJ COPS',
+      'PHMSA HMEP', 'Indiana 3E', 'Carl D. Perkins V', 'Piston Foundation'
+    ];
+
+    const ECO_ANCHORS = [
+      {
+        sector: 'Energy & Refining',
+        name: 'CountryMark & Valero',
+        detail: 'Pivoting toward Sustainable Aviation Fuel (SAF) using HEFA technology, Illinois Basin Carbon Capture & Storage (CCS), and low-carbon-intensity grain partnerships.'
+      },
+      {
+        sector: 'Advanced Materials',
+        name: 'SABIC Zero-Waste Loop',
+        detail: 'Chemical recycling loop converting local consumer plastics back into virgin-quality polymers, paired with IoT sensor-driven predictive maintenance.'
+      },
+      {
+        sector: 'Nuclear & Safety',
+        name: 'BWXT SMR / Microreactors',
+        detail: 'Advanced small modular reactor manufacturing paired with a Safety Dividend allocation that permanently funds community childcare security.'
+      },
+      {
+        sector: 'Ag & River Logistics',
+        name: 'ADM, CGB & Ports of Indiana',
+        detail: 'Integrating agricultural processing, Consolidated Grain & Barge (CGB) logistics, and multimodal Ohio River freight at Ports of Indiana-Mount Vernon.'
+      },
+      {
+        sector: 'Stewardship Engine',
+        name: 'Posey County Stewardship Fund',
+        detail: 'Locked-in circular profit allocations ($1/yr land trust leases, E-Waste & Tire Hub dividends) funding permanent community infrastructure.'
+      },
+      {
+        sector: 'Municipal Framework',
+        name: 'Sovereign OS v21.0',
+        detail: 'Master blueprint uniting civic modernization, grant stacking, and circular industrial symbiosis across Mount Vernon 47620.'
+      }
+    ];
+
+    const AGAPE_PILLARS = [
+      {
+        id: 'Unconditional Benevolence',
+        summary: 'Technology and industrial wealth are architected to serve every household in Posey County without gatekeeping, powering free childcare and at-cost community services.'
+      },
+      {
+        id: 'Infinite Patience',
+        summary: 'Generational timelines over quarterly extraction: perennial land trusts, youth mentorship, and long-horizon ecological restoration.'
+      },
+      {
+        id: 'Radical Truth',
+        summary: 'Fail-closed engineering, transparent datum governance, and verifiable provenance ledgers across every civic and environmental model.'
+      },
+      {
+        id: 'Humility',
+        summary: 'Stewardship-first leadership where automation, AI, and industrial scale remain accountable to human dignity and family well-being.'
+      }
+    ];
+
+    const FAMILY_ANCHORS = [
+      {
+        id: 'aarons',
+        name: "Aaron T's Automotive Heritage School",
+        role: 'Maintenance & Heritage Anchor',
+        summary: 'Operates on two pillars: Heritage Restoration (classic car mechanical, fabrication, and upholstery trades supported by Piston Foundation grants) and a Community Service Bay providing free or at-cost oil changes and tire rotations to elderly residents and single-parent households. Also serves as Track C in the Posey Academic Alliance and maintains municipal electric and renewable diesel fleets.',
+        tags: ['Piston Foundation', 'Track C Alliance', 'Community Service Bay', 'Fleet Maintenance']
+      },
+      {
+        id: 'allys',
+        name: "Beyond the Walls: Ally's Place",
+        role: 'Generational Protection Anchor',
+        summary: 'Free childcare (ages 0-5) for all families working within the Eco-Valley industrial anchors, sustained by a Perennial Funding Model: built with Blessed Lumber from Gospel Timberworks on a $1/year PCSF land trust lease, with operating budgets funded by 10% E-Waste Center net profit (wages), 5% Tire Hub net profit (utilities/supplies), and BWXT Safety Dividend (security).',
+        tags: ['Free Childcare 0-5', '$1/yr PCSF Land Trust', 'Blessed Lumber', 'Perennial Funding']
+      },
+      {
+        id: 'connors',
+        name: 'Connors Place',
+        role: 'Digital Mastery & Discipleship Anchor',
+        summary: 'Built around the Four Streams of Digital Mastery: The Integrity Stream (biometric Mirror-Self Simulation Lab), The Focus Stream (AR/VR industrial and SMR physics simulators), The Practical Stream (cooking and timber maintenance), and The Integrity Ledger (blockchain cyber-ethics).',
+        tags: ['Mirror-Self Lab', 'AR/VR SMR Simulators', 'Practical Stream', 'Integrity Ledger']
+      },
+      {
+        id: 'laurens',
+        name: 'Laurens Dream Camp & School',
+        role: 'Youth Life Modules Anchor',
+        summary: 'Teaches practical youth modules covering financial literacy (Green Dividend blockchain simulator), household maintenance (The Sovereign Home), and biometric emotional resilience (The Digital Heart).',
+        tags: ['Green Dividend', 'The Sovereign Home', 'The Digital Heart']
+      },
+      {
+        id: 'denihub',
+        name: "Deni Hub & Deni Lynn's Nail & Spa",
+        role: 'Community Wellness Network',
+        summary: "Overarching community wellness and service network anchored by Deni Lynn's Nail & Spa, modeled around waterless, hygiene-first wellness and family-centered hospitality.",
+        tags: ['Waterless Wellness', 'Hygiene-First', 'Community Hub']
+      }
+    ];
+
+    const DRIVE_PROTOTYPES = [
+      {
+        tag: 'Mobile Strategy',
+        title: 'TuckerInc82 Mobile (GovernanceOS)',
+        detail: 'React-based mobile command center featuring a Fortune 500 Outreach Builder (sector & risk filtering for compliance outreach), Live arXiv Research Tab (AI, Quantum ML, Materials Science, Neurobiology), and a Strategy AI playbook assistant.'
+      },
+      {
+        tag: '2D/3D Geospatial',
+        title: 'TSM 3D Tiles & Itzi Flood Bridge',
+        detail: 'Serves PMTiles/Martin vector tiles for 23,082 reconciled Posey County building footprints and FEMA NFHL layers, plus itzi_flood_bridge.py linking diffusion-wave sketches with GRASS GIS Itzi and SWMM under NAVD88 gage-datum validation.'
+      },
+      {
+        tag: 'AI Toolchain',
+        title: 'Google Labs & Sovereign Workflows',
+        detail: 'Catalogs Project Genie (world-building), Pomelli (brand marketing), CC (Gmail contextual agent), Mixboard, Opal (natural-language mini-apps), MusicFX, and ImageFX mapped to app-building and B2B workflows.'
+      },
+      {
+        tag: 'Off-Grid & Narrative',
+        title: 'RV Builds & Time Perspectives',
+        detail: 'Custom lifestyle engineering (Google Rv, Google upgrade rv, Hydroponic setup camper, Install Money machine) alongside personal narrative and philosophy writings (Bev and Bill version 12, Different perspective of time, Generation of events).'
+      }
+    ];
+
+    let activeAgape = AGAPE_PILLARS[0].id;
+    let activeFamilyAnchor = FAMILY_ANCHORS[0].id;
+
+    function renderEcoValley() {
+      document.getElementById('eco-grant-pills').innerHTML = ECO_GRANTS.map(g =>
+        `<span class="rounded-full border border-line bg-paper px-2.5 py-0.5 font-mono text-[11px] font-medium text-ink">${escapeHtml(g)}</span>`
+      ).join('');
+
+      document.getElementById('eco-anchors-grid').innerHTML = ECO_ANCHORS.map(a => `
+        <div class="rounded-xl border border-line bg-paper p-4">
+          <span class="font-mono text-[11px] font-semibold uppercase tracking-wider text-pine">${escapeHtml(a.sector)}</span>
+          <h3 class="mt-1 font-serif text-base font-bold text-ink">${escapeHtml(a.name)}</h3>
+          <p class="mt-1.5 text-xs leading-relaxed text-muted">${escapeHtml(a.detail)}</p>
+        </div>
+      `).join('');
+
+      const agapeGrid = document.getElementById('agape-pillars-grid');
+      agapeGrid.innerHTML = AGAPE_PILLARS.map(p => `
+        <button type="button" data-agape="${escapeHtml(p.id)}" class="agape-btn rounded-xl border px-4 py-3 text-left transition ${p.id === activeAgape ? 'border-teal bg-teal/10 text-ink' : 'border-line bg-paper text-muted hover:border-teal/40'}">
+          <div class="font-serif text-sm font-bold text-ink">${escapeHtml(p.id)}</div>
+        </button>
+      `).join('');
+      const selectedAgape = AGAPE_PILLARS.find(p => p.id === activeAgape) || AGAPE_PILLARS[0];
+      document.getElementById('agape-detail').innerHTML = `<strong class="font-serif text-ink">${escapeHtml(selectedAgape.id)}:</strong> <span class="text-muted">${escapeHtml(selectedAgape.summary)}</span>`;
+      agapeGrid.querySelectorAll('.agape-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          activeAgape = btn.dataset.agape;
+          renderEcoValley();
+        });
+      });
+
+      const famTabs = document.getElementById('family-hub-tabs');
+      famTabs.innerHTML = FAMILY_ANCHORS.map(f => `
+        <button type="button" data-fam="${escapeHtml(f.id)}" class="fam-btn rounded-lg border px-3 py-1.5 text-xs font-semibold transition ${f.id === activeFamilyAnchor ? 'border-teal bg-teal text-white' : 'border-line bg-paper text-ink hover:border-teal/40'}">
+          ${escapeHtml(f.name)}
+        </button>
+      `).join('');
+      const selectedFam = FAMILY_ANCHORS.find(f => f.id === activeFamilyAnchor) || FAMILY_ANCHORS[0];
+      document.getElementById('family-hub-detail').innerHTML = `
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <span class="font-mono text-[11px] font-semibold uppercase tracking-wider text-teal">${escapeHtml(selectedFam.role)}</span>
+            <h3 class="mt-0.5 font-serif text-xl font-bold text-ink">${escapeHtml(selectedFam.name)}</h3>
+          </div>
+          <div class="flex flex-wrap gap-1.5">
+            ${selectedFam.tags.map(t => `<span class="rounded-full bg-card border border-line px-2.5 py-0.5 font-mono text-[11px] text-ink">${escapeHtml(t)}</span>`).join('')}
+          </div>
+        </div>
+        <p class="mt-3 text-sm leading-relaxed text-muted">${escapeHtml(selectedFam.summary)}</p>
+      `;
+      famTabs.querySelectorAll('.fam-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          activeFamilyAnchor = btn.dataset.fam;
+          renderEcoValley();
+        });
+      });
+
+      document.getElementById('drive-prototypes-grid').innerHTML = DRIVE_PROTOTYPES.map(d => `
+        <div class="rounded-xl border border-line bg-paper p-4">
+          <span class="rounded-md bg-teal/10 px-2 py-0.5 font-mono text-[11px] font-semibold text-teal">${escapeHtml(d.tag)}</span>
+          <h3 class="mt-2 font-serif text-base font-bold text-ink">${escapeHtml(d.title)}</h3>
+          <p class="mt-1 text-xs leading-relaxed text-muted">${escapeHtml(d.detail)}</p>
+        </div>
+      `).join('');
+    }
+
+    // =========================================================================
+    // INTEGRATED REPO MANIFEST & UNZIPPED ARCHIVES
+    // =========================================================================
+    const REPO_MANIFEST = {"total_files":105,"total_bytes":1825092,"total_lines":25862,"folders":{".devcontainer":1,".github":3,"ATphobia22.github.io-redirect":1,"docs":7,"extracted-archives":18,"inventories":23,"root":7,"scripts":2,"wrangle":43},"files":[{"path":".devcontainer/devcontainer.json","folder":".devcontainer","ext":".json","size_bytes":426,"lines":18},{"path":".github/workflows/copilot-setup-steps.yml","folder":".github","ext":".yml","size_bytes":933,"lines":34},{"path":".github/workflows/pages.yml","folder":".github","ext":".yml","size_bytes":824,"lines":43},{"path":".github/workflows/refresh-collection.yml","folder":".github","ext":".yml","size_bytes":1179,"lines":44},{"path":"ATphobia22.github.io-redirect/index.html","folder":"ATphobia22.github.io-redirect","ext":".html","size_bytes":537,"lines":13},{"path":"BIOGRAPHY-IN-CODE.md","folder":"root","ext":".md","size_bytes":14922,"lines":102},{"path":"CODESACES.md","folder":"root","ext":".md","size_bytes":1204,"lines":38},{"path":"GITHUB_APP_DESIGN.md","folder":"root","ext":".md","size_bytes":3833,"lines":101},{"path":"LICENSE","folder":"root","ext":"file","size_bytes":35149,"lines":674},{"path":"MASTER-COLLECTION.md","folder":"root","ext":".md","size_bytes":3978,"lines":52},{"path":"PAGES_SETUP.md","folder":"root","ext":".md","size_bytes":1211,"lines":37},{"path":"README.md","folder":"root","ext":".md","size_bytes":3279,"lines":41},{"path":"docs/.nojekyll","folder":"docs","ext":"file","size_bytes":0,"lines":0},{"path":"docs/_config.yml","folder":"docs","ext":".yml","size_bytes":135,"lines":5},{"path":"docs/data/collection.json","folder":"docs","ext":".json","size_bytes":14032,"lines":419},{"path":"docs/data/drive-systems.json","folder":"docs","ext":".json","size_bytes":315833,"lines":7867},{"path":"docs/data/repo-manifest.json","folder":"docs","ext":".json","size_bytes":17444,"lines":739},{"path":"docs/index.html","folder":"docs","ext":".html","size_bytes":146662,"lines":1792},{"path":"docs/ops/MCP_SECURITY.md","folder":"docs","ext":".md","size_bytes":2404,"lines":47},{"path":"extracted-archives/tri-state-engineering-source/.github/workflows/verify.yml","folder":"extracted-archives","ext":".yml","size_bytes":1908,"lines":59},{"path":"extracted-archives/tri-state-engineering-source/README.md","folder":"extracted-archives","ext":".md","size_bytes":199,"lines":2},{"path":"extracted-archives/tri-state-engineering-source/docs/architecture/AUTHORITATIVE_EVIDENCE_GRAPH.md","folder":"extracted-archives","ext":".md","size_bytes":2655,"lines":54},{"path":"extracted-archives/tri-state-engineering-source/docs/architecture/ENGINEERING_SEMANTIC_BOUNDARIES.md","folder":"extracted-archives","ext":".md","size_bytes":2397,"lines":43},{"path":"extracted-archives/tri-state-engineering-source/docs/architecture/RUNTIME_SPATIAL_CONTEXT.md","folder":"extracted-archives","ext":".md","size_bytes":832,"lines":13},{"path":"extracted-archives/tri-state-engineering-source/docs/metadata/NOAA_US_MAPPING_COORDINATION_ISO19139.md","folder":"extracted-archives","ext":".md","size_bytes":2153,"lines":36},{"path":"extracted-archives/tri-state-engineering-source/src/api/evidence_api.py","folder":"extracted-archives","ext":".py","size_bytes":663,"lines":24},{"path":"extracted-archives/tri-state-engineering-source/src/data/noaaMappingCoordination.ts","folder":"extracted-archives","ext":".ts","size_bytes":2915,"lines":76},{"path":"extracted-archives/tri-state-engineering-source/src/evidence/__init__.py","folder":"extracted-archives","ext":".py","size_bytes":287,"lines":10},{"path":"extracted-archives/tri-state-engineering-source/src/evidence/archimedes_authority.py","folder":"extracted-archives","ext":".py","size_bytes":3043,"lines":87},{"path":"extracted-archives/tri-state-engineering-source/src/evidence/evidence_graph.py","folder":"extracted-archives","ext":".py","size_bytes":5159,"lines":147},{"path":"extracted-archives/tri-state-engineering-source/src/evidence/source_adapters.py","folder":"extracted-archives","ext":".py","size_bytes":1751,"lines":75},{"path":"extracted-archives/tri-state-engineering-source/src/evidence/usgs_semantics.py","folder":"extracted-archives","ext":".py","size_bytes":2111,"lines":78},{"path":"extracted-archives/tri-state-engineering-source/src/hud/EvidenceInspector.ts","folder":"extracted-archives","ext":".ts","size_bytes":1242,"lines":48},{"path":"extracted-archives/tri-state-engineering-source/src/integration/NoaaContextAdapter.ts","folder":"extracted-archives","ext":".ts","size_bytes":1313,"lines":33},{"path":"extracted-archives/tri-state-engineering-source/src/integration/RuntimeTwinContext.ts","folder":"extracted-archives","ext":".ts","size_bytes":785,"lines":23},{"path":"extracted-archives/tri-state-engineering-source/src/map/NoaaMappingCoordinationLayer.ts","folder":"extracted-archives","ext":".ts","size_bytes":1531,"lines":49},{"path":"extracted-archives/tri-state-engineering-source/src/runtime/arcgisFootprintQuery.ts","folder":"extracted-archives","ext":".ts","size_bytes":1379,"lines":37},{"path":"inventories/atphobia82-dossier-2026-12-17.md","folder":"inventories","ext":".md","size_bytes":3384,"lines":33},{"path":"inventories/drive-delta-2026-12-12.md","folder":"inventories","ext":".md","size_bytes":2965,"lines":26},{"path":"inventories/drive-inventory.md","folder":"inventories","ext":".md","size_bytes":1439,"lines":18},{"path":"inventories/drive-parts/drive-inventory-part-01.md","folder":"inventories","ext":".md","size_bytes":52712,"lines":445},{"path":"inventories/drive-parts/drive-inventory-part-02.md","folder":"inventories","ext":".md","size_bytes":85710,"lines":445},{"path":"inventories/drive-parts/drive-inventory-part-03.md","folder":"inventories","ext":".md","size_bytes":80437,"lines":445},{"path":"inventories/drive-parts/drive-inventory-part-04.md","folder":"inventories","ext":".md","size_bytes":77949,"lines":445},{"path":"inventories/drive-parts/drive-inventory-part-05.md","folder":"inventories","ext":".md","size_bytes":65396,"lines":445},{"path":"inventories/drive-parts/drive-inventory-part-06.md","folder":"inventories","ext":".md","size_bytes":79278,"lines":445},{"path":"inventories/drive-parts/drive-inventory-part-07.md","folder":"inventories","ext":".md","size_bytes":69496,"lines":441},{"path":"inventories/drive-systems-timeline.md","folder":"inventories","ext":".md","size_bytes":235590,"lines":1316},{"path":"inventories/github-all-public-repos.md","folder":"inventories","ext":".md","size_bytes":174205,"lines":1304},{"path":"inventories/github-loc-breakdown.md","folder":"inventories","ext":".md","size_bytes":3575,"lines":35},{"path":"inventories/github-repos-list.txt","folder":"inventories","ext":".txt","size_bytes":6487,"lines":28},{"path":"inventories/gmail-correspondence-index.md","folder":"inventories","ext":".md","size_bytes":2231,"lines":17},{"path":"inventories/goals-list.txt","folder":"inventories","ext":".txt","size_bytes":719,"lines":22},{"path":"inventories/icloud-access-report.md","folder":"inventories","ext":".md","size_bytes":9862,"lines":95},{"path":"inventories/keep-architecture-notes.md","folder":"inventories","ext":".md","size_bytes":2321,"lines":28},{"path":"inventories/local-uploads-list.txt","folder":"inventories","ext":".txt","size_bytes":31832,"lines":669},{"path":"inventories/notebooklm-notebooks.md","folder":"inventories","ext":".md","size_bytes":9513,"lines":65},{"path":"inventories/researched-sources-index.md","folder":"inventories","ext":".md","size_bytes":3591,"lines":42},{"path":"inventories/tuckerinc82-eco-valley-faq.md","folder":"inventories","ext":".md","size_bytes":2830,"lines":26},{"path":"inventories/tuckerinc82-inventory-2026-12-17.md","folder":"inventories","ext":".md","size_bytes":2976,"lines":28},{"path":"scripts/build_collection.py","folder":"scripts","ext":".py","size_bytes":3788,"lines":103},{"path":"scripts/build_repo_manifest.py","folder":"scripts","ext":".py","size_bytes":2096,"lines":64},{"path":"wrangle/.gitignore","folder":"wrangle","ext":"file","size_bytes":178,"lines":12},{"path":"wrangle/BUILD_REPORT.md","folder":"wrangle","ext":".md","size_bytes":8878,"lines":110},{"path":"wrangle/README.md","folder":"wrangle","ext":".md","size_bytes":5262,"lines":133},{"path":"wrangle/cli_api/__init__.py","folder":"wrangle","ext":".py","size_bytes":164,"lines":6},{"path":"wrangle/cli_api/api.py","folder":"wrangle","ext":".py","size_bytes":2413,"lines":87},{"path":"wrangle/cli_api/cli.py","folder":"wrangle","ext":".py","size_bytes":7675,"lines":202},{"path":"wrangle/cli_api/helpers.py","folder":"wrangle","ext":".py","size_bytes":21970,"lines":610},{"path":"wrangle/cli_api/models.py","folder":"wrangle","ext":".py","size_bytes":1255,"lines":47},{"path":"wrangle/clustering_taxonomy/__init__.py","folder":"wrangle","ext":".py","size_bytes":252,"lines":6},{"path":"wrangle/clustering_taxonomy/clustering.py","folder":"wrangle","ext":".py","size_bytes":10292,"lines":275},{"path":"wrangle/clustering_taxonomy/labels.py","folder":"wrangle","ext":".py","size_bytes":1073,"lines":38},{"path":"wrangle/data_wrangling/__init__.py","folder":"wrangle","ext":".py","size_bytes":822,"lines":37},{"path":"wrangle/data_wrangling/cleaning.py","folder":"wrangle","ext":".py","size_bytes":9045,"lines":277},{"path":"wrangle/data_wrangling/entities.py","folder":"wrangle","ext":".py","size_bytes":6553,"lines":186},{"path":"wrangle/data_wrangling/quarantine.py","folder":"wrangle","ext":".py","size_bytes":2178,"lines":68},{"path":"wrangle/database_layer/__init__.py","folder":"wrangle","ext":".py","size_bytes":141,"lines":5},{"path":"wrangle/database_layer/postgres_migration.sql","folder":"wrangle","ext":".sql","size_bytes":5352,"lines":108},{"path":"wrangle/database_layer/sqlite_store.py","folder":"wrangle","ext":".py","size_bytes":10108,"lines":279},{"path":"wrangle/deploy/github-actions.yml","folder":"wrangle","ext":".yml","size_bytes":593,"lines":24},{"path":"wrangle/docker-compose.yml","folder":"wrangle","ext":".yml","size_bytes":979,"lines":36},{"path":"wrangle/github_expert/__init__.py","folder":"wrangle","ext":".py","size_bytes":711,"lines":21},{"path":"wrangle/github_expert/discovery.py","folder":"wrangle","ext":".py","size_bytes":4595,"lines":128},{"path":"wrangle/github_expert/manifests.py","folder":"wrangle","ext":".py","size_bytes":6939,"lines":192},{"path":"wrangle/github_expert/sync.py","folder":"wrangle","ext":".py","size_bytes":7630,"lines":188},{"path":"wrangle/hybrid_search/__init__.py","folder":"wrangle","ext":".py","size_bytes":236,"lines":5},{"path":"wrangle/hybrid_search/search.py","folder":"wrangle","ext":".py","size_bytes":5501,"lines":155},{"path":"wrangle/ingestion_parsers/__init__.py","folder":"wrangle","ext":".py","size_bytes":852,"lines":35},{"path":"wrangle/ingestion_parsers/code_parser.py","folder":"wrangle","ext":".py","size_bytes":7871,"lines":214},{"path":"wrangle/ingestion_parsers/crawler.py","folder":"wrangle","ext":".py","size_bytes":11455,"lines":320},{"path":"wrangle/ingestion_parsers/pdf_parser.py","folder":"wrangle","ext":".py","size_bytes":8951,"lines":268},{"path":"wrangle/ingestion_parsers/tabular.py","folder":"wrangle","ext":".py","size_bytes":4461,"lines":130},{"path":"wrangle/ingestion_parsers/text_parser.py","folder":"wrangle","ext":".py","size_bytes":3702,"lines":100},{"path":"wrangle/pyproject.toml","folder":"wrangle","ext":".toml","size_bytes":906,"lines":40},{"path":"wrangle/semantic_engine/__init__.py","folder":"wrangle","ext":".py","size_bytes":332,"lines":11},{"path":"wrangle/semantic_engine/chunker.py","folder":"wrangle","ext":".py","size_bytes":12541,"lines":315},{"path":"wrangle/semantic_engine/embeddings.py","folder":"wrangle","ext":".py","size_bytes":3908,"lines":119},{"path":"wrangle/tests/conftest.py","folder":"wrangle","ext":".py","size_bytes":175,"lines":6},{"path":"wrangle/tests/test_api.py","folder":"wrangle","ext":".py","size_bytes":4251,"lines":128},{"path":"wrangle/tests/test_github_sync_mocked.py","folder":"wrangle","ext":".py","size_bytes":7151,"lines":170},{"path":"wrangle/tests/test_hybrid_search_rrf.py","folder":"wrangle","ext":".py","size_bytes":4740,"lines":122},{"path":"wrangle/tests/test_idempotent_upsert.py","folder":"wrangle","ext":".py","size_bytes":4352,"lines":109},{"path":"wrangle/tests/test_pdf_and_wrangling.py","folder":"wrangle","ext":".py","size_bytes":13472,"lines":344},{"path":"wrangle/tests/test_semantic_clustering.py","folder":"wrangle","ext":".py","size_bytes":8487,"lines":206}]};
+    let activeManifestFolder = 'All';
+    let manifestSearch = '';
+
+    function renderRepoManifest() {
+      const badge = document.getElementById('manifest-count-badge');
+      if (badge) badge.textContent = REPO_MANIFEST.total_files.toLocaleString();
+
+      const folderNames = ['All', ...Object.keys(REPO_MANIFEST.folders)];
+      const pillsEl = document.getElementById('manifest-folder-pills');
+      pillsEl.innerHTML = folderNames.map(f => {
+        const count = f === 'All' ? REPO_MANIFEST.total_files : REPO_MANIFEST.folders[f];
+        const active = activeManifestFolder === f;
+        return `<button type="button" data-folder="${escapeHtml(f)}" class="manifest-folder-btn rounded-full border px-2.5 py-1 font-mono text-[11px] font-medium transition ${active ? 'border-teal bg-teal text-white' : 'border-line bg-paper text-ink hover:border-teal/40'}">${escapeHtml(f)} (${count})</button>`;
+      }).join('');
+
+      pillsEl.querySelectorAll('.manifest-folder-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          activeManifestFolder = btn.dataset.folder;
+          renderRepoManifest();
+        });
+      });
+
+      const q = manifestSearch.trim().toLowerCase();
+      const filtered = REPO_MANIFEST.files.filter(item => {
+        if (activeManifestFolder !== 'All' && item.folder !== activeManifestFolder) return false;
+        if (q && !item.path.toLowerCase().includes(q) && !item.ext.toLowerCase().includes(q)) return false;
+        return true;
+      });
+
+      const tbody = document.getElementById('manifest-table-body');
+      tbody.innerHTML = filtered.slice(0, 200).map(item => `
+        <tr class="hover:bg-paper/70">
+          <td class="px-3 py-2 font-mono text-ink">${escapeHtml(item.path)}</td>
+          <td class="px-3 py-2"><span class="rounded bg-paper px-1.5 py-0.5 font-mono text-[10px] text-muted">${escapeHtml(item.folder)}</span></td>
+          <td class="px-3 py-2 text-right font-mono text-muted">${item.lines ? item.lines.toLocaleString() : '—'}</td>
+          <td class="px-3 py-2 text-right font-mono text-muted">${item.size_bytes.toLocaleString()}</td>
+        </tr>
+      `).join('') || '<tr><td colspan="4" class="px-3 py-4 text-center text-muted">No matching repository files.</td></tr>';
+    }
+
+    // =========================================================================
+    // BIOGRAPHY IN CODE (2019-2026) DATA & INTERACTIVE CHECKLIST
+    // =========================================================================
+    const BIO_ERAS = [
+      {
+        id: 'origins',
+        label: '2019-2020 Origins',
+        title: 'The Earliest Anchors (2019-2020)',
+        summary: 'Established the engineering foundation more than six years before the 2025-2026 surge, starting from mobile fragments and early system bundles.',
+        milestones: [
+          '2019-08-14: AJT repository created (updated 2020-05-08)',
+          '2019-11-16: Android System documented in Google Drive',
+          '2019-12-14: 2.3 MB master.zip code bundle archived in Drive'
+        ]
+      },
+      {
+        id: 'dec2025',
+        label: 'Dec 2025 Foundation',
+        title: 'The Tucker Inc. Foundation (December 2025)',
+        summary: 'After years of disruption including 2.5 years locked up, the Drive timeline records a rapid structural crystallization in December 2025.',
+        milestones: [
+          '2025-12-09: Tucker Inc. Global blueprint',
+          '2025-12-17: Installing Gods love protocol',
+          '2025-12-21: Tucker Inc. operational blueprint',
+          '2025-12-24 & 12-31: Tucker Inc. PCM prototype & Anthony Tucker Thermal Battery'
+        ]
+      },
+      {
+        id: 'q1_2026',
+        label: 'Q1 2026 Sovereignty',
+        title: 'Quantum, Governance & Local Sovereignty (Q1 2026)',
+        summary: 'January through March 2026 produced standalone mobile-built tooling, sovereign node bundles, and the LCOD hardware/quantum catalog.',
+        milestones: [
+          '2026-01-08 & 01-15: Complete Apk QuantumAI.html & quantum-studio-1.0.zip',
+          '2026-01-18: New LCOD.py, tucker-sovereign-node.zip & ToolsOfTheTrade-master.zip',
+          '2026-01-24 & 02-27: HomeSweetHome (first 2026 GitHub repo) & godfirst-llm-ml-protocol',
+          '2026-03-18: Tucker Console LCOD catalog (NPR Engine, QEC Medical, N6G, PQC Kyber-768)'
+        ]
+      },
+      {
+        id: 'q2_q4_2026',
+        label: 'Q2-Q4 2026 Portals',
+        title: 'Tri-State Twins, Medical Informatics & Production Portals (Q2-Q4 2026)',
+        summary: 'Expanded into full 9-county regional digital twins, clinical informatics, 3D games, and the unified John-John family portal.',
+        milestones: [
+          '2026-05-26 & 06-08: Tucker Full Code (Cognitive AI OS v21.0) & GOD Is Love Operational System',
+          '2026-06-06 & 07-18: Tucker-PCM & PolySculpt cloud studio',
+          '2026-08-09 & 08-19: Tri-State-River-Valley-Video-Game & Tri-State-Systems-Manager (735,214 LOC)',
+          '2026-09-06 & 11-22: TMRDS & Tri-State-Grant-Matrix',
+          '2026-11-28 & 12-12: Oak-Grove-Slim, I-CARE, John-John & 2026-12-12 Portal upgrade'
+        ]
+      }
+    ];
+
+    const BIO_PILLAR_ROWS = [
+      { pillar: 'Geospatial & 4D Digital Twins', loc: '787,580', repos: 4, systems: 'Tri-State-Systems-Manager (735,214 LOC), PTDT-TriState-Unified-v33, ResoThreeDTilesLink, satsearch', context: 'Forged through two flooded properties; delivers Ohio-Wabash LiDAR terrain, 3D Tiles 1.1, NFHL flood coupling, and 9-county municipal twins (4 IN, 3 IL, 2 KY).' },
+      { pillar: 'Utilities, Energy & Civic Grants', loc: '112,830', repos: 3, systems: 'Tucker-Power-and-Utilities-, Tri-State-Grant-Matrix (13,756 LOC), Tucker-PCM', context: 'Hydropower feasibility, phase-change thermal storage, and public-access grant research for rural local governments and utilities.' },
+      { pillar: '3D Games, Family & Creative Apps', loc: '101,249', repos: 7, systems: 'Tri-State-River-Valley-Video-Game (37,013 LOC), PolySculpt (19,006 LOC), John-John (10,604 LOC), Oak-Grove-Slim (237 LOC), MiniDeniMakeup, Mini-Deni-Studio---Android-, HomeSweetHome', context: 'Built for family and daughter ("For my Daughter"), designer makeup manufacturing, 19 AI-sung songs (Creek Bank Jumpin, Oak Grove Slim Days), and Babylon.js 9.37.2 river-valley storytelling.' },
+      { pillar: 'Medical & Clinical Informatics', loc: '72,314', repos: 3, systems: 'TMRDS (56,351 LOC), I-CARE (14,110 LOC), curelab-supabase-realtime.html', context: 'Informed by wreck injuries, two family deaths, and mental health struggles; connects FHIR, AlphaFold DB, Qiskit, and regional crisis watch.' },
+      { pillar: 'B2B Commerce & Automation', loc: '65,696', repos: 2, systems: 'python-b2b-lead-scrapers (52,180 LOC), b2b-order-system', context: 'Automated regional business intelligence and full-stack Turborepo/Next.js order workflows to sustain local enterprise.' },
+      { pillar: 'AI Agents, Quantum & Ecosystems', loc: '24,570', repos: 8, systems: 'godfirst-llm-ml-protocol, Cortona-Live-Visual-Storytelling-Agent, Quantum-Studio-1.0, tucker_console, vibe-coding-platform, TuckerIncEcosystem', context: 'Anchors God\'s Love Protocol ("Architecture of Agape") at the chip and model level—ensuring technology serves families without harm.' }
+    ];
+
+    const GAP_CHECKLIST_ITEMS = [
+      { id: 'acct1', item: 'Primary Google Drive & GitHub (Account 1)', status: '2,670 Drive items (26.8 GB), 669 local uploads (2.5 GB), 27 GitHub repos', action: 'Maintain via refresh-collection.yml and wrangle', target: 'Already indexed in MASTER-COLLECTION.md', defaultDone: true },
+      { id: 'icloud1', item: 'iCloud Drive (Primary / iPhone 11)', status: 'Not indexed (no public API)', action: 'Open iPhone Files app, copy iCloud Drive folders into Google Drive, then re-run inventory', target: 'inventories/icloud-access-report.md updated', defaultDone: false },
+      { id: 'icloud2', item: 'Additional iCloud Account (Account 2)', status: 'Not yet inventoried (1 additional iCloud account listed)', action: 'Sign in on iPhone/web, export or copy project folders into staged Drive/local folder, log manifest', target: 'File count & size added to MASTER-COLLECTION.md', defaultDone: false },
+      { id: 'google2', item: 'Google Account #2 (atphobia82@gmail.com)', status: 'Audited 2026-12-17: 54 NotebookLM notebooks (2,199 sources / 72.32M tokens), 9 Drive folders, 120+ files, 7 Keep notes, 1,626 Nov 2026 commits', action: 'Maintain inventories/atphobia82-dossier-2026-12-17.md', target: 'Verified in Dec 17 Dossier PDF', defaultDone: true },
+      { id: 'google3', item: 'Google Account #3 (tuckerinc82@gmail.com)', status: 'Audited 2026-12-17: 51 NotebookLM notebooks (2,097 sources / 115.05M tokens), 69 Drive folders, 29 standalone code files (~10.9k-16.3k est. LOC), 142+ Docs, 85+ PDFs', action: 'Maintain inventories/tuckerinc82-inventory-2026-12-17.md', target: 'Verified in Dec 17 Inventory PDF', defaultDone: true },
+      { id: 'google4', item: 'Google Account #4 (Account 5)', status: 'Not yet inventoried (3 of 3 remaining Google accounts)', action: 'Export Drive file list & sizes, tag family/civic/engineering files, deduplicate against Account 1', target: 'Zero duplicate entries in wrangle SQLite', defaultDone: false },
+      { id: 'ms1', item: 'Microsoft Account #1 (Account 6)', status: 'Not yet inventoried (1 of 2 Microsoft accounts)', action: 'Export OneDrive / local sync tree manifest (names, paths, sizes, timestamps; no credentials)', target: 'Added to inventories/', defaultDone: false },
+      { id: 'ms2', item: 'Microsoft Account #2 (Account 7)', status: 'Not yet inventoried (2 of 2 Microsoft accounts)', action: 'Export OneDrive manifest, verify 19 AI songs / documents / code bundles are accounted for', target: 'Total LOC & file count updated', defaultDone: false },
+      { id: 'trash', item: 'Google Drive Trash', status: '5 items counted, not listed', action: 'Review the 5 trashed items; permanently purge or restore before next inventory pass', target: 'Trash count = 0 or documented', defaultDone: false },
+      { id: 'pdfcreds', item: 'Legacy PDF Credentials', status: 'Unrotated risk flagged in live-site Gaps', action: 'Rotate any API keys, tokens, or passwords that appeared in older PDFs before public indexing', target: 'Old keys revoked; ghp_ never committed', defaultDone: false }
+    ];
+
+    let activeBioEra = BIO_ERAS[0].id;
+    let checklistDone = {};
+    try {
+      const saved = localStorage.getItem('johnjohn_gap_checklist_v2');
+      if (saved) checklistDone = JSON.parse(saved);
+    } catch (_) {}
+    GAP_CHECKLIST_ITEMS.forEach(item => {
+      if (typeof checklistDone[item.id] !== 'boolean') checklistDone[item.id] = item.defaultDone;
+    });
+
+    function renderBiographyTab() {
+      const eraTabs = document.getElementById('bio-era-tabs');
+      eraTabs.innerHTML = BIO_ERAS.map(e => `
+        <button type="button" data-era="${escapeHtml(e.id)}" class="bio-era-btn rounded-lg border px-3 py-1.5 text-xs font-semibold transition ${e.id === activeBioEra ? 'border-teal bg-teal text-white' : 'border-line bg-paper text-ink hover:border-teal/40'}">
+          ${escapeHtml(e.label)}
+        </button>
+      `).join('');
+      const currentEra = BIO_ERAS.find(e => e.id === activeBioEra) || BIO_ERAS[0];
+      document.getElementById('bio-era-detail').innerHTML = `
+        <h4 class="font-serif text-lg font-bold text-ink">${escapeHtml(currentEra.title)}</h4>
+        <p class="mt-1 text-xs leading-relaxed text-muted sm:text-sm">${escapeHtml(currentEra.summary)}</p>
+        <ul class="mt-3 space-y-1.5 text-xs text-ink">
+          ${currentEra.milestones.map(m => `<li class="flex items-start gap-2"><span class="mt-1 h-1.5 w-1.5 shrink-0 rounded-full bg-teal"></span><span>${escapeHtml(m)}</span></li>`).join('')}
+        </ul>
+      `;
+      eraTabs.querySelectorAll('.bio-era-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          activeBioEra = btn.dataset.era;
+          renderBiographyTab();
+        });
+      });
+
+      document.getElementById('bio-pillars-table').innerHTML = BIO_PILLAR_ROWS.map(r => `
+        <tr class="hover:bg-paper/60">
+          <td class="px-4 py-3 font-serif font-bold text-ink">${escapeHtml(r.pillar)}</td>
+          <td class="px-4 py-3 text-right font-mono font-semibold text-teal">${escapeHtml(r.loc)}</td>
+          <td class="px-4 py-3 text-right font-mono text-ink">${r.repos}</td>
+          <td class="px-4 py-3 font-mono text-[11px] text-muted">${escapeHtml(r.systems)}</td>
+          <td class="px-4 py-3 text-xs leading-relaxed text-ink">${escapeHtml(r.context)}</td>
+        </tr>
+      `).join('');
+
+      const doneCount = GAP_CHECKLIST_ITEMS.filter(i => checklistDone[i.id]).length;
+      document.getElementById('checklist-progress-badge').textContent = `${doneCount} / ${GAP_CHECKLIST_ITEMS.length} VERIFIED`;
+
+      const checklistBody = document.getElementById('bio-checklist-body');
+      checklistBody.innerHTML = GAP_CHECKLIST_ITEMS.map(item => {
+        const done = !!checklistDone[item.id];
+        return `
+          <tr class="hover:bg-paper/60">
+            <td class="px-3 py-2.5">
+              <button type="button" data-check="${escapeHtml(item.id)}" class="gap-check-btn rounded-full border px-2.5 py-0.5 font-mono text-[11px] font-semibold transition ${done ? 'border-pine/40 bg-pine/10 text-pine' : 'border-amber-300 bg-amber-50 text-amber-800'}">
+                ${done ? 'DONE' : 'OPEN'}
+              </button>
+            </td>
+            <td class="px-3 py-2.5 font-semibold text-ink">${escapeHtml(item.item)}</td>
+            <td class="px-3 py-2.5 text-muted">${escapeHtml(item.status)}</td>
+            <td class="px-3 py-2.5 text-ink">${escapeHtml(item.action)}</td>
+            <td class="px-3 py-2.5 font-mono text-[11px] text-muted">${escapeHtml(item.target)}</td>
+          </tr>
+        `;
+      }).join('');
+
+      checklistBody.querySelectorAll('.gap-check-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const id = btn.dataset.check;
+          checklistDone[id] = !checklistDone[id];
+          try { localStorage.setItem('johnjohn_gap_checklist_v2', JSON.stringify(checklistDone)); } catch (_) {}
+          renderBiographyTab();
+        });
+      });
+    }
+
+    // =========================================================================
+    // INIT
+    // =========================================================================
+    document.getElementById('repo-search').addEventListener('input', e => { state.repoSearch = e.target.value; renderRepos(); });
+    document.getElementById('pillar-filter').addEventListener('change', e => { state.pillarFilter = e.target.value; renderRepos(); });
+    document.getElementById('vis-filter').addEventListener('change', e => { state.visFilter = e.target.value; renderRepos(); });
+    document.getElementById('sort-select').addEventListener('change', e => { state.sortBy = e.target.value; renderRepos(); });
+    document.getElementById('export-csv-btn').addEventListener('click', exportReposCsv);
+
+    document.getElementById('drive-search').addEventListener('input', e => { state.driveSearch = e.target.value; renderDriveTimeline(); });
+    document.getElementById('era-filter').addEventListener('change', e => { state.eraFilter = e.target.value; renderDriveTimeline(); });
+    document.getElementById('drive-cat-filter').addEventListener('change', e => { state.driveCatFilter = e.target.value; renderDriveTimeline(); });
+    document.getElementById('drive-sort').addEventListener('change', e => { state.driveSort = e.target.value; renderDriveTimeline(); });
+    document.getElementById('export-drive-csv-btn').addEventListener('click', exportDriveCsv);
+
+    document.getElementById('source-search').addEventListener('input', e => { state.sourceSearch = e.target.value; renderResearch(); });
+    document.getElementById('manifest-search').addEventListener('input', e => { manifestSearch = e.target.value; renderRepoManifest(); });
+
+    document.getElementById('copy-git-btn').addEventListener('click', () => {
+      const text = document.getElementById('git-cmd-block').textContent;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(() => showToast('Git push commands copied')).catch(() => fallbackCopy(text));
+      } else {
+        fallbackCopy(text);
+      }
+    });
+
+    function fallbackCopy(text) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); showToast('Git push commands copied'); } catch (_) {}
+      document.body.removeChild(ta);
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      populatePillarDropdown();
+      renderPillars();
+      renderPagesHub();
+      renderDriveTimeline();
+      renderCountyDetail();
+      renderRepos();
+      renderRepoInspector();
+      renderResearch();
+      renderCivic();
+      renderEcoValley();
+      renderBiographyTab();
+      renderRepoManifest();
+      initCharts();
+      initMap();
+      if (window.lucide) lucide.createIcons();
+    });
+  </script>
+</body>
+</html>
