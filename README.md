@@ -1,41 +1,44 @@
-# John-John
-Everything that ive been doing.
+# John-John — Anthony John Tucker (`ATphobia22`) Master Archive & Biography Portal
 
-This repo is Anthony John Tucker's master collection — every idea, every piece of code, every artifact, note, song, doc and project, gathered in one place, with nothing left out on purpose.
+**Live Family-Safe GitHub Pages Portal:** [https://atphobia22.github.io/John-John/](https://atphobia22.github.io/John-John/)
+**Location:** Mount Vernon, Posey County, Indiana `47620` | **Organization:** Tucker Inc.82
+**Last Verified:** December 17, 2026 (Deploy GitHub Pages **#7** passed on `main`; PRs **#1, #3, #4, #5, #6** merged; `main` is the sole active branch)
 
-**Interactive GitHub Pages:** [https://atphobia22.github.io/John-John/](https://atphobia22.github.io/John-John/) — searchable repos, goals, inventories, and wrangle overview (built from the inventories; does not duplicate private contents).
+This repository is the master collection and public-interest biography of everything Anthony John Tucker has researched, designed, architected, and built across code, geospatial digital twins, energy, clinical informatics, music, and community stewardship — with all credentials, tokens, account numbers, and sensitive items strictly redacted.
 
-> **First-time setup:** enable Pages — [PAGES_SETUP.md](PAGES_SETUP.md) (Settings → Pages → `main` + `/docs`). Until then the site URL may 404.
+## Verified Totals (As of December 17, 2026)
 
-Start with **MASTER-COLLECTION.md**. It is the checked index for everything:
+| Category | Verified Count | Scope / Source |
+|---|---:|---|
+| **Original GitHub Repos** | **27** (`19` public + `8` private) | `1,164,239` lines / `7,648` files (`1,306` total repos incl. `1,279` forks) |
+| **Live Deployments** | **7** GitHub Pages + **2** cloud apps | Plus `6` Pages-ready repos with root `index.html` |
+| **NotebookLM Corpora (3 Accounts)** | **164** notebooks | **6,710** indexed sources · **278,456,679** total tokens *(shared items may overlap)* |
+| **Google Drive Systems (Primary)** | **1,310+** chronological items | `2019-11-16` through `2026-12-12` (`2,670` items, `26.8 GB` total) |
+| **Google Drive (`atphobia82@gmail.com`)** | **9** folders · **120+** files | `54` notebooks (`2,199` sources / `72.32M` tokens), `7` Keep notes, `1,626` Nov 2026 commits |
+| **Google Drive (`tuckerinc82@gmail.com`)** | **69** folders · **29** code files | `51` notebooks (`2,097` sources / `115.05M` tokens), `142+` Docs, `85+` PDFs |
+| **Tracked Goals** | **22** active goals | Listed in `inventories/goals-list.txt` |
 
-- **27 GitHub repos** under ATphobia22, including Tri-State Systems Manager, TMRDS, Tucker-PCM, Tucker Power, I-CARE, Oak-Grove-Slim, HomeSweetHome, and the Tri-State Grant Matrix
-- **Google Drive: 2,670 items, 26.8 GB** — full item-by-item list in `inventories/drive-inventory.md`
-- **Local uploads: 669 files, 2.5 GB** — full list in `inventories/local-uploads-list.txt`
-- **22 tracked goals / projects** — list in `inventories/goals-list.txt`
+### Multi-Account NotebookLM Rollup
 
-Large files (terrain parts up to 895 MB, UnrealEngine-release.zip 734 MB, and other files over GitHub's 100 MB per-file limit) are listed with their Drive links in the inventory, not embedded in git. That keeps the repo pushable and honest about where the big files live.
-
-**1 more iCloud Drive, 3 Google , 2 Microsoft accounts are the pieces still missing.** Muse has no iCloud Drive connector and Apple publishes no public API for it. See `inventories/icloud-access-report.md` for the check, and `MASTER-COLLECTION.md` §5 for the one-step fix: copy the iCloud Drive folders into Google Drive from the Files app on iPhone, then the inventory can be re-run and folded in.
+| Google Account | Notebooks | Indexed Sources | Total Tokens | Inventory Record |
+|---|---:|---:|---:|---|
+| `atphobia22@gmail.com` | 59 | 2,414 | 91,085,970 | `inventories/notebooklm-notebooks.md` |
+| `atphobia82@gmail.com` | 54 | 2,199 | 72,322,924 | `inventories/atphobia82-dossier-2026-12-17.md` |
+| `tuckerinc82@gmail.com` | 51 | 2,097 | 115,047,785 | `inventories/tuckerinc82-inventory-2026-12-17.md` |
+| **Combined (3 Audited Accounts)** | **164** | **6,710** | **278,456,679** | — |
 
 ## Biography in Code (2019–2026)
 
-Read **[BIOGRAPHY-IN-CODE.md](BIOGRAPHY-IN-CODE.md)** — *Building 1.16 Million Lines Against the Odds (2019–2026)* — documenting how **1,164,239 lines of original code** across **7,648 files**, **27 repositories**, **59 NotebookLM corpora (2,414 sources / 91.09M tokens)**, and **1,310+ Google Drive systems** were built on an **iPhone 11** with free software and no Wi-Fi, serving **3 states and 9 counties** along the **Ohio–Wabash Confluence**.
+Read **[BIOGRAPHY-IN-CODE.md](BIOGRAPHY-IN-CODE.md)** — *Building 1.16 Million Lines Against the Odds (2019–2026)* — documenting how this ecosystem was built primarily on an **iPhone 11** with free software and no Wi-Fi across two flooded properties, serving **3 states and 9 counties** along the **Ohio–Wabash Confluence**.
 
-## Ops (site, automation, agents)
+## Repository Structure
 
-| Doc / path | Purpose |
-|------------|---------|
-| [PAGES_SETUP.md](PAGES_SETUP.md) | Enable GitHub Pages (`main` + `/docs` or Actions) |
-| [GITHUB_APP_DESIGN.md](GITHUB_APP_DESIGN.md) | Optional App design — metadata-only bot, least privilege |
-| [CODESACES.md](CODESACES.md) | Dev container + optional Codespaces prebuilds |
-| [docs/ops/MCP_SECURITY.md](docs/ops/MCP_SECURITY.md) | MCP / Copilot connectors policy for this repo |
-| `scripts/build_collection.py` | Rebuild `docs/data/collection.json` from inventories |
-| `.github/workflows/refresh-collection.yml` | Auto-refresh collection on inventory changes |
-| `.github/workflows/pages.yml` | Optional Pages deploy via Actions |
-| `.github/workflows/copilot-setup-steps.yml` | Python 3.12 for Copilot agent on Actions |
-| `.devcontainer/devcontainer.json` | Codespaces / local dev container |
+- `docs/` — GitHub Pages site (`index.html`, `.nojekyll`, `_config.yml`, `data/*.json`, `ops/MCP_SECURITY.md`, `research/`)
+- `inventories/` — Account audits, Drive inventories (`drive-parts/`), GitHub LOC breakdown, NotebookLM, Keep, Gmail, and Eco-Valley FAQ
+- `extracted-archives/` — Unzipped source archives (`tri-state-engineering-source/`, `tucker-console-16/`)
+- `scripts/` — `build_collection.py` and `build_repo_manifest.py`
+- `wrangle/` — Local-first Python ingestion, SQLite + TF-IDF hybrid search, clustering, and FastAPI service
+- `ATphobia22.github.io-redirect/` — Drop-in root redirect `index.html` for a public `ATphobia22.github.io` repo
+- `.github/workflows/` — `pages.yml`, `refresh-collection.yml`, `copilot-setup-steps.yml`
 
-No credentials are included in this collection.
-
-God First.
+No credentials, API keys, or `ghp_` tokens are stored in this repository. God First.
