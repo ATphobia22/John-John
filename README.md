@@ -29,7 +29,7 @@ This repository is the master collection and public-interest biography of everyt
 
 ## Biography in Code (2019–2026)
 
-Read **[BIOGRAPHY-IN-CODE.md](BIOGRAPHY-IN-CODE.md)** — *Building 1.16 Million Lines Against the Odds (2019–2026)* — documenting how this ecosystem was built primarily on an **iPhone 11** with free software and no Wi-Fi across two flooded properties, serving **3 states and 9 counties** along the **Ohio–Wabash Confluence**.
+Read **[BIOGRAPHY-IN-CODE.md](BIOGRAPHY-IN-CODE.md)** — *Building 1.16 Million Lines Against the Odds (2019–2026)* — documenting how Anthony John Tucker served **2 1/4 years locked up** (without coding during that span) and built this ecosystem exclusively on **his mother's iPhone 11** with free software, no Wi-Fi, and no outside technical help, through **1 house fire**, **two flooded properties**, and losing **his mother and brother a month before release**, serving **3 states and 9 counties** along the **Ohio–Wabash Confluence**.
 
 ## Repository Structure
 
