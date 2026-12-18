@@ -1,6 +1,7 @@
 # John-John — Anthony John Tucker (`ATphobia22`) Master Archive & Biography Portal
 
 **Live Family-Safe GitHub Pages Portal:** [https://atphobia22.github.io/John-John/](https://atphobia22.github.io/John-John/)
+**Uploaded Source Review (2026-12-18):** [Technical review](docs/research/uploaded-source-review-2026-12-18.md) · [Machine-readable inventory](docs/data/uploaded-source-review-2026-12-18.json)
 **Location:** Mount Vernon, Posey County, Indiana `47620` | **Organization:** Tucker Inc.82
 **Last Verified:** December 17, 2026 (Deploy GitHub Pages **#7** passed on `main`; PRs **#1, #3, #4, #5, #6** merged; `main` is the sole active branch)
 
@@ -23,8 +24,8 @@ This repository is the master collection and public-interest biography of everyt
 | Google Account | Notebooks | Indexed Sources | Total Tokens | Inventory Record |
 |---|---:|---:|---:|---|
 | `atphobia22@gmail.com` | 59 | 2,414 | 91,085,970 | `inventories/notebooklm-notebooks.md` |
-| `atphobia82@gmail.com` | 54 | 2,199 | 72,322,924 | `inventories/atphobia82-dossier-2026-12-17.md` |
-| `tuckerinc82@gmail.com` | 51 | 2,097 | 115,047,785 | `inventories/tuckerinc82-inventory-2026-12-17.md` |
+| `atphobia82@gmail.com` | 54 | 2,199 | 72,322,924 | `atphobia82-dossier-2026-12-17.md` |
+| `tuckerinc82@gmail.com` | 51 | 2,097 | 115,047,785 | `tuckerinc82-inventory-2026-12-17.md` |
 | **Combined (3 Audited Accounts)** | **164** | **6,710** | **278,456,679** | — |
 
 ## Biography in Code (2019–2026)
@@ -33,7 +34,7 @@ Read **[BIOGRAPHY-IN-CODE.md](BIOGRAPHY-IN-CODE.md)** — *Building 1.16 Million
 
 ## Repository Structure
 
-- `docs/` — GitHub Pages site (`index.html`, `.nojekyll`, `_config.yml`, `data/*.json`, `ops/MCP_SECURITY.md`, `research/`)
+- `docs/` — GitHub Pages site (`index.html`, `.nojekyll`, `_config.yml`, `data/*.json` including the uploaded-source review dataset, `ops/MCP_SECURITY.md`, `research/` including the source-review report)
 - `inventories/` — Account audits, Drive inventories (`drive-parts/`), GitHub LOC breakdown, NotebookLM, Keep, Gmail, and Eco-Valley FAQ
 - `extracted-archives/` — Unzipped source archives (`tri-state-engineering-source/`, `tucker-console-16/`)
 - `scripts/` — `build_collection.py` and `build_repo_manifest.py`

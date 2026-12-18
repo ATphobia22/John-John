@@ -1,0 +1,631 @@
+{
+  "schema": "john-john.uploaded-source-review.v1",
+  "generated_on": "2026-12-18",
+  "repository": "ATphobia22/John-John",
+  "review_path": "docs/research/uploaded-source-review-2026-12-18.md",
+  "source_files": [
+    {
+      "file": "John-John-Update-2026-12-12.zip",
+      "kind": "zip",
+      "entries": 103,
+      "sha256": "2653628ad9a77ef1999b4dcc10dae7cb9d04d93fe2482f861652fcf5647814ff"
+    },
+    {
+      "file": "John-John-Update-2026-12-17.zip",
+      "kind": "zip",
+      "entries": 105,
+      "sha256": "6d8069554f6e37d8108a4608c9cf97e3224b6933e98e402e6d41407d999f4e4e"
+    },
+    {
+      "file": "Anthony Tucker Civic Architect.pdf",
+      "kind": "pdf",
+      "pages": 11,
+      "revision": "1.2",
+      "sha256": "fb1386a27a3b949fcc6b02e6182aead040b35e28b9e76acaf7bd9b58a95b1ad7"
+    },
+    {
+      "file": "tucker_complete_digital_inventory.pdf",
+      "kind": "pdf",
+      "pages": 20,
+      "report_date": "2026-12-17",
+      "sha256": "2d8dcb5f7db2815f3759d2e62a7cbd9e2afb18522923fec065e86d30c7c40250"
+    },
+    {
+      "file": "Anthony_Tucker_Complete_Digital_Work_Dossier.pdf",
+      "kind": "pdf",
+      "pages": 13,
+      "report_date": "2026-12-17",
+      "sha256": "252f6317d45428633e2d1b36c6be86532cc8fd1ec733d319640b258a98b6de55"
+    },
+    {
+      "file": "Next-Generation Spatial Computing.pdf",
+      "kind": "pdf",
+      "pages": 16,
+      "sha256": "b9af96a0d9d4244e311c29455e95173c06de712c06d74fee546a9fc21a32be71"
+    }
+  ],
+  "archive_comparison": {
+    "archive_2026_12_12_entries": 103,
+    "archive_2026_12_17_entries": 105,
+    "common_paths": 103,
+    "changed_common_paths": [
+      "BIOGRAPHY-IN-CODE.md",
+      "docs/data/repo-manifest.json",
+      "docs/index.html"
+    ],
+    "added_paths": [
+      "inventories/atphobia82-dossier-2026-12-17.md",
+      "inventories/tuckerinc82-inventory-2026-12-17.md"
+    ],
+    "removed_paths": [],
+    "disposition": "Do not replace current main with either archive snapshot. The two inventory records are already present at the repository root."
+  },
+  "notebooklm_snapshots": [
+    {
+      "snapshot": "John-John existing baseline",
+      "notebooks": 59,
+      "indexed_sources": 2414,
+      "total_tokens": 91085970,
+      "source_record": "inventories/notebooklm-notebooks.md"
+    },
+    {
+      "snapshot": "December 17 work dossier",
+      "notebooks": 54,
+      "indexed_sources": 2199,
+      "total_tokens": 72322924,
+      "source_record": "atphobia82-dossier-2026-12-17.md"
+    },
+    {
+      "snapshot": "December 17 digital inventory",
+      "notebooks": 51,
+      "indexed_sources": 2097,
+      "total_tokens": 115047785,
+      "source_record": "tuckerinc82-inventory-2026-12-17.md"
+    }
+  ],
+  "notebooklm_arithmetic_total": {
+    "notebooks": 164,
+    "indexed_sources": 6710,
+    "total_tokens": 278456679,
+    "deduplicated": false,
+    "caveat": "Source reports warn that shared items may overlap. This is an arithmetic sum, not a unique corpus count."
+  },
+  "notebooklm_theme_breakdown_51_notebook_report": [
+    {
+      "theme": "Quantum & Engineering",
+      "notebooks": 8,
+      "tokens": 29400000
+    },
+    {
+      "theme": "GOD1 & GLP Protocols",
+      "notebooks": 13,
+      "tokens": 25600000
+    },
+    {
+      "theme": "PTDT & Civic Systems",
+      "notebooks": 7,
+      "tokens": 15800000
+    },
+    {
+      "theme": "Medical & Quantum Bio",
+      "notebooks": 5,
+      "tokens": 12800000
+    },
+    {
+      "theme": "AI OS & Console",
+      "notebooks": 6,
+      "tokens": 9700000
+    },
+    {
+      "theme": "Sigils & Theory",
+      "notebooks": 4,
+      "tokens": 9100000
+    },
+    {
+      "theme": "Ecosystem & Legacy",
+      "notebooks": 5,
+      "tokens": 8500000
+    },
+    {
+      "theme": "Energy & Commerce",
+      "notebooks": 3,
+      "tokens": 4000000
+    }
+  ],
+  "notebooklm_theme_breakdown_54_notebook_report": [
+    {
+      "theme": "AI OS & Infrastructure",
+      "notebooks": 13,
+      "tokens": 26600000
+    },
+    {
+      "theme": "Quantum & QGIT/LCOD",
+      "notebooks": 13,
+      "tokens": 17600000
+    },
+    {
+      "theme": "Identity & Philosophy",
+      "notebooks": 5,
+      "tokens": 7500000
+    },
+    {
+      "theme": "Hardware, PCM, CNC & Patents",
+      "notebooks": 7,
+      "tokens": 7400000
+    },
+    {
+      "theme": "Digital Twins (TSM/PTDT)",
+      "notebooks": 8,
+      "tokens": 6400000
+    },
+    {
+      "theme": "Grants, Fintech & Governance",
+      "notebooks": 3,
+      "tokens": 3700000
+    },
+    {
+      "theme": "Medical, Bio & TMRDS",
+      "notebooks": 3,
+      "tokens": 2300000
+    },
+    {
+      "theme": "Ecosystem & Index",
+      "notebooks": 2,
+      "tokens": 900000
+    }
+  ],
+  "drive_snapshots": [
+    {
+      "snapshot": "December 17 digital inventory",
+      "folders": 69,
+      "folder_tree_reported_complete": true,
+      "standalone_code_and_config_files": 29,
+      "code_config_bytes": 488501,
+      "estimated_lines_min": 10856,
+      "estimated_lines_max": 16283,
+      "estimate_method": "30–45 bytes per line heuristic",
+      "docs_reported": "142+",
+      "pdfs_reported": "85+",
+      "file_listing_complete": false,
+      "pagination_note": "Google Docs and non-Doc file lists returned four pages; older records remained beyond cursor."
+    },
+    {
+      "snapshot": "December 17 work dossier",
+      "folders": 9,
+      "catalogued_files": "120+",
+      "folder_query_reported_complete": true,
+      "file_listing_complete": false,
+      "pagination_note": "File listing stopped past 2026-05-16; older files may be missing."
+    },
+    {
+      "snapshot": "Existing John-John primary inventory",
+      "items": 2670,
+      "size_gb": 26.8,
+      "chronological_system_records": "1,310+",
+      "through_date": "2026-12-12"
+    }
+  ],
+  "standalone_code_files": [
+    {
+      "name": "tucker-console-v15.html",
+      "reported_size": "190.9 KB"
+    },
+    {
+      "name": "tucker_console.html",
+      "reported_size": "60.2 KB"
+    },
+    {
+      "name": "tucker_console.py",
+      "reported_size": "40.7 KB"
+    },
+    {
+      "name": "CureLab.jsx",
+      "reported_size": "39.3 KB"
+    },
+    {
+      "name": "lamb_router.py",
+      "reported_size": "29.9 KB"
+    },
+    {
+      "name": "gis_posey.py",
+      "reported_size": "14.2 KB"
+    },
+    {
+      "name": "install.ps1",
+      "reported_size": "13.3 KB"
+    },
+    {
+      "name": "holy_ghost_orchestral.py",
+      "reported_size": "12.5 KB"
+    },
+    {
+      "name": "research_ingest.py",
+      "reported_size": "11.8 KB"
+    },
+    {
+      "name": "god_first_node.py",
+      "reported_size": "10.5 KB"
+    },
+    {
+      "name": "medical_trce_engine.py",
+      "reported_size": "9.5 KB"
+    },
+    {
+      "name": "MedicalTRCE_Engine.py",
+      "reported_size": "7.7 KB"
+    },
+    {
+      "name": "EverythingEverywhere_Edge.sh",
+      "reported_size": "5.2 KB"
+    },
+    {
+      "name": "qec_engine.py",
+      "reported_size": "4.6 KB"
+    },
+    {
+      "name": "audit_logger.py",
+      "reported_size": "4.4 KB"
+    },
+    {
+      "name": "glp_engine.py",
+      "reported_size": "4.4 KB"
+    },
+    {
+      "name": "EverythingEverywhere.sh",
+      "reported_size": "4.2 KB"
+    },
+    {
+      "name": "config.py",
+      "reported_size": "3.9 KB"
+    },
+    {
+      "name": "bootstrap.sh",
+      "reported_size": "3.5 KB"
+    },
+    {
+      "name": "README.md",
+      "reported_size": "3.2 KB"
+    },
+    {
+      "name": "TuckerConsole Manager.bat",
+      "reported_size": "3.1 KB"
+    },
+    {
+      "name": "claude-settings.json",
+      "reported_size": "3.0 KB"
+    },
+    {
+      "name": "BUILD EXE.bat",
+      "reported_size": "2.7 KB"
+    },
+    {
+      "name": "requirements.txt",
+      "reported_size": "1.8 KB"
+    },
+    {
+      "name": "env.example",
+      "reported_size": "1.3 KB"
+    },
+    {
+      "name": "INSTALL.bat",
+      "reported_size": "986 B"
+    },
+    {
+      "name": "docker-compose.yml",
+      "reported_size": "777 B"
+    },
+    {
+      "name": "Dockerfile",
+      "reported_size": "738 B"
+    },
+    {
+      "name": "Dockerfile 2",
+      "reported_size": "609 B"
+    }
+  ],
+  "github_activity_snapshot": {
+    "snapshot_date": "2026-11-25",
+    "repository_count": "~1,300+",
+    "includes_forks": true,
+    "stars": 373,
+    "commits_window": "2026-11-01 through 2026-11-26",
+    "commits_total": 1626,
+    "repositories": [
+      {
+        "name": "Tri-State-River-Valley-Video-Game",
+        "commits": 761
+      },
+      {
+        "name": "Tri-State-Systems-Manager",
+        "commits": 760
+      },
+      {
+        "name": "TMRDS",
+        "commits": 64
+      },
+      {
+        "name": "Tri-State-Grant-Matrix",
+        "commits": 37
+      },
+      {
+        "name": "Tucker-Power-and-Utilities-",
+        "commits": 4
+      }
+    ],
+    "live_snapshot": false,
+    "lifetime_loc_verified": false
+  },
+  "civic_architecture": {
+    "source_revision": "1.2",
+    "principles": [
+      "Human authority",
+      "Community resilience / offline-first survivability",
+      "Uncompromising ethics / public transparency"
+    ],
+    "regional_planning_model": {
+      "region": "Indiana–Illinois–Kentucky river-valley region",
+      "counties": 9,
+      "towns": 22,
+      "verified_service_coverage": false
+    },
+    "portfolio": [
+      {
+        "system": "TMRDS",
+        "sector": "Health / science",
+        "source_claim": "Bounded offline medical-evidence workspace; offline Windows 11 label in deck.",
+        "verification": "Not independently verified; research/engineering only, not a clinical diagnostic product."
+      },
+      {
+        "system": "Tri-State Systems Manager",
+        "sector": "Civic / geospatial",
+        "reported_height_linked_features": 22815,
+        "source_claim": "4D workstation and 3D digital twins.",
+        "verification": "Feature count and operational status not independently verified by uploaded evidence."
+      },
+      {
+        "system": "Tri-State Grant Matrix",
+        "sector": "Economic development",
+        "reported_funding_pathways": 101,
+        "source_claim": "Cloudflare API labelled live.",
+        "verification": "API and pathway count not independently tested."
+      },
+      {
+        "system": "Tucker Power & Utilities",
+        "sector": "Infrastructure",
+        "source_claim": "Hydropower and resilient-grid feasibility; development status.",
+        "verification": "Portfolio description only."
+      },
+      {
+        "system": "iCARE",
+        "sector": "Social welfare",
+        "reported_beacons": 61,
+        "source_claim": "Live snapshot label.",
+        "verification": "Network count and live status not independently verified."
+      },
+      {
+        "system": "G1P Protocol",
+        "sector": "AI governance",
+        "source_claim": "Public-reference governance standard.",
+        "verification": "Public reference described in deck; no compliance certification inferred."
+      }
+    ],
+    "additional_tsm_claims": {
+      "reported_offline_static_files": 14007,
+      "unreal_engine_version": "5.8",
+      "cesium_rendering": true,
+      "independently_verified": false
+    },
+    "creative_collection": {
+      "track_count": 19,
+      "duration_minutes": 58,
+      "source": "Civic Architect deck page 10"
+    }
+  },
+  "spatial_architecture": {
+    "layers": [
+      {
+        "layer": 1,
+        "name": "Data foundation",
+        "examples": [
+          "CityGML",
+          "CityJSON",
+          "open 3D city models"
+        ]
+      },
+      {
+        "layer": 2,
+        "name": "Cloud and agentic engine",
+        "examples": [
+          "DuckDB",
+          "Athena",
+          "replaceable agent/cloud services"
+        ],
+        "mandatory_cloud_vendor": false
+      },
+      {
+        "layer": 3,
+        "name": "Civil digital twin",
+        "application": "Tri-State Systems Manager"
+      }
+    ],
+    "citygml_cityjson_pipeline": {
+      "source": "CityGML XML 1.0 / 2.0 / 3.0",
+      "conversion": "citygml-tools to-cityjson",
+      "runtime_requirement": "Java 11+ as shown in the deck",
+      "output": "CityJSON 1.0 / 1.1 / 2.0",
+      "independently_tested": false
+    },
+    "phases": [
+      {
+        "phase": 1,
+        "name": "Modular repository boundaries",
+        "components": [
+          "Python",
+          "TypeScript",
+          "SQL"
+        ]
+      },
+      {
+        "phase": 2,
+        "name": "Geodetic ETL",
+        "components": [
+          "PDAL",
+          "PostGIS"
+        ]
+      },
+      {
+        "phase": 3,
+        "name": "Subsurface and civil schema",
+        "components": [
+          "H3",
+          "PostGIS"
+        ]
+      },
+      {
+        "phase": 4,
+        "name": "Temporal engine",
+        "components": [
+          "HEC-RAS",
+          "USGS data"
+        ]
+      },
+      {
+        "phase": 5,
+        "name": "3D/4D visualization",
+        "components": [
+          "3D Tiles 1.1",
+          "WebGPU"
+        ]
+      },
+      {
+        "phase": 6,
+        "name": "Cryptographic provenance",
+        "components": [
+          "SHA-256",
+          "Merkle structures"
+        ]
+      },
+      {
+        "phase": 7,
+        "name": "Command HUD",
+        "components": [
+          "React",
+          "MapLibre"
+        ]
+      },
+      {
+        "phase": 8,
+        "name": "Automated reporting",
+        "components": [
+          "Typst"
+        ]
+      },
+      {
+        "phase": 9,
+        "name": "Verification and offline runbook",
+        "components": [
+          "Docker"
+        ]
+      }
+    ],
+    "geodetic_reference_example": {
+      "horizontal_crs": "EPSG:2966",
+      "horizontal_definition": "NAD83 Indiana West, US survey feet",
+      "vertical_datum": "NAVD88",
+      "geoid_model": "GEOID18",
+      "controls": [
+        "Reject or quarantine missing source datum metadata",
+        "Do not mix ellipsoidal and orthometric heights without an explicit transform",
+        "Record geoid/datum transformation metadata"
+      ],
+      "source_page": 9,
+      "implementation_verified": false
+    },
+    "temporal_model": [
+      {
+        "time": "t0",
+        "role": "Historical baseline",
+        "example": "2020 bare-earth digital terrain model"
+      },
+      {
+        "time": "t-now",
+        "role": "Current observation",
+        "example": "USGS / NOAA river-gage stage, subject to gage-zero and vertical-datum validation"
+      },
+      {
+        "time": "t+n",
+        "role": "Future scenario",
+        "example": "HEC-RAS design-flood water-surface grid and modeled construction/berm changes"
+      }
+    ],
+    "representation": {
+      "standards": [
+        "3D Tiles 1.1",
+        "glTF 2",
+        "Draco",
+        "KTX2",
+        "EXT_structural_metadata"
+      ],
+      "metadata_goal": "Preserve stable structure/parcel feature identifiers across conversion",
+      "rendering_example": "WebGPU/WGSL water layer over terrain, driven by temporal water-surface elevations",
+      "independently_tested": false
+    },
+    "provenance_and_approval": {
+      "model": "Append-only Merkle lineage ledger",
+      "parentage": "Derived assets, terrain changes and scenario outputs link to parent source hashes and transformation metadata",
+      "approval_gate": "Professional engineer review/sign-off is required before engineering-certified status",
+      "default_before_signoff": "Screening / unverified",
+      "signed_certificate_supplied": false
+    },
+    "offline_deployment_examples": [
+      "Docker Compose",
+      "local PostGIS / SpatiaLite",
+      "Martin vector tiles",
+      "local FastAPI",
+      "local report tooling"
+    ],
+    "offline_runtime_contract": "Field operation should not make external calls or download runtime dependencies.",
+    "source_pages": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "implementation_verified": false
+  },
+  "graphify_cross_check": {
+    "repository": "ATphobia22/Tri-State-Systems-Manager",
+    "indexed_commit": "a5e3637",
+    "indexed_at": "2026-12-10",
+    "coverage": "structure_only_partial",
+    "findings": [
+      "Spatial-frame schema requires NAVD88 vertical target in feet, source datum metadata and geoid/datum-transform metadata.",
+      "Indoor topology assessor uses EPSG:26916 and metres for that domain, with NAVD88 or UNVERIFIED vertical datum states.",
+      "Indoor topology assessment explicitly leaves engineering_approved false and evacuation-route certification not evidenced.",
+      "Indiana harvest validation keeps mutable source services informational and requires metadata/coverage review before imagery acceptance."
+    ],
+    "john_john_indexed": false,
+    "current_source_attestation": false
+  },
+  "publication_controls": {
+    "raw_source_pdfs_committed": false,
+    "account_emails_in_new_digest": false,
+    "personal_health_narrative_in_new_digest": false,
+    "credentials_or_tokens_added": false,
+    "parcel_or_signature_examples_reproduced": false
+  },
+  "verification_boundaries": [
+    "Source-reported counts and statuses are not independent runtime verification.",
+    "No raw survey dataset or accepted building-feature export was included in the six uploads.",
+    "No signed professional-engineer acceptance artifact or complete Merkle lineage ledger was included.",
+    "No live endpoint tests or offline field acceptance tests were run as part of this source review.",
+    "NotebookLM arithmetic rollup is not de-duplicated.",
+    "Drive file counts have pagination and scope limitations."
+  ]
+}
